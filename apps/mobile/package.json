@@ -5,8 +5,9 @@
   "description": "Capacitor shell around apps/web. Generates the Android project; the web folder is the app.",
   "scripts": {
     "add:android": "cap add android",
-    "sync": "cap sync android",
-    "apk": "cd android && ./gradlew assembleDebug"
+    "sync": "cap sync android && rm -rf android/app/src/main/assets/public/test",
+    "apk": "cd android && ./gradlew assembleDebug",
+    "apk:release": "cd android && ./gradlew assembleRelease"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.1",

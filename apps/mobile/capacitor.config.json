@@ -3,6 +3,6 @@
   "appName": "Pawkaroo",
   "webDir": "../web",
   "android": {
-    "allowMixedContent": true
+    "allowMixedContent": false
   }
 }
