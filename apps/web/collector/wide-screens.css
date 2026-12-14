@@ -1,0 +1,178 @@
+/*
+  Wide screens, every screen but the park.
+
+  The park has its own sheet (park-wide.css) because its world is a portrait map.
+  The other screens are lists, plates and notebooks: the phone rules already work
+  at 480px, they just never used the width the 1100px shell allows. This sheet adds
+  the columns those screens were missing, and gives a tablet the page it deserves
+  instead of a 580px phone column in the middle of it.
+
+  Every rule waits for 760px, so a phone never evaluates one, and the sheet is
+  loaded last so it can override the phone rules.
+*/
+
+@media (min-width: 760px) {
+  /* Wildlife: two giant plates were two columns of an 1100px page — a 9,900px
+     scroll. The shelf fills the width with as many plates as fit. */
+  .zoo .shelf { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+
+  /* Wildlife: the bar, the tracker and the plates share the same gutters. */
+  .zoo { padding-inline: var(--park-gutter); }
+
+  /* The offspring breed sheet gets two columns of mate rows on wider screens. */
+  .familiar .mates { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  /* Settings: a page of one column becomes two, still a notebook. */
+  .park-settings .settings-head,
+  .park-settings .settings-content { width: min(100%, 960px); }
+
+  .park-settings .settings-content { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+
+  /* A sheet is not a phone anymore: a little wider, and it holds more rows. */
+  .habitat-sheet {
+    width: min(520px, calc(100% - 32px));
+    max-height: min(80dvh, 700px);
+  }
+}
+
+/* Asset and offspring pages on tablets and desktops: lift the 1100px white
+   column onto the continuous daylight wash so the card keeps its frame, drops
+   the forced 100dvh floor, and leaves landscape phones (<540px tall) alone. */
+@media (min-width: 760px) and (min-height: 540px) {
+  html:has(body:is([data-route="familiar"], [data-route="offspring"])) {
+    min-height: 100%;
+    background: linear-gradient(165deg, var(--mist), var(--cream) 38rem);
+  }
+
+  body:is([data-route="familiar"], [data-route="offspring"]) {
+    --asset-frame-pad: clamp(18px, 2.8vw, 32px);
+    max-width: none;
+    margin: 0;
+    min-height: 100dvh;
+    padding: var(--asset-frame-pad);
+    background: transparent;
+  }
+
+  .familiar:not(.sealed) {
+    width: min(100%, 680px);
+    min-height: 0;
+    margin: 0 auto;
+    border: 1px solid var(--ui-line);
+    border-radius: 26px;
+    box-shadow: 0 18px 48px #10193612, 0 2px 6px #1019360a;
+  }
+
+  .familiar:not(.sealed) .hero {
+    border-radius: 25px 25px 0 0;
+  }
+
+  .familiar.sealed {
+    width: min(100%, 760px);
+    display: block;
+    min-height: 0;
+    margin: 0 auto;
+    padding: 0;
+    border: 1px solid var(--ui-line);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 18px 48px #10193612, 0 2px 6px #1019360a;
+  }
+
+  .familiar.sealed .hero {
+    height: min(720px, calc(100dvh - 2 * var(--asset-frame-pad)));
+    border-radius: 28px;
+  }
+
+  .asset-preview {
+    padding-inline: var(--asset-frame-pad);
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .asset-preview.asset-cover {
+    padding: var(--asset-frame-pad);
+    background: linear-gradient(165deg, var(--mist), var(--cream) 38rem);
+  }
+}
+
+/* Two-column desktop spread: framed exhibit pinned on the left, calm reading
+   column flowing on the right with matching camera corners and zero clipping. */
+@media (min-width: 820px) and (min-height: 540px) {
+  .familiar:not(.sealed) {
+    width: min(100%, 1160px);
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+    column-gap: clamp(18px, 2.4vw, 28px);
+    padding: clamp(16px, 2vw, 24px);
+    border-radius: 28px;
+  }
+
+  .familiar .camera-exhibit {
+    top: clamp(16px, 2.5dvh, 28px);
+  }
+
+  .familiar:not(.sealed) .hero {
+    height: clamp(380px, min(68dvh, 48vw), 620px);
+    border-radius: 22px;
+  }
+
+  .detail-exhibit[data-camera] .hero {
+    height: clamp(300px, calc(100dvh - 280px), 520px);
+    border-radius: 22px 22px 0 0;
+  }
+
+  .detail-exhibit[data-camera] :is(#photo-controls, [data-preview="photo-controls"]) {
+    padding: 12px 18px 16px;
+    border: 1px solid #c3ded9;
+    border-top: 0;
+    border-radius: 0 0 22px 22px;
+  }
+
+  .familiar .name-block {
+    position: static;
+    padding: 6px 4px 16px;
+    border-radius: 0;
+  }
+
+  .familiar .body {
+    padding: 0 4px 8px;
+  }
+
+  .familiar .chain input {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 820px) and (min-height: 540px) and (hover: hover) {
+  .familiar :is(#back, .habitat-neighbours .round, #photo-open):hover,
+  .familiar .stage .zoom button:not(:disabled):hover {
+    background: #ffffff;
+    border-color: #b4c8d8;
+  }
+
+  .familiar .asset-tabs button:not([aria-selected="true"]):hover {
+    color: var(--ui-ink);
+  }
+
+  .familiar .dock > button:hover,
+  .familiar #fieldwork-familiar:hover {
+    filter: brightness(1.05);
+  }
+
+  .familiar :is(#card-open, .collector-tools button, .ask button, #asset-boost, #asset-skr):hover {
+    border-color: #8ea9bd;
+    filter: brightness(0.98);
+  }
+}
+
+/* The Arena only splits when a column is still wide enough for a fighter card. */
+@media (min-width: 1000px) {
+  .screen.arena .arena-body {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 16px;
+  }
+
+  .screen.arena .arena-pick,
+  .screen.arena .arena-report { grid-column: 1 / -1; }
+}

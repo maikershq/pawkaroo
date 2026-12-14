@@ -1,0 +1,46 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>rendering</title>
+<!-- One habitat still for the brand kit, drawn by the app's own renderer.
+     Query: base (proxy origin), asset (fixture id), size (drawn), display
+     (shown, smooth), hour, weather, biome, body, hue. The app quantises to 24
+     levels with a dither for its pixel look; the brand draws with 255 levels at
+     twice the shown size and scales down smoothly, so no pixel grid or dither
+     shows. Sets document.title to 'ok' when the picture is in. -->
+<style>html,body{margin:0;background:transparent;overflow:hidden}img{display:block;image-rendering:auto}</style>
+<body>
+<script>
+  addEventListener('error', (event) => { document.title = `fail ${event.message}`; });
+  addEventListener('unhandledrejection', (event) => { document.title = `fail ${event.reason?.message ?? event.reason}`; });
+</script>
+<script type="module">
+  const query = new URLSearchParams(location.search);
+  const base = query.get('base');
+  const size = Number(query.get('size') || 400);
+  const display = Number(query.get('display') || size);
+  const { habitatStill } = await import(`${base}/habitat/still.js`);
+  const { ensureShared } = await import(`${base}/habitat/index.js`);
+  ensureShared().post.uniforms.uLevels.value = 255;
+  const { deriveHabitat } = await import(`${base}/vendor/core/habitat.js`);
+  const { deriveTraits } = await import(`${base}/vendor/core/traits.js`);
+  const { normaliseSnapshot } = await import(`${base}/vendor/core/snapshot.js`);
+  const fixtures = await (await fetch(`${base}/vendor/fixtures.json`)).json();
+  const list = Array.isArray(fixtures) ? fixtures : fixtures.assets ?? Object.values(fixtures);
+  const asset = list.find((item) => item.id === (query.get('asset') || 'solana'));
+  const habitat = { ...deriveHabitat(deriveTraits(normaliseSnapshot(asset))) };
+  if (query.get('biome')) habitat.biome = query.get('biome');
+  if (query.get('body') || query.get('hue')) {
+    habitat.familiar = { ...habitat.familiar, body: query.get('body') || habitat.familiar.body, hue: Number(query.get('hue') ?? habitat.familiar.hue) };
+  }
+  const url = await habitatStill(habitat, {
+    size,
+    overrides: { weather: query.get('weather'), hour: query.has('hour') ? Number(query.get('hour')) : 20, biome: null },
+  });
+  if (!url) throw new Error('no WebGL2');
+  const image = new Image(display, display);
+  image.src = url;
+  await image.decode();
+  document.body.append(image);
+  document.title = 'ok';
+</script>
+</body>

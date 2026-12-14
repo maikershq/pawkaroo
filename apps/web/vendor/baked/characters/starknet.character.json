@@ -1,0 +1,308 @@
+{
+  "id": "starknet",
+  "name": "Starknet",
+  "epithet": "the proof shard",
+  "lore": "Starknet proves things it has not shown you yet. It sleeps in a lattice of small proofs and wakes up certain, which is either reassuring or unnerving depending on the proof.",
+  "about": "Starknet's mark is a four-pointed star, and its chain sells proofs rather than trust, so its familiar is a shard: a faceted navy body cut into hard planes, a salmon star for a crest, and a lattice tail that hangs like a chandelier. Creature frame: x to its left, y up, z forward.",
+  "plan": "spectre",
+  "medium": "land",
+  "palette": {
+    "body": "#0C0C4F",
+    "light": "#EB796B",
+    "dark": "#1B1B6E",
+    "ink": "#05051F"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        1,
+        0.14
+      ],
+      "idleTilt": 4
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "star": {
+      "pivot": "head"
+    },
+    "lattice": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "core",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.58,
+        0
+      ],
+      "scale": [
+        0.38,
+        0.44,
+        0.36
+      ],
+      "bumps": [
+        {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "width": 0.35,
+          "height": 0.2,
+          "mirror": true
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.35,
+          "height": 0.2,
+          "mirror": true
+        },
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.4,
+          "height": 0.18
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.5,
+          "height": -0.2
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "face-plate",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.62,
+        0.3
+      ],
+      "scale": [
+        0.22,
+        0.26,
+        0.08
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.3
+        }
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1.02,
+        0.12
+      ],
+      "scale": [
+        0.26,
+        0.22,
+        0.24
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.45,
+          "height": 0.22
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.6,
+          "height": -0.12
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "star",
+      "role": "crest",
+      "group": "star",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          1.3,
+          0.12
+        ],
+        [
+          0.02,
+          1.42,
+          0.1
+        ],
+        [
+          0,
+          1.54,
+          0.08
+        ]
+      ],
+      "radius": [
+        0.06,
+        0.015
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "point",
+      "role": "ear",
+      "group": "star",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.06,
+          1.35,
+          0.12
+        ],
+        [
+          0.2,
+          1.4,
+          0.1
+        ],
+        [
+          0.3,
+          1.42,
+          0.08
+        ]
+      ],
+      "radius": [
+        0.045,
+        0.012
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "arm",
+      "role": "arm",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.32,
+          0.66,
+          0.08
+        ],
+        [
+          0.46,
+          0.56,
+          0.18
+        ],
+        [
+          0.5,
+          0.44,
+          0.24
+        ]
+      ],
+      "radius": [
+        0.08,
+        0.04
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "lattice",
+      "role": "tail",
+      "group": "lattice",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.12,
+          0.34,
+          -0.26
+        ],
+        [
+          0.18,
+          0.2,
+          -0.4
+        ],
+        [
+          0.1,
+          0.08,
+          -0.48
+        ]
+      ],
+      "radius": [
+        0.05,
+        0.015
+      ],
+      "paint": "light"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.04,
+      "scale": 1.1
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 0.95
+    },
+    "blush": {
+      "lateral": 0.62,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.96,
+    "seconds": 0.96,
+    "rest": 1.2,
+    "arc": 1.44,
+    "pause": 1.5
+  },
+  "signature": [
+    "crest",
+    "tail"
+  ]
+}

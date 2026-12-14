@@ -1,0 +1,298 @@
+{
+  "id": "paypal-usd",
+  "name": "PayPal USD",
+  "epithet": "the double hare",
+  "lore": "PayPal USD has two ears and one balance, and it will not move until both agree. It settles everything in a day and apologises for the two it once took.",
+  "about": "PayPal USD's mark is the double P, and PayPal's pair of letters reads as a pair of ears, so its familiar is a hare: a lean blue body, two long ears that overlap into a P, big hind feet, and a puff tail.",
+  "plan": "quadruped",
+  "medium": "land",
+  "palette": {
+    "body": "#003087",
+    "light": "#8FC0FF",
+    "dark": "#001C4D",
+    "ink": "#000E26"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        1,
+        0.2
+      ],
+      "idleTilt": 6
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ears": {
+      "pivot": "head"
+    },
+    "tail": {
+      "pivot": "body"
+    },
+    "legs": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "body",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.56,
+        0
+      ],
+      "scale": [
+        0.34,
+        0.36,
+        0.42
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.8,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.9,
+          "height": -0.2
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.7,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "chest",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.52,
+        0.26
+      ],
+      "scale": [
+        0.22,
+        0.26,
+        0.14
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.7,
+          "height": 0.16
+        }
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1.02,
+        0.22
+      ],
+      "scale": [
+        0.26,
+        0.24,
+        0.24
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "ear.inner",
+      "role": "crest",
+      "group": "ears",
+      "kind": "tube",
+      "points": [
+        [
+          0.09,
+          1.2,
+          0.18
+        ],
+        [
+          0.12,
+          1.46,
+          0.14
+        ],
+        [
+          0.1,
+          1.66,
+          0.1
+        ]
+      ],
+      "radius": [
+        0.06,
+        0.04
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "ear.outer",
+      "role": "ear",
+      "group": "ears",
+      "kind": "tube",
+      "points": [
+        [
+          0.22,
+          1.18,
+          0.16
+        ],
+        [
+          0.3,
+          1.4,
+          0.12
+        ],
+        [
+          0.3,
+          1.58,
+          0.08
+        ]
+      ],
+      "radius": [
+        0.055,
+        0.035
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "foot",
+      "role": "paw",
+      "group": "legs",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.26,
+        0.1,
+        0.26
+      ],
+      "scale": [
+        0.1,
+        0.08,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.6,
+          "height": 0.2
+        }
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "tail",
+      "kind": "blob",
+      "at": [
+        0,
+        0.62,
+        -0.42
+      ],
+      "scale": [
+        0.1,
+        0.1,
+        0.08
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            -1
+          ],
+          "width": 0.6,
+          "height": 0.26
+        }
+      ],
+      "paint": "light"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.04,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.36,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.64,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 1.3,
+    "seconds": 0.8,
+    "rest": 0.9,
+    "arc": 1.5,
+    "pause": 0.9
+  },
+  "signature": [
+    "crest",
+    "ear"
+  ]
+}

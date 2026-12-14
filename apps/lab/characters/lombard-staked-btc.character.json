@@ -1,0 +1,298 @@
+{
+  "id": "lombard-staked-btc",
+  "name": "Lombard Staked BTC",
+  "epithet": "the vine bearer",
+  "lore": "Lombard Staked BTC put the coin in the ground and something grew. It now carries the vine everywhere and refuses to say what will fruit.",
+  "about": "Lombard stakes bitcoin and issues a receipt, and its palette is a fresh green, so its familiar is a grower: a coin body with a climbing vine wrapped around it, leaf tufts, and a root tail that keeps it planted.",
+  "plan": "shelled",
+  "medium": "land",
+  "palette": {
+    "body": "#00E676",
+    "vine": "#0E3824",
+    "leaf": "#B8FFD9",
+    "ink": "#031A10"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        1,
+        0.12
+      ],
+      "idleTilt": 6
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "vine": {
+      "pivot": "body"
+    },
+    "root": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "coin",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.6,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.44,
+        0.38
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.18
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "sprout",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.6,
+        0.28
+      ],
+      "scale": [
+        0.18,
+        0.2,
+        0.08
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.6,
+          "height": 0.2
+        }
+      ],
+      "paint": "leaf"
+    },
+    {
+      "name": "vine",
+      "role": "arc",
+      "group": "vine",
+      "kind": "tube",
+      "points": [
+        [
+          -0.34,
+          0.3,
+          0.1
+        ],
+        [
+          -0.24,
+          0.62,
+          0.16
+        ],
+        [
+          0.02,
+          0.86,
+          0.12
+        ],
+        [
+          0.3,
+          0.7,
+          0.06
+        ],
+        [
+          0.34,
+          0.4,
+          0.02
+        ]
+      ],
+      "radius": [
+        0.04,
+        0.03
+      ],
+      "paint": "vine"
+    },
+    {
+      "name": "leaf",
+      "role": "crest",
+      "group": "vine",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.24,
+        0.86,
+        0.1
+      ],
+      "scale": [
+        0.1,
+        0.05,
+        0.07
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.6,
+          "height": 0.22
+        }
+      ],
+      "paint": "leaf"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1.02,
+        0.1
+      ],
+      "scale": [
+        0.29,
+        0.25,
+        0.26
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.12
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "tuft",
+      "role": "ear",
+      "group": "head",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.12,
+          1.22,
+          0.08
+        ],
+        [
+          0.18,
+          1.34,
+          0.06
+        ],
+        [
+          0.24,
+          1.4,
+          0.04
+        ]
+      ],
+      "radius": [
+        0.04,
+        0.015
+      ],
+      "paint": "vine"
+    },
+    {
+      "name": "root",
+      "role": "tail",
+      "group": "root",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.1,
+          0.24,
+          -0.2
+        ],
+        [
+          0.18,
+          0.12,
+          -0.3
+        ],
+        [
+          0.14,
+          0.03,
+          -0.36
+        ]
+      ],
+      "radius": [
+        0.05,
+        0.02
+      ],
+      "paint": "vine"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.02,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.36,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.64,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 1.3,
+    "seconds": 0.8,
+    "rest": 1.2,
+    "arc": 1.5,
+    "pause": 1.2
+  },
+  "signature": [
+    "arc",
+    "ear"
+  ]
+}

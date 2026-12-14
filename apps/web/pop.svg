@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="pop-entry-t pop-entry-d"><title id="pop-entry-t">Pawkaroo · Peek &amp; Hop</title><desc id="pop-entry-d">Pop looks around, blinks and hops once.</desc><style>
+.pop-entry-body{transform-origin:128px 242px;animation:pop-entry-hop 2.4s cubic-bezier(.36,0,.24,1) both}
+.pop-entry-eyes{transform-origin:153px 160px;animation:pop-entry-peek 2.4s ease-in-out both}
+@keyframes pop-entry-peek{0%,9%,46%,76%,91%,100%{transform:none}18%,31%{transform:translate(-47px,-8px)}39%{transform:scaleY(.09)}59%{transform:translate(1px,-13px)}83%{transform:scaleY(.12)}}
+@keyframes pop-entry-hop{0%,41%,89%,100%{transform:none}49%{transform:scale(1.055,.84)}60%{transform:translateY(-28px) rotate(5deg) scale(.96,1.04)}71%{transform:scale(1.06,.87)}79%{transform:translateY(-5px) scale(.99,1.02)}}
+@media (prefers-reduced-motion: reduce){.pop-entry-body,.pop-entry-eyes{animation:none}}
+</style><defs><mask id="pop-entry-cut"><rect width="256" height="256" fill="white"/><g class="pop-entry-eyes"><circle cx="128" cy="160" r="17" fill="black"/><circle cx="178" cy="160" r="17" fill="black"/></g></mask></defs><g transform="translate(32 40)"><g class="pop-entry-body"><path fill="#fff7e5" mask="url(#pop-entry-cut)" d="M48 132C6 115 -3 73 20 54C43 35 81 48 94 79C86 32 107 7 138 7C169 7 193 38 172 88C210 37 262 74 245 118Q234 145 206 148C254 188 222 258 161 241C127 230 124 226 85 236C21 253 -1 174 48 132Z"/></g></g></svg>

@@ -1,0 +1,21 @@
+.park-river__current {
+  opacity: .31;
+}
+
+.park-river__echo {
+  stroke-width: .54;
+  opacity: .62;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #home[data-ambient="active"] .park-river__current {
+    animation: park-river-current var(--current-time) linear var(--current-delay) infinite;
+  }
+}
+
+@keyframes park-river-current {
+  0% { opacity: 0; transform: translate(0, 0); }
+  23% { opacity: .68; }
+  68% { opacity: .54; }
+  100% { opacity: 0; transform: translate(var(--current-x), var(--current-y)); }
+}

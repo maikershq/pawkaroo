@@ -1,0 +1,296 @@
+{
+  "id": "agora-dollar",
+  "name": "Agora",
+  "epithet": "the stall keeper",
+  "lore": "Agora keeps a stall in the middle of the square and sells nothing until everyone has arrived. It remembers every price ever quoted across its counter.",
+  "about": "Agora is a marketplace, so its familiar is a stall: an olive awning for a crest, a counter body with a coin slot, and a stool for a tail.",
+  "plan": "shelled",
+  "medium": "land",
+  "palette": {
+    "body": "#9A9350",
+    "cloth": "#F2EBC0",
+    "wood": "#4A4620",
+    "ink": "#1A1808"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.94,
+        0.14
+      ],
+      "idleTilt": 4
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "awning": {
+      "pivot": "head"
+    },
+    "counter": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "counter",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        0.44,
+        0.3,
+        0.34
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": -0.24
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.4,
+          "height": -0.2
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.6,
+          "height": 0.1
+        }
+      ],
+      "paint": "wood"
+    },
+    {
+      "name": "slot",
+      "role": "belly",
+      "group": "counter",
+      "kind": "blob",
+      "at": [
+        0,
+        0.56,
+        0.28
+      ],
+      "scale": [
+        0.06,
+        0.08,
+        0.04
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.4,
+          "height": 0.4
+        }
+      ],
+      "paint": "cloth"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.94,
+        0.12
+      ],
+      "scale": [
+        0.24,
+        0.2,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "awning",
+      "role": "crest",
+      "group": "awning",
+      "kind": "blob",
+      "at": [
+        0,
+        1.16,
+        0.06
+      ],
+      "scale": [
+        0.32,
+        0.06,
+        0.24
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.24
+        }
+      ],
+      "paint": "cloth"
+    },
+    {
+      "name": "arm",
+      "role": "arm",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.34,
+          0.6,
+          0.08
+        ],
+        [
+          0.44,
+          0.5,
+          0.14
+        ],
+        [
+          0.46,
+          0.4,
+          0.18
+        ]
+      ],
+      "radius": [
+        0.055,
+        0.022
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "stool",
+      "role": "tail",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.24,
+        -0.34
+      ],
+      "scale": [
+        0.1,
+        0.06,
+        0.1
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            -1
+          ],
+          "width": 0.5,
+          "height": 0.2
+        }
+      ],
+      "paint": "wood"
+    },
+    {
+      "name": "foot",
+      "role": "leg",
+      "group": "body",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.2,
+        0.08,
+        0.14
+      ],
+      "scale": [
+        0.09,
+        0.06,
+        0.1
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.2
+        }
+      ],
+      "paint": "wood"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.03,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.62,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.96,
+    "seconds": 0.92,
+    "rest": 1.2,
+    "arc": 1.44,
+    "pause": 1.5
+  },
+  "signature": [
+    "crest",
+    "belly"
+  ]
+}

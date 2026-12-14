@@ -1,0 +1,273 @@
+{
+  "id": "zerb-new-token",
+  "name": "Zerb",
+  "epithet": "the newly listed",
+  "lore": "Zerb arrived yesterday and is still deciding what to be. It has a question mark where a crest should be, greets every asset it meets, and takes notes.",
+  "about": "Zerb has no published mark worth tracing, so its familiar says so on purpose: a soft slate hatchling with a question mark for a crest and one bright eye, drawn to be the honest shape of a new listing.",
+  "plan": "spectre",
+  "medium": "land",
+  "palette": {
+    "body": "#6E7B8B",
+    "shell": "#DCE3EC",
+    "mark": "#2C3642",
+    "ink": "#171E26"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.94,
+        0.14
+      ],
+      "idleTilt": 7
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "curl": {
+      "pivot": "head"
+    },
+    "shell": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "egg",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.56,
+        0
+      ],
+      "scale": [
+        0.38,
+        0.44,
+        0.34
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": -0.2
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.5,
+          "height": -0.24
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.6,
+          "height": 0.12
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "shell",
+      "role": "belly",
+      "group": "shell",
+      "kind": "blob",
+      "at": [
+        0,
+        0.5,
+        0.24
+      ],
+      "scale": [
+        0.2,
+        0.24,
+        0.1
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.7,
+          "height": 0.18
+        }
+      ],
+      "paint": "shell"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.96,
+        0.12
+      ],
+      "scale": [
+        0.26,
+        0.22,
+        0.22
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "curl",
+      "role": "crest",
+      "group": "curl",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          1.16,
+          0.1
+        ],
+        [
+          0.1,
+          1.26,
+          0.08
+        ],
+        [
+          0.04,
+          1.34,
+          0.06
+        ],
+        [
+          -0.04,
+          1.28,
+          0.06
+        ]
+      ],
+      "radius": [
+        0.03,
+        0.018
+      ],
+      "paint": "mark"
+    },
+    {
+      "name": "arm",
+      "role": "arm",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.32,
+          0.62,
+          0.1
+        ],
+        [
+          0.42,
+          0.52,
+          0.16
+        ],
+        [
+          0.44,
+          0.42,
+          0.2
+        ]
+      ],
+      "radius": [
+        0.055,
+        0.022
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "foot",
+      "role": "leg",
+      "group": "body",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.18,
+        0.1,
+        0.14
+      ],
+      "scale": [
+        0.09,
+        0.06,
+        0.12
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.2
+        }
+      ],
+      "paint": "shell"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.03,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.62,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 1.2,
+    "seconds": 0.85,
+    "rest": 1.2,
+    "arc": 1.5,
+    "pause": 1.4
+  },
+  "signature": [
+    "crest",
+    "belly"
+  ]
+}

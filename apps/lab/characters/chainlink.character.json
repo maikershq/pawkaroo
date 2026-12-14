@@ -1,0 +1,310 @@
+{
+  "id": "chainlink",
+  "name": "Chainlink",
+  "plan": "spectre",
+  "medium": "air",
+  "float": 0.6,
+  "about": "Chainlink's mark is the blue hexagon link of an oracle network, so its familiar is a hovering link-warden: a faceted hexagonal core, two chain links orbiting at its shoulders, a sensor head under a flat visor, and an anchor cable trailing behind it. Creature frame: x to its left, y up, z forward.",
+  "epithet": "the link-warden",
+  "lore": "Chainlink carries one truth out of six places at once. It speaks in blue hexagons, checks every door twice, and would rather say nothing than guess.",
+  "palette": {
+    "body": "#0847F7",
+    "light": "#6E8CFF",
+    "dark": "#04258C",
+    "ink": "#0B1230"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        1.2,
+        0.1
+      ],
+      "idleTilt": 4
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "links": {
+      "pivot": "body"
+    },
+    "cable": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "core",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.68,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.52,
+        0.38
+      ],
+      "bumps": [
+        {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.14,
+          "mirror": true
+        },
+        {
+          "at": [
+            0.5,
+            0,
+            0.87
+          ],
+          "width": 0.5,
+          "height": 0.14,
+          "mirror": true
+        },
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.9,
+          "height": -0.14
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 1.1,
+          "height": -0.3
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "collar",
+      "role": "crest",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.98,
+        0.04
+      ],
+      "scale": [
+        0.3,
+        0.1,
+        0.26
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.8,
+          "height": 0.16
+        }
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1.24,
+        0.06
+      ],
+      "scale": [
+        0.29,
+        0.26,
+        0.27
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.16
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.1
+        }
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "link",
+      "role": "arc",
+      "group": "links",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.44,
+          0.98,
+          0.06
+        ],
+        [
+          0.58,
+          0.86,
+          0.06
+        ],
+        [
+          0.62,
+          0.68,
+          0.06
+        ],
+        [
+          0.56,
+          0.52,
+          0.06
+        ],
+        [
+          0.44,
+          0.46,
+          0.06
+        ],
+        [
+          0.32,
+          0.56,
+          0.06
+        ],
+        [
+          0.3,
+          0.74,
+          0.06
+        ],
+        [
+          0.36,
+          0.9,
+          0.06
+        ]
+      ],
+      "radius": [
+        0.055,
+        0.06
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "arm",
+      "role": "arm",
+      "group": "links",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.34,
+          0.72,
+          0.16
+        ],
+        [
+          0.46,
+          0.6,
+          0.24
+        ],
+        [
+          0.5,
+          0.5,
+          0.3
+        ]
+      ],
+      "radius": [
+        0.09,
+        0.055
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "cable",
+      "role": "tail",
+      "group": "cable",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.52,
+          -0.24
+        ],
+        [
+          0.04,
+          0.34,
+          -0.4
+        ],
+        [
+          -0.02,
+          0.16,
+          -0.46
+        ],
+        [
+          0.02,
+          0.04,
+          -0.38
+        ]
+      ],
+      "radius": [
+        0.06,
+        0.025
+      ],
+      "paint": "dark"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.02,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.36,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.6,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.7,
+    "seconds": 1.15,
+    "rest": 1.2,
+    "arc": 1.32,
+    "pause": 1.6
+  },
+  "signature": [
+    "arc",
+    "tail"
+  ]
+}

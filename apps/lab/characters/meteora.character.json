@@ -1,0 +1,275 @@
+{
+  "id": "meteora",
+  "name": "Meteora",
+  "epithet": "the falling stone",
+  "lore": "Meteora arrives hot and settles where the liquidity is thinnest. It has burned a groove across three chains and calls each one a landing.",
+  "about": "Meteora's mark is a meteor, so its familiar is one: a lumpy rock body with a molten seam, a fiery plume trailing behind, and two small craters for shoulders.",
+  "plan": "spectre",
+  "medium": "air",
+  "float": 0.5,
+  "palette": {
+    "body": "#E85317",
+    "rock": "#5A3A2E",
+    "molten": "#FFD166",
+    "ink": "#2A1408"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.98,
+        0.14
+      ],
+      "idleTilt": 5
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "plume": {
+      "pivot": "body"
+    },
+    "crater": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "rock",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.62,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.42,
+        0.38
+      ],
+      "bumps": [
+        {
+          "at": [
+            1,
+            0.2,
+            0.4
+          ],
+          "width": 0.4,
+          "height": 0.2,
+          "mirror": true
+        },
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.14
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.22
+        }
+      ],
+      "paint": "rock"
+    },
+    {
+      "name": "seam",
+      "role": "belly",
+      "group": "body",
+      "kind": "tube",
+      "points": [
+        [
+          -0.3,
+          0.54,
+          0.26
+        ],
+        [
+          -0.1,
+          0.62,
+          0.34
+        ],
+        [
+          0.14,
+          0.56,
+          0.32
+        ],
+        [
+          0.3,
+          0.66,
+          0.24
+        ]
+      ],
+      "radius": [
+        0.04,
+        0.03
+      ],
+      "paint": "molten"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1,
+        0.12
+      ],
+      "scale": [
+        0.28,
+        0.26,
+        0.26
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": -0.14
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.7,
+          "height": 0.16
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "crater",
+      "role": "crest",
+      "group": "crater",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.2,
+        1.2,
+        0.1
+      ],
+      "scale": [
+        0.07,
+        0.04,
+        0.07
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": -0.4
+        }
+      ],
+      "paint": "rock"
+    },
+    {
+      "name": "plume",
+      "role": "tail",
+      "group": "plume",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.7,
+          -0.34
+        ],
+        [
+          0.06,
+          0.8,
+          -0.56
+        ],
+        [
+          -0.04,
+          0.86,
+          -0.76
+        ]
+      ],
+      "radius": [
+        0.16,
+        0.02
+      ],
+      "paint": "molten"
+    },
+    {
+      "name": "arm",
+      "role": "arm",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.34,
+          0.66,
+          0.1
+        ],
+        [
+          0.46,
+          0.58,
+          0.2
+        ],
+        [
+          0.48,
+          0.46,
+          0.26
+        ]
+      ],
+      "radius": [
+        0.08,
+        0.04
+      ],
+      "paint": "rock"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.04,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.32,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.64,
+      "vertical": -0.14
+    }
+  },
+  "gait": {
+    "hop": 1.2,
+    "seconds": 0.8,
+    "rest": 1.2,
+    "arc": 1.5,
+    "pause": 1.3
+  },
+  "signature": [
+    "tail",
+    "crest"
+  ]
+}

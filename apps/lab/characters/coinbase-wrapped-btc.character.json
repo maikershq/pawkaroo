@@ -1,0 +1,306 @@
+{
+  "id": "coinbase-wrapped-btc",
+  "name": "Coinbase Wrapped BTC",
+  "epithet": "the shielded carrier",
+  "lore": "Coinbase Wrapped BTC carries the coin in a locked case and the key in its mouth. It has been asked to hurry and explained, politely, that it would rather arrive.",
+  "about": "Coinbase Wrapped BTC is bitcoin custody with a brand on it, so its familiar is a carrier: a square-shouldered blue body with a shield plate on the chest, a latch for the coin it protects, and a ring it holds in its teeth.",
+  "plan": "shelled",
+  "medium": "land",
+  "palette": {
+    "body": "#0052FF",
+    "plate": "#B9CFFF",
+    "case": "#00318F",
+    "ink": "#08132E"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.96,
+        0.16
+      ],
+      "idleTilt": 4
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "shield": {
+      "pivot": "body"
+    },
+    "ring": {
+      "pivot": "head"
+    }
+  },
+  "forms": [
+    {
+      "name": "case",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.6,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.44,
+        0.36
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.45,
+          "height": -0.2
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.45,
+          "height": -0.22
+        },
+        {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "width": 0.4,
+          "height": 0.14,
+          "mirror": true
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "shield",
+      "role": "belly",
+      "group": "shield",
+      "kind": "blob",
+      "at": [
+        0,
+        0.62,
+        0.3
+      ],
+      "scale": [
+        0.26,
+        0.3,
+        0.08
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.6,
+          "height": 0.22
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.18
+        }
+      ],
+      "paint": "plate"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.98,
+        0.14
+      ],
+      "scale": [
+        0.28,
+        0.24,
+        0.26
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": -0.16
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.7,
+          "height": 0.12
+        }
+      ],
+      "paint": "plate"
+    },
+    {
+      "name": "latch",
+      "role": "crest",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.86,
+        0.18
+      ],
+      "scale": [
+        0.14,
+        0.06,
+        0.08
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": 0.2
+        }
+      ],
+      "paint": "case"
+    },
+    {
+      "name": "arm",
+      "role": "arm",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.32,
+          0.68,
+          0.16
+        ],
+        [
+          0.46,
+          0.56,
+          0.24
+        ],
+        [
+          0.48,
+          0.44,
+          0.3
+        ]
+      ],
+      "radius": [
+        0.09,
+        0.05
+      ],
+      "paint": "case"
+    },
+    {
+      "name": "ring",
+      "role": "tail",
+      "group": "ring",
+      "kind": "tube",
+      "points": [
+        [
+          0.06,
+          0.9,
+          0.4
+        ],
+        [
+          0.1,
+          0.84,
+          0.5
+        ],
+        [
+          0.06,
+          0.78,
+          0.44
+        ]
+      ],
+      "radius": [
+        0.025,
+        0.025
+      ],
+      "paint": "plate"
+    },
+    {
+      "name": "foot",
+      "role": "leg",
+      "group": "body",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.24,
+        0.12,
+        0.18
+      ],
+      "scale": [
+        0.12,
+        0.1,
+        0.16
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.2
+        }
+      ],
+      "paint": "case"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.32,
+      "vertical": 0.02,
+      "scale": 1.05
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 0.95
+    },
+    "blush": {
+      "lateral": 0.6,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 1.3,
+    "seconds": 0.8,
+    "rest": 1.2,
+    "arc": 1.5,
+    "pause": 1.2
+  },
+  "signature": [
+    "belly",
+    "tail"
+  ]
+}

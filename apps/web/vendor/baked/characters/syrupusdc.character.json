@@ -1,0 +1,267 @@
+{
+  "id": "syrupusdc",
+  "name": "syrupUSDC",
+  "epithet": "the pouring jug",
+  "lore": "syrupUSDC pours slowly and never spills. Whatever it is paying you arrives in a thin, steady line, and it would like you to notice the line rather than the rate.",
+  "about": "syrupUSDC is USDC left in a pool that drips yield, so its familiar is a jug: an amber body shaped like a syrup bottle, a spout at the shoulder, a rolled label on the belly, and a drip for a tail.",
+  "plan": "shelled",
+  "medium": "land",
+  "palette": {
+    "body": "#E75A28",
+    "syrup": "#7A2A0C",
+    "label": "#FFD9A8",
+    "ink": "#2A0E04"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        1.02,
+        0.12
+      ],
+      "idleTilt": 3
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "spout": {
+      "pivot": "head"
+    },
+    "drip": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "jug",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.56,
+        0
+      ],
+      "scale": [
+        0.36,
+        0.42,
+        0.32
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": -0.3
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.5,
+          "height": -0.16
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "label",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.5,
+        0.22
+      ],
+      "scale": [
+        0.22,
+        0.18,
+        0.08
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.6,
+          "height": 0.16
+        }
+      ],
+      "paint": "label"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1,
+        0.1
+      ],
+      "scale": [
+        0.26,
+        0.22,
+        0.22
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "spout",
+      "role": "crest",
+      "group": "spout",
+      "kind": "tube",
+      "points": [
+        [
+          0.2,
+          1,
+          0.1
+        ],
+        [
+          0.36,
+          1.06,
+          0.12
+        ],
+        [
+          0.44,
+          1.14,
+          0.14
+        ]
+      ],
+      "radius": [
+        0.06,
+        0.025
+      ],
+      "paint": "syrup"
+    },
+    {
+      "name": "drip",
+      "role": "tail",
+      "group": "drip",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.3,
+          -0.28
+        ],
+        [
+          0.04,
+          0.2,
+          -0.38
+        ],
+        [
+          -0.02,
+          0.1,
+          -0.44
+        ]
+      ],
+      "radius": [
+        0.05,
+        0.016
+      ],
+      "paint": "syrup"
+    },
+    {
+      "name": "foot",
+      "role": "leg",
+      "group": "body",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.2,
+        0.1,
+        0.14
+      ],
+      "scale": [
+        0.1,
+        0.07,
+        0.12
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.2
+        }
+      ],
+      "paint": "syrup"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.03,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.62,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.96,
+    "seconds": 0.92,
+    "rest": 1.2,
+    "arc": 1.44,
+    "pause": 1.5
+  },
+  "signature": [
+    "crest",
+    "tail"
+  ]
+}

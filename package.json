@@ -1,0 +1,30 @@
+{
+  "name": "pawkaroo",
+  "version": "0.1.0",
+  "license": "UNLICENSED",
+  "description": "Pawkaroo turns Solana wallet holdings into a creature park powered by CoinGecko API.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node apps/proxy/src/server.mjs",
+    "test": "node --test packages/core/test apps/proxy/test apps/web/test",
+    "import:arena": "node scripts/import-arena.mjs",
+    "brand:audit": "node scripts/brand/audit.mjs",
+    "bundle": "node scripts/bundle-web.mjs",
+    "build:program": "rm -f target/deploy/zoofolio.so && PATH=\"$HOME/.cargo/bin:$PATH\" cargo-build-sbf --manifest-path programs/zoofolio/Cargo.toml --tools-version v1.53 --arch v0",
+    "test:chain": "apps/chain/scripts/run-check.sh",
+    "build:program:devnet": "rm -f target/deploy/zoofolio.so && PATH=\"$HOME/.cargo/bin:$PATH\" cargo-build-sbf --manifest-path programs/zoofolio/Cargo.toml --tools-version v1.53 --arch v3",
+    "deploy:devnet": "npm run build:program:devnet && solana program deploy target/deploy/zoofolio.so --url devnet --program-id target/deploy/zoofolio-keypair.json"
+  },
+  "dependencies": {
+    "@kamino-finance/kliquidity-sdk": "16.0.0",
+    "@orca-so/whirlpools-client": "2.0.0",
+    "@solana-program/system": "0.14.1",
+    "@solana-program/token": "0.16.1",
+    "@solana/kit": "8.3.0",
+    "@solana/web3.js": "1.98.4",
+    "decimal.js": "10.6.0"
+  }
+}

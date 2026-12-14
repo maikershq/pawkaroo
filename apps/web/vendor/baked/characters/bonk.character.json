@@ -1,0 +1,733 @@
+{
+  "id": "bonk",
+  "name": "Bonk",
+  "plan": "quadruped",
+  "visualIdentity": {
+    "species": "dog",
+    "motif": "bonk-fan",
+    "accent": "#FF0000"
+  },
+  "about": "A shiba pup drawn from the Bonk logo's own marks: a 3D shiba head, cream cheeks and brow dots, a black nose, closed happy eyes. Creature frame: x to its left, y up, z forward, feet on y = 0, in units of the app's familiar radius.",
+  "epithet": "the good dog of the chain",
+  "lore": "Bonk runs on pure joy: every candle is a stick to fetch and every dip is a puddle worth jumping in. It guards nothing, greets everyone, and is convinced a wallet is a very good boy.",
+  "palette": {
+    "coat": "#FFA71B",
+    "cream": "#FFF1E6",
+    "ink": "#442523",
+    "ear": "#F4959C",
+    "mark": "#FF0000"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.74,
+        0.18
+      ],
+      "idleTilt": 9,
+      "blend": {
+        "voxel": 0.01,
+        "melt": 14
+      }
+    },
+    "ears": {
+      "pivot": "head"
+    },
+    "marks": {
+      "pivot": "head"
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 18
+      }
+    },
+    "ruff": {
+      "pivot": "head"
+    }
+  },
+  "forms": [
+    {
+      "name": "torso",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.509,
+        -0.15
+      ],
+      "scale": [
+        0.423,
+        0.382,
+        0.556
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            -0.2,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.1
+        },
+        {
+          "at": [
+            0,
+            0.2,
+            -1
+          ],
+          "width": 0.9,
+          "height": -0.1
+        }
+      ],
+      "paint": "coat",
+      "regions": [
+        {
+          "at": [
+            0,
+            -0.065,
+            0.51
+          ],
+          "radii": [
+            0.293,
+            0.313,
+            0.29
+          ],
+          "paint": "cream"
+        },
+        {
+          "at": [
+            0,
+            -0.256,
+            0.08
+          ],
+          "radii": [
+            0.336,
+            0.168,
+            0.406
+          ],
+          "paint": "cream"
+        },
+        {
+          "at": [
+            0,
+            -0.037,
+            0.388
+          ],
+          "radii": [
+            0.317,
+            0.341,
+            0.234
+          ],
+          "paint": "cream"
+        }
+      ]
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1.023,
+        0.39
+      ],
+      "scale": [
+        0.463,
+        0.403,
+        0.421
+      ],
+      "bumps": [
+        {
+          "at": [
+            0.75,
+            -0.5,
+            0.3
+          ],
+          "width": 0.75,
+          "height": 0.1,
+          "mirror": true
+        },
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.9,
+          "height": -0.06
+        }
+      ],
+      "paint": "coat",
+      "regions": [
+        {
+          "at": [
+            0.203,
+            -0.164,
+            0.238
+          ],
+          "radii": [
+            0.265,
+            0.162,
+            0.26
+          ],
+          "paint": "cream",
+          "mirror": true
+        },
+        {
+          "at": [
+            0.144,
+            -0.235,
+            0.055
+          ],
+          "radii": [
+            0.234,
+            0.159,
+            0.217
+          ],
+          "paint": "cream",
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "name": "muzzle",
+      "role": "muzzle",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.931,
+        0.79
+      ],
+      "scale": [
+        0.177,
+        0.139,
+        0.166
+      ],
+      "paint": "cream"
+    },
+    {
+      "name": "ear",
+      "role": "ear",
+      "group": "ears",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.227,
+          1.25,
+          0.351
+        ],
+        [
+          0.318,
+          1.475,
+          0.326
+        ],
+        [
+          0.383,
+          1.636,
+          0.309
+        ]
+      ],
+      "radius": [
+        0.168,
+        0.034
+      ],
+      "aspect": [
+        1,
+        0.624
+      ],
+      "paint": "coat",
+      "cap": 0.16
+    },
+    {
+      "name": "ear.inner",
+      "role": "ear-inner",
+      "group": "ears",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.248,
+          1.303,
+          0.414
+        ],
+        [
+          0.318,
+          1.46,
+          0.392
+        ],
+        [
+          0.367,
+          1.568,
+          0.362
+        ]
+      ],
+      "radius": [
+        0.098,
+        0.024
+      ],
+      "aspect": [
+        1,
+        0.52
+      ],
+      "paint": "ear",
+      "ink": false,
+      "cap": 0.14
+    },
+    {
+      "name": "mark.left.stem",
+      "role": "mark-left",
+      "group": "marks",
+      "kind": "tube",
+      "points": [
+        [
+          -0.2144,
+          1.774,
+          0.466
+        ],
+        [
+          -0.2404,
+          2.073,
+          0.473
+        ]
+      ],
+      "radius": [
+        0.035,
+        0.092
+      ],
+      "paint": "mark",
+      "ink": false,
+      "cap": 0.26
+    },
+    {
+      "name": "mark.left.dot",
+      "role": "mark-dot",
+      "group": "marks",
+      "kind": "blob",
+      "at": [
+        -0.21,
+        1.644,
+        0.466
+      ],
+      "scale": [
+        0.048,
+        0.048,
+        0.045
+      ],
+      "paint": "mark",
+      "ink": false
+    },
+    {
+      "name": "mark.middle.stem",
+      "role": "mark-middle",
+      "group": "marks",
+      "kind": "tube",
+      "points": [
+        [
+          0.0092,
+          1.765,
+          0.466
+        ],
+        [
+          0.1042,
+          2.074,
+          0.473
+        ]
+      ],
+      "radius": [
+        0.035,
+        0.092
+      ],
+      "paint": "mark",
+      "ink": false,
+      "cap": 0.26
+    },
+    {
+      "name": "mark.middle.dot",
+      "role": "mark-dot",
+      "group": "marks",
+      "kind": "blob",
+      "at": [
+        -0.007,
+        1.635,
+        0.466
+      ],
+      "scale": [
+        0.048,
+        0.048,
+        0.045
+      ],
+      "paint": "mark",
+      "ink": false
+    },
+    {
+      "name": "mark.right.stem",
+      "role": "mark-right",
+      "group": "marks",
+      "kind": "tube",
+      "points": [
+        [
+          0.2249,
+          1.74,
+          0.466
+        ],
+        [
+          0.4069,
+          1.925,
+          0.473
+        ]
+      ],
+      "radius": [
+        0.035,
+        0.077
+      ],
+      "paint": "mark",
+      "ink": false,
+      "cap": 0.26
+    },
+    {
+      "name": "mark.right.dot",
+      "role": "mark-dot",
+      "group": "marks",
+      "kind": "blob",
+      "at": [
+        0.194,
+        1.61,
+        0.466
+      ],
+      "scale": [
+        0.043,
+        0.043,
+        0.045
+      ],
+      "paint": "mark",
+      "ink": false
+    },
+    {
+      "name": "leg.front",
+      "role": "leg",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.221,
+          0.08,
+          0.161
+        ],
+        [
+          0.221,
+          0.48,
+          0.161
+        ]
+      ],
+      "radius": [
+        0.119,
+        0.153
+      ],
+      "paint": "coat",
+      "cap": 0.17
+    },
+    {
+      "name": "leg.back",
+      "role": "leg",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.236,
+          0.08,
+          -0.433
+        ],
+        [
+          0.236,
+          0.48,
+          -0.433
+        ]
+      ],
+      "radius": [
+        0.119,
+        0.153
+      ],
+      "paint": "coat",
+      "cap": 0.17
+    },
+    {
+      "name": "haunch",
+      "role": "haunch",
+      "group": "body",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.258,
+        0.453,
+        -0.412
+      ],
+      "scale": [
+        0.166,
+        0.212,
+        0.244
+      ],
+      "paint": "coat"
+    },
+    {
+      "name": "paw.front",
+      "role": "paw",
+      "group": "body",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.221,
+        0.099,
+        0.206
+      ],
+      "scale": [
+        0.142,
+        0.102,
+        0.164
+      ],
+      "paint": "cream"
+    },
+    {
+      "name": "paw.back",
+      "role": "paw",
+      "group": "body",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.236,
+        0.099,
+        -0.388
+      ],
+      "scale": [
+        0.142,
+        0.102,
+        0.164
+      ],
+      "paint": "cream"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "body",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.593,
+          -0.558
+        ],
+        [
+          -0.091,
+          0.883,
+          -1.108
+        ],
+        [
+          -0.177,
+          1.401,
+          -1.115
+        ],
+        [
+          -0.193,
+          1.411,
+          -0.664
+        ],
+        [
+          -0.173,
+          1.082,
+          -0.633
+        ]
+      ],
+      "radius": [
+        0.165,
+        0.135
+      ],
+      "paint": "coat",
+      "regions": [
+        {
+          "at": [
+            -0.173,
+            1.194,
+            -0.687
+          ],
+          "radii": [
+            0.22,
+            0.243,
+            0.251
+          ],
+          "paint": "cream"
+        }
+      ],
+      "cap": 0.14
+    },
+    {
+      "name": "cheek.sweep",
+      "role": "ruff",
+      "group": "ruff",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.326,
+          0.959,
+          0.457
+        ],
+        [
+          0.47,
+          0.94,
+          0.384
+        ],
+        [
+          0.571,
+          1.067,
+          0.309
+        ]
+      ],
+      "radius": [
+        0.091,
+        0.016
+      ],
+      "aspect": [
+        0.93,
+        0.89
+      ],
+      "paint": "cream",
+      "ink": false,
+      "cap": 0.16
+    },
+    {
+      "name": "cheek.tuft",
+      "role": "ruff",
+      "group": "ruff",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.309,
+          0.874,
+          0.445
+        ],
+        [
+          0.454,
+          0.876,
+          0.348
+        ],
+        [
+          0.526,
+          0.972,
+          0.291
+        ]
+      ],
+      "radius": [
+        0.078,
+        0.016
+      ],
+      "aspect": [
+        0.93,
+        0.89
+      ],
+      "paint": "cream",
+      "ink": false,
+      "cap": 0.16
+    },
+    {
+      "name": "cheek.mantle",
+      "role": "ruff",
+      "group": "ruff",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.334,
+          1.031,
+          0.422
+        ],
+        [
+          0.427,
+          1.045,
+          0.348
+        ],
+        [
+          0.485,
+          1.061,
+          0.303
+        ]
+      ],
+      "radius": [
+        0.051,
+        0.016
+      ],
+      "aspect": [
+        0.93,
+        0.89
+      ],
+      "paint": "coat",
+      "ink": false,
+      "cap": 0.16
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.409,
+      "vertical": 0.16,
+      "scale": 1.095,
+      "ratio": 1.065
+    },
+    "mouth": {
+      "vertical": -0.5,
+      "width": 0.94
+    },
+    "blush": {
+      "lateral": 0.7,
+      "vertical": -0.065,
+      "scale": 0.99
+    },
+    "brows": {
+      "lateral": 0.34,
+      "vertical": 0.44,
+      "size": [
+        0.035,
+        0.021
+      ],
+      "paint": "cream"
+    },
+    "nose": {
+      "vertical": -0.193,
+      "size": [
+        0.078,
+        0.054,
+        0.047
+      ],
+      "paint": "ink"
+    }
+  },
+  "medium": "land",
+  "gait": {
+    "hop": 1.3,
+    "seconds": 0.8,
+    "rest": 0.6,
+    "arc": 1.5,
+    "pause": 0.8
+  },
+  "signature": [
+    "ear",
+    "mark-left",
+    "mark-middle",
+    "mark-right",
+    "ruff"
+  ],
+  "notes": [
+    "From the logo: a shiba head in 3D, cream cheeks and brow dots, a black nose, closed happy eyes, a tilt of about ten degrees.",
+    "From the brand: the dog coin of the people, a playful pack (bonkcoin.com, read 2026-12-11).",
+    "From the logo: three separate #FF0000 exclamation marks crown the shiba — left nearly upright, middle tilted right, right tilted further right — with one dot each.",
+    "Motion (for the app, not shown here): bouncy hops, a head tilt like the logo's, a tail that wags; a tap is a bonk."
+  ],
+  "finish": "vinyl"
+}

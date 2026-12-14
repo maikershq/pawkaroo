@@ -1,0 +1,274 @@
+{
+  "id": "tether-gold",
+  "name": "Tether Gold",
+  "epithet": "the winged ounce",
+  "lore": "Tether Gold is the same ounce, in the air, on its own. It circles the vault once an hour to check that the bar it remembers is still there.",
+  "about": "Tether Gold is gold with wings on it, so its familiar is a winged coin: a heavy gold disc with a milled edge, two small feathered wings, and a ring that hangs beneath it. It hovers rather than walks.",
+  "plan": "spectre",
+  "medium": "air",
+  "float": 0.62,
+  "palette": {
+    "body": "#D09803",
+    "light": "#FFE9A8",
+    "dark": "#6B4C02",
+    "ink": "#2A1C00"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.94,
+        0.14
+      ],
+      "idleTilt": 4
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "wings": {
+      "pivot": "body"
+    },
+    "ring": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "coin",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.62,
+        0
+      ],
+      "scale": [
+        0.44,
+        0.44,
+        0.16
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.12
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.12
+        },
+        {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.12,
+          "mirror": true
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "mill",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.62,
+        0.14
+      ],
+      "scale": [
+        0.24,
+        0.24,
+        0.05
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.22
+        }
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.96,
+        0.06
+      ],
+      "scale": [
+        0.24,
+        0.2,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "wing",
+      "role": "wing",
+      "group": "wings",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.4,
+          0.72,
+          0
+        ],
+        [
+          0.62,
+          0.84,
+          -0.04
+        ],
+        [
+          0.8,
+          0.8,
+          -0.14
+        ],
+        [
+          0.68,
+          0.68,
+          -0.2
+        ]
+      ],
+      "radius": [
+        0.08,
+        0.02
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "ring",
+      "role": "arc",
+      "group": "ring",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.3,
+          0.04
+        ],
+        [
+          0.04,
+          0.2,
+          0.02
+        ],
+        [
+          -0.02,
+          0.12,
+          0
+        ]
+      ],
+      "radius": [
+        0.03,
+        0.02
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "body",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.62,
+          -0.18
+        ],
+        [
+          0.06,
+          0.5,
+          -0.34
+        ],
+        [
+          -0.04,
+          0.42,
+          -0.44
+        ]
+      ],
+      "radius": [
+        0.04,
+        0.015
+      ],
+      "paint": "dark"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.04,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.32,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.64,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.7,
+    "seconds": 1.15,
+    "rest": 1.2,
+    "arc": 1.08,
+    "pause": 1.6
+  },
+  "signature": [
+    "wing",
+    "arc"
+  ]
+}

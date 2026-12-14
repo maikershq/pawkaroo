@@ -1,0 +1,321 @@
+{
+  "id": "euro-coin",
+  "name": "Euro Coin",
+  "epithet": "the star ring",
+  "lore": "Euro Coin carries a ring of stars it did not count itself. It will lend you a euro in any of the countries it remembers, and it remembers all of them.",
+  "about": "Euro Coin's mark is the euro sign ringed with stars, so its familiar is a coin with a constellation around it: a blue disc, five raised stars on a thin ring, and a small escutcheon on the brow.",
+  "plan": "shelled",
+  "medium": "land",
+  "palette": {
+    "body": "#0B53BF",
+    "star": "#ACC4E9",
+    "dark": "#062F6E",
+    "ink": "#020C22"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.94,
+        0.12
+      ],
+      "idleTilt": 4
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ring": {
+      "pivot": "body"
+    },
+    "stars": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "disc",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.6,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.44,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.12
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.12
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "face-plate",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.58,
+        0.18
+      ],
+      "scale": [
+        0.24,
+        0.26,
+        0.05
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.2
+        }
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.94,
+        0.08
+      ],
+      "scale": [
+        0.24,
+        0.2,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "star"
+    },
+    {
+      "name": "ring",
+      "role": "arc",
+      "group": "ring",
+      "kind": "tube",
+      "points": [
+        [
+          0.4,
+          0.8,
+          0.06
+        ],
+        [
+          0.46,
+          0.6,
+          0.06
+        ],
+        [
+          0.4,
+          0.4,
+          0.06
+        ],
+        [
+          0.24,
+          0.3,
+          0.06
+        ]
+      ],
+      "radius": [
+        0.02,
+        0.02
+      ],
+      "paint": "star"
+    },
+    {
+      "name": "star",
+      "role": "crest",
+      "group": "stars",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.34,
+        0.86,
+        0.1
+      ],
+      "scale": [
+        0.05,
+        0.05,
+        0.03
+      ],
+      "bumps": [
+        {
+          "at": [
+            1,
+            0.6,
+            0
+          ],
+          "width": 0.4,
+          "height": 0.3
+        }
+      ],
+      "paint": "star"
+    },
+    {
+      "name": "star.low",
+      "role": "ear",
+      "group": "stars",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.34,
+        0.36,
+        0.1
+      ],
+      "scale": [
+        0.045,
+        0.045,
+        0.03
+      ],
+      "bumps": [
+        {
+          "at": [
+            1,
+            -0.4,
+            0
+          ],
+          "width": 0.4,
+          "height": 0.3
+        }
+      ],
+      "paint": "star"
+    },
+    {
+      "name": "foot",
+      "role": "leg",
+      "group": "body",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.22,
+        0.1,
+        0.12
+      ],
+      "scale": [
+        0.1,
+        0.08,
+        0.12
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.2
+        }
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "body",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.6,
+          -0.2
+        ],
+        [
+          0.06,
+          0.5,
+          -0.32
+        ],
+        [
+          -0.02,
+          0.42,
+          -0.36
+        ]
+      ],
+      "radius": [
+        0.035,
+        0.015
+      ],
+      "paint": "star"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.38,
+      "vertical": 0.04,
+      "scale": 1.05
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.68,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 1.08,
+    "seconds": 0.92,
+    "rest": 1.2,
+    "arc": 1.5,
+    "pause": 1.5
+  },
+  "signature": [
+    "arc",
+    "crest"
+  ]
+}

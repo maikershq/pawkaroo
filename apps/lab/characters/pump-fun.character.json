@@ -1,0 +1,310 @@
+{
+  "id": "pump-fun",
+  "name": "Pump.fun",
+  "epithet": "the pressure keeper",
+  "lore": "Pump.fun primes everything it meets and lets go at exactly the wrong moment. It has no opinions about what it launches, only that the gauge reads full.",
+  "about": "Pump.fun's mark is a pump, and its job is to launch things, so its familiar is a pressure pump: a round green tank with a side handle, a gauge on the crest that reads full, a nozzle snout, and a hose for a tail. Creature frame: x to its left, y up, z forward.",
+  "plan": "quadruped",
+  "medium": "land",
+  "palette": {
+    "body": "#7BE04F",
+    "light": "#C8F5A8",
+    "dark": "#2C6B1E",
+    "ink": "#10240C"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        1.02,
+        0.16
+      ],
+      "idleTilt": 6
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "gauge": {
+      "pivot": "head"
+    },
+    "hose": {
+      "pivot": "body"
+    },
+    "legs": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "tank",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.62,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.46,
+        0.4
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.8,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.9,
+          "height": -0.24
+        },
+        {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "width": 0.6,
+          "height": 0.1,
+          "mirror": true
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "handle",
+      "role": "arm",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.4,
+          0.86,
+          0
+        ],
+        [
+          0.58,
+          0.8,
+          0.02
+        ],
+        [
+          0.58,
+          0.6,
+          0.02
+        ],
+        [
+          0.42,
+          0.54,
+          0
+        ]
+      ],
+      "radius": [
+        0.05,
+        0.05
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.98,
+        0.14
+      ],
+      "scale": [
+        0.3,
+        0.24,
+        0.28
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.14
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.12
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "nozzle",
+      "role": "muzzle",
+      "group": "head",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.94,
+          0.34
+        ],
+        [
+          0,
+          0.98,
+          0.5
+        ],
+        [
+          0.02,
+          1.04,
+          0.62
+        ]
+      ],
+      "radius": [
+        0.12,
+        0.07
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "gauge",
+      "role": "crest",
+      "group": "gauge",
+      "kind": "blob",
+      "at": [
+        0,
+        1.22,
+        0.1
+      ],
+      "scale": [
+        0.16,
+        0.14,
+        0.1
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": 0.16
+        }
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "leg",
+      "role": "leg",
+      "group": "legs",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.24,
+          0.32,
+          0.14
+        ],
+        [
+          0.25,
+          0.16,
+          0.16
+        ],
+        [
+          0.25,
+          0.05,
+          0.18
+        ]
+      ],
+      "radius": [
+        0.11,
+        0.09
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "hose",
+      "role": "tail",
+      "group": "hose",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.6,
+          -0.36
+        ],
+        [
+          0.1,
+          0.52,
+          -0.56
+        ],
+        [
+          -0.02,
+          0.4,
+          -0.66
+        ],
+        [
+          0.06,
+          0.3,
+          -0.6
+        ]
+      ],
+      "radius": [
+        0.07,
+        0.03
+      ],
+      "paint": "dark"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.36,
+      "vertical": 0.08,
+      "scale": 1.2
+    },
+    "mouth": {
+      "vertical": -0.36,
+      "width": 1.15
+    },
+    "blush": {
+      "lateral": 0.66,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 1.3,
+    "seconds": 0.8,
+    "rest": 1.1,
+    "arc": 1.5,
+    "pause": 1
+  },
+  "signature": [
+    "crest",
+    "tail"
+  ]
+}

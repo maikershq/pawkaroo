@@ -1,0 +1,75 @@
+{
+  "size": 1536,
+  "depthSize": 768,
+  "habitat": {
+    "biome": "glacier",
+    "weather": "clear"
+  },
+  "camera": {
+    "position": [
+      16.0,
+      15.76,
+      16.0
+    ],
+    "target": [
+      0.0,
+      0.56,
+      -0.0
+    ],
+    "orthoScale": 6.760000228881836,
+    "near": 1.0,
+    "far": 60.0
+  },
+  "sun": {
+    "direction": [
+      0.41942,
+      -0.86506,
+      -0.27525
+    ],
+    "colour": [
+      1.0,
+      0.8600000143051147,
+      0.7300000190734863
+    ],
+    "strength": 1.25
+  },
+  "perch": [
+    0.4879,
+    0.075,
+    0.99702
+  ],
+  "ground": {
+    "size": 192,
+    "x0": -2.27,
+    "x1": 2.27,
+    "y0": -2.27,
+    "y1": 2.27,
+    "low": -2.0,
+    "high": 3.0
+  },
+  "sunView": {
+    "size": 512,
+    "orthoScale": 8.0,
+    "near": 1.0,
+    "far": 60.0,
+    "position": [
+      -12.58266,
+      26.25173,
+      8.25737
+    ],
+    "target": [
+      0.0,
+      0.3,
+      -0.0
+    ],
+    "depth": "packed as the iso depth map; up = world up, as three.js lookAt"
+  },
+  "files": {
+    "plate": "plate.webp",
+    "depth": "depth.webp",
+    "env": "env.webp",
+    "mask": "mask.webp",
+    "ground": "ground.webp",
+    "sun": "sun.webp"
+  }
+}

@@ -1,0 +1,1797 @@
+[
+  {
+    "id": "tether",
+    "coingeckoId": "tether",
+    "mint": null,
+    "symbol": "USDT",
+    "name": "Tether",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.999424,
+    "change24hPct": -0.01191,
+    "marketCapUsd": 171794749384,
+    "volumeUsd": 42462015154,
+    "liquidityUsd": 42462015154,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 4307,
+    "volatilityPct": 0.53,
+    "drawdownPct": 0.05,
+    "palette": [
+      "#009393"
+    ]
+  },
+  {
+    "id": "usd-coin",
+    "coingeckoId": "usd-coin",
+    "mint": null,
+    "symbol": "USDC",
+    "name": "USDC",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.99965,
+    "change24hPct": -0.00614,
+    "marketCapUsd": 69533495297,
+    "volumeUsd": 12112094530,
+    "liquidityUsd": 12112094530,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2990,
+    "volatilityPct": 0.37,
+    "drawdownPct": 0.04,
+    "palette": [
+      "#0b53bf",
+      "#b9ceec"
+    ]
+  },
+  {
+    "id": "solana",
+    "coingeckoId": "solana",
+    "mint": null,
+    "symbol": "SOL",
+    "name": "Solana",
+    "assetClass": "coin",
+    "priceUsd": 57,
+    "change24hPct": -3.61017,
+    "marketCapUsd": 33871314145,
+    "volumeUsd": 2692262523,
+    "liquidityUsd": 2692262523,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2436,
+    "volatilityPct": 69.26,
+    "drawdownPct": 53.33,
+    "palette": [
+      "#28e0b4",
+      "#7f5eef",
+      "#4da3d0"
+    ]
+  },
+  {
+    "id": "usds",
+    "coingeckoId": "usds",
+    "mint": null,
+    "symbol": "USDS",
+    "name": "USDS",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.999978,
+    "change24hPct": -0.01232,
+    "marketCapUsd": 7070752036,
+    "volumeUsd": 349056857,
+    "liquidityUsd": 349056857,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/39926/large/usds.webp?1726666683",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 808,
+    "volatilityPct": 1.13,
+    "drawdownPct": 0.1
+  },
+  {
+    "id": "chainlink",
+    "coingeckoId": "chainlink",
+    "mint": null,
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "assetClass": "onchain-token",
+    "priceUsd": 7.21,
+    "change24hPct": -1.46248,
+    "marketCapUsd": 5528062957,
+    "volumeUsd": 202544692,
+    "liquidityUsd": 202544692,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume"
+    ],
+    "ageDays": 3373,
+    "volatilityPct": 72.42,
+    "drawdownPct": 53.35,
+    "palette": [
+      "#0847f7"
+    ]
+  },
+  {
+    "id": "wrapped-bitcoin",
+    "coingeckoId": "wrapped-bitcoin",
+    "mint": null,
+    "symbol": "WBTC",
+    "name": "Wrapped Bitcoin",
+    "assetClass": "onchain-token",
+    "priceUsd": 46965,
+    "change24hPct": -1.13292,
+    "marketCapUsd": 5519909932,
+    "volumeUsd": 156703297,
+    "liquidityUsd": 156703297,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/7598/large/WBTCLOGO.png?1764496367",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2871,
+    "volatilityPct": 58.55,
+    "drawdownPct": 45.72,
+    "palette": [
+      "#fa9e42",
+      "#eac49e"
+    ]
+  },
+  {
+    "id": "coinbase-wrapped-btc",
+    "coingeckoId": "coinbase-wrapped-btc",
+    "mint": null,
+    "symbol": "CBBTC",
+    "name": "Coinbase Wrapped BTC",
+    "assetClass": "onchain-token",
+    "priceUsd": 46985,
+    "change24hPct": -0.99148,
+    "marketCapUsd": 5016811239,
+    "volumeUsd": 359338327,
+    "liquidityUsd": 359338327,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 820,
+    "volatilityPct": 59.46,
+    "drawdownPct": 45.77
+  },
+  {
+    "id": "ethena-usde",
+    "coingeckoId": "ethena-usde",
+    "mint": null,
+    "symbol": "USDE",
+    "name": "Ethena USDe",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.99954,
+    "change24hPct": 0.00292,
+    "marketCapUsd": 4627396504,
+    "volumeUsd": 80525137,
+    "liquidityUsd": 80525137,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/33613/large/usde.png?1733810059",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1093,
+    "volatilityPct": 0.82,
+    "drawdownPct": 0.05
+  },
+  {
+    "id": "global-dollar",
+    "coingeckoId": "global-dollar",
+    "mint": null,
+    "symbol": "USDG",
+    "name": "Global Dollar",
+    "assetClass": "stablecoin",
+    "priceUsd": 1,
+    "change24hPct": -0.00251,
+    "marketCapUsd": 2514724026,
+    "volumeUsd": 312082005,
+    "liquidityUsd": 312082005,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/51281/large/GDN_USDG_Token_200x200.png?1730484111",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 766,
+    "volatilityPct": 0.25,
+    "drawdownPct": 0.03,
+    "palette": [
+      "#314012",
+      "#c6e26c",
+      "#7e9340"
+    ]
+  },
+  {
+    "id": "paypal-usd",
+    "coingeckoId": "paypal-usd",
+    "mint": null,
+    "symbol": "PYUSD",
+    "name": "PayPal USD",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.999995,
+    "change24hPct": -0.04244,
+    "marketCapUsd": 2468715890,
+    "volumeUsd": 105821325,
+    "liquidityUsd": 105821325,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1213,
+    "volatilityPct": 0.96,
+    "drawdownPct": 0.1
+  },
+  {
+    "id": "ondo-us-dollar-yield",
+    "coingeckoId": "ondo-us-dollar-yield",
+    "mint": null,
+    "symbol": "USDY",
+    "name": "Ondo US Dollar Yield",
+    "assetClass": "onchain-token",
+    "priceUsd": 1.16,
+    "change24hPct": 0.21203,
+    "marketCapUsd": 2361124464,
+    "volumeUsd": 2407361,
+    "liquidityUsd": 2407361,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/31700/large/usdy_%281%29.png?1696530524",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1129,
+    "volatilityPct": 3.1,
+    "drawdownPct": 0,
+    "palette": [
+      "#072b63"
+    ]
+  },
+  {
+    "id": "usd1-wlfi",
+    "coingeckoId": "usd1-wlfi",
+    "mint": null,
+    "symbol": "USD1",
+    "name": "USD1",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.99882,
+    "change24hPct": -0.00954,
+    "marketCapUsd": 2081640564,
+    "volumeUsd": 485633440,
+    "liquidityUsd": 485633440,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 609,
+    "volatilityPct": 0.87,
+    "drawdownPct": 0.11,
+    "palette": [
+      "#d18e06",
+      "#f3cd54",
+      "#f8e597"
+    ]
+  },
+  {
+    "id": "pax-gold",
+    "coingeckoId": "pax-gold",
+    "mint": null,
+    "symbol": "PAXG",
+    "name": "PAX Gold",
+    "assetClass": "onchain-token",
+    "priceUsd": 3701.17,
+    "change24hPct": -0.12236,
+    "marketCapUsd": 1618572022,
+    "volumeUsd": 85878379,
+    "liquidityUsd": 85878379,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/9519/large/asset-paxg.png?1785284785",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2644,
+    "volatilityPct": 23.81,
+    "drawdownPct": 15.28,
+    "palette": [
+      "#dbba08",
+      "#e6cf56"
+    ]
+  },
+  {
+    "id": "open-usd",
+    "coingeckoId": "open-usd",
+    "mint": null,
+    "symbol": "OUSD",
+    "name": "Open USD",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.999408,
+    "change24hPct": 0.0402,
+    "marketCapUsd": 1503424152,
+    "volumeUsd": 3000153,
+    "liquidityUsd": 3000153,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/102174264/large/open_standard.png?1782864430",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 72,
+    "volatilityPct": 6.3,
+    "drawdownPct": 1.78,
+    "palette": [
+      "#390922"
+    ]
+  },
+  {
+    "id": "aave",
+    "coingeckoId": "aave",
+    "mint": null,
+    "symbol": "AAVE",
+    "name": "Aave",
+    "assetClass": "onchain-token",
+    "priceUsd": 89.58,
+    "change24hPct": -3.86699,
+    "marketCapUsd": 1383580226,
+    "volumeUsd": 127304926,
+    "liquidityUsd": 127304926,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/12645/large/aave-token-round.png?1720472354",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2260,
+    "volatilityPct": 88.59,
+    "drawdownPct": 51.37,
+    "palette": [
+      "#9391f7"
+    ]
+  },
+  {
+    "id": "ethena",
+    "coingeckoId": "ethena",
+    "mint": null,
+    "symbol": "ENA",
+    "name": "Ethena",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.095666,
+    "change24hPct": -2.08553,
+    "marketCapUsd": 1300581059,
+    "volumeUsd": 155126750,
+    "liquidityUsd": 155126750,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 983,
+    "volatilityPct": 130.43,
+    "drawdownPct": 64.87
+  },
+  {
+    "id": "usdgo",
+    "coingeckoId": "usdgo",
+    "mint": null,
+    "symbol": "USDGO",
+    "name": "USDGO",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.999974,
+    "change24hPct": 0.01011,
+    "marketCapUsd": 1127435028,
+    "volumeUsd": 24764317,
+    "liquidityUsd": 24764317,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/102172077/large/USDGO_Primary_Icon.png?1789694084",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 281,
+    "volatilityPct": 0.35,
+    "drawdownPct": 0.05,
+    "palette": [
+      "#5dcd00",
+      "#3d8700",
+      "#163200"
+    ]
+  },
+  {
+    "id": "ethena-staked-usde",
+    "coingeckoId": "ethena-staked-usde",
+    "mint": null,
+    "symbol": "SUSDE",
+    "name": "Ethena Staked USDe",
+    "assetClass": "onchain-token",
+    "priceUsd": 1.26,
+    "change24hPct": 0.00592,
+    "marketCapUsd": 905502211,
+    "volumeUsd": 5243359,
+    "liquidityUsd": 5243359,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/33669/large/sUSDe-Symbol-Color.png?1716307680",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 996,
+    "volatilityPct": 1.31,
+    "drawdownPct": 0
+  },
+  {
+    "id": "pump-fun",
+    "coingeckoId": "pump-fun",
+    "mint": null,
+    "symbol": "PUMP",
+    "name": "Pump.fun",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.00235446,
+    "change24hPct": -3.35813,
+    "marketCapUsd": 823459577,
+    "volumeUsd": 52959339,
+    "liquidityUsd": 52959339,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 515,
+    "volatilityPct": 125.66,
+    "drawdownPct": 63.91
+  },
+  {
+    "id": "wrapped-solana",
+    "coingeckoId": "wrapped-solana",
+    "mint": null,
+    "symbol": "WSOL",
+    "name": "Wrapped SOL",
+    "assetClass": "coin",
+    "priceUsd": 57,
+    "change24hPct": -3.57321,
+    "marketCapUsd": 803335770,
+    "volumeUsd": 245501979,
+    "liquidityUsd": 245501979,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1821,
+    "volatilityPct": 69.15,
+    "drawdownPct": 53.35
+  },
+  {
+    "id": "gatechain-token",
+    "coingeckoId": "gatechain-token",
+    "mint": null,
+    "symbol": "GT",
+    "name": "Gate",
+    "assetClass": "onchain-token",
+    "priceUsd": 6.11,
+    "change24hPct": -3.83071,
+    "marketCapUsd": 714471359,
+    "volumeUsd": 8665884,
+    "liquidityUsd": 8665884,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/8183/large/200X200.png?1735246724",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2788,
+    "volatilityPct": 61.26,
+    "drawdownPct": 45.71,
+    "palette": [
+      "#015eff"
+    ]
+  },
+  {
+    "id": "sofiusd",
+    "coingeckoId": "sofiusd",
+    "mint": null,
+    "symbol": "SOFID",
+    "name": "SoFiUSD",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.999395,
+    "change24hPct": 0.00868,
+    "marketCapUsd": 711562655,
+    "volumeUsd": 83327956,
+    "liquidityUsd": 83327956,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/71688/large/CRY25-3266080_StableCoinLogo.png?1768922282",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 163,
+    "volatilityPct": 1.14,
+    "drawdownPct": 0.14,
+    "palette": [
+      "#01a2c7",
+      "#40b9d5",
+      "#7acee1"
+    ]
+  },
+  {
+    "id": "jupiter-exchange-solana",
+    "coingeckoId": "jupiter-exchange-solana",
+    "mint": null,
+    "symbol": "JUP",
+    "name": "Jupiter",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.192384,
+    "change24hPct": -2.76894,
+    "marketCapUsd": 638483069,
+    "volumeUsd": 36244315,
+    "liquidityUsd": 36244315,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1045,
+    "volatilityPct": 108.57,
+    "drawdownPct": 48.69,
+    "palette": [
+      "#34c8d2",
+      "#73dab1",
+      "#325c53"
+    ]
+  },
+  {
+    "id": "syrupusdc",
+    "coingeckoId": "syrupusdc",
+    "mint": null,
+    "symbol": "SYRUPUSDC",
+    "name": "syrupUSDC",
+    "assetClass": "onchain-token",
+    "priceUsd": 1.2,
+    "change24hPct": 0.01857,
+    "marketCapUsd": 608450149,
+    "volumeUsd": 2856676,
+    "liquidityUsd": 2856676,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/54658/large/syrupUSDC.png?1790836003",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 649,
+    "volatilityPct": 1.11,
+    "drawdownPct": 0.04,
+    "palette": [
+      "#e75a28"
+    ]
+  },
+  {
+    "id": "render-token",
+    "coingeckoId": "render-token",
+    "mint": null,
+    "symbol": "RENDER",
+    "name": "Render",
+    "assetClass": "onchain-token",
+    "priceUsd": 1.062,
+    "change24hPct": -2.76268,
+    "marketCapUsd": 591109235,
+    "volumeUsd": 18082343,
+    "liquidityUsd": 18082343,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2370,
+    "volatilityPct": 87.58,
+    "drawdownPct": 50.43,
+    "palette": [
+      "#cf1011"
+    ]
+  },
+  {
+    "id": "jito-staked-sol",
+    "coingeckoId": "jito-staked-sol",
+    "mint": null,
+    "symbol": "JITOSOL",
+    "name": "Jito Staked SOL",
+    "assetClass": "onchain-token",
+    "priceUsd": 74.89,
+    "change24hPct": -3.61325,
+    "marketCapUsd": 571364150,
+    "volumeUsd": 11283552,
+    "liquidityUsd": 11283552,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/28046/large/JitoSOL_Token_Logo_Green.png?1779807693",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1501,
+    "volatilityPct": 69.26,
+    "drawdownPct": 52.89,
+    "palette": [
+      "#66bb87"
+    ]
+  },
+  {
+    "id": "jupiter-perpetuals-liquidity-provider-token",
+    "coingeckoId": "jupiter-perpetuals-liquidity-provider-token",
+    "mint": null,
+    "symbol": "JLP",
+    "name": "Jupiter Perpetuals Liquidity Provider Token",
+    "assetClass": "onchain-token",
+    "priceUsd": 3.21,
+    "change24hPct": -1.78098,
+    "marketCapUsd": 570622881,
+    "volumeUsd": 3806381,
+    "liquidityUsd": 3806381,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/33094/large/jlp.png?1700631386",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1115,
+    "volatilityPct": 40.85,
+    "drawdownPct": 34.69,
+    "palette": [
+      "#34c8d2",
+      "#73dab1",
+      "#325c53"
+    ]
+  },
+  {
+    "id": "euro-coin",
+    "coingeckoId": "euro-coin",
+    "mint": null,
+    "symbol": "EURC",
+    "name": "EURC",
+    "assetClass": "stablecoin",
+    "priceUsd": 1.077,
+    "change24hPct": -0.11279,
+    "marketCapUsd": 516789923,
+    "volumeUsd": 29826784,
+    "liquidityUsd": 29826784,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/26045/large/EURC.png?1769615705",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1625,
+    "volatilityPct": 5.47,
+    "drawdownPct": 7.1,
+    "palette": [
+      "#0b53bf",
+      "#acc4e9"
+    ]
+  },
+  {
+    "id": "injective-protocol",
+    "coingeckoId": "injective-protocol",
+    "mint": null,
+    "symbol": "INJ",
+    "name": "Injective",
+    "assetClass": "onchain-token",
+    "priceUsd": 4.95,
+    "change24hPct": -2.96349,
+    "marketCapUsd": 495155028,
+    "volumeUsd": 56532753,
+    "liquidityUsd": 56532753,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/12882/large/Other_200x200.png?1738782212",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2242,
+    "volatilityPct": 114.78,
+    "drawdownPct": 44.66,
+    "palette": [
+      "#4d3dff"
+    ]
+  },
+  {
+    "id": "pancakeswap-token",
+    "coingeckoId": "pancakeswap-token",
+    "mint": null,
+    "symbol": "CAKE",
+    "name": "PancakeSwap",
+    "assetClass": "onchain-token",
+    "priceUsd": 1.36,
+    "change24hPct": 0.79858,
+    "marketCapUsd": 472289360,
+    "volumeUsd": 27032990,
+    "liquidityUsd": 27032990,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/12632/large/pancakeswap-cake-logo_%281%29.png?1696512440",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2264,
+    "volatilityPct": 71.32,
+    "drawdownPct": 52.12,
+    "palette": [
+      "#653202",
+      "#d1884f",
+      "#fddb8f"
+    ]
+  },
+  {
+    "id": "pyth-network",
+    "coingeckoId": "pyth-network",
+    "mint": null,
+    "symbol": "PYTH",
+    "name": "Pyth Network",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.04194156,
+    "change24hPct": -0.59943,
+    "marketCapUsd": 330536308,
+    "volumeUsd": 10677008,
+    "liquidityUsd": 10677008,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png?1701245725",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1117,
+    "volatilityPct": 105.49,
+    "drawdownPct": 55.04,
+    "palette": [
+      "#242335"
+    ]
+  },
+  {
+    "id": "starknet",
+    "coingeckoId": "starknet",
+    "mint": null,
+    "symbol": "STRK",
+    "name": "Starknet",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.04017321,
+    "change24hPct": -12.33814,
+    "marketCapUsd": 317690954,
+    "volumeUsd": 139465723,
+    "liquidityUsd": 139465723,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1025,
+    "volatilityPct": 296.08,
+    "drawdownPct": 67.4,
+    "palette": [
+      "#0c0c4f",
+      "#eb796b"
+    ]
+  },
+  {
+    "id": "raydium",
+    "coingeckoId": "raydium",
+    "mint": null,
+    "symbol": "RAY",
+    "name": "Raydium",
+    "assetClass": "onchain-token",
+    "priceUsd": 1.15,
+    "change24hPct": -1.78193,
+    "marketCapUsd": 311352830,
+    "volumeUsd": 13369757,
+    "liquidityUsd": 13369757,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2119,
+    "volatilityPct": 119.44,
+    "drawdownPct": 53.31
+  },
+  {
+    "id": "onyc",
+    "coingeckoId": "onyc",
+    "mint": null,
+    "symbol": "ONYC",
+    "name": "OnRe Tokenized Reinsurance",
+    "assetClass": "onchain-token",
+    "priceUsd": 1.17,
+    "change24hPct": 0.14363,
+    "marketCapUsd": 250497489,
+    "volumeUsd": 3516974,
+    "liquidityUsd": 3516974,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/67072/large/3D_ONYC.png?1779524172",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 525,
+    "volatilityPct": 2.04,
+    "drawdownPct": 0,
+    "palette": [
+      "#fabf32",
+      "#bb7f18",
+      "#18272b"
+    ]
+  },
+  {
+    "id": "official-trump",
+    "coingeckoId": "official-trump",
+    "mint": null,
+    "symbol": "TRUMP",
+    "name": "Official Trump",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.758956,
+    "change24hPct": 2.23364,
+    "marketCapUsd": 245705014,
+    "volumeUsd": 61842262,
+    "liquidityUsd": 61842262,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 692,
+    "volatilityPct": 99.45,
+    "drawdownPct": 66.19,
+    "palette": [
+      "#e1ce8c",
+      "#4a4433",
+      "#928a6b"
+    ]
+  },
+  {
+    "id": "grass",
+    "coingeckoId": "grass",
+    "mint": null,
+    "symbol": "GRASS",
+    "name": "Grass",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.325826,
+    "change24hPct": 10.37464,
+    "marketCapUsd": 239157683,
+    "volumeUsd": 22875313,
+    "liquidityUsd": 22875313,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 774,
+    "volatilityPct": 155.97,
+    "drawdownPct": 61.03
+  },
+  {
+    "id": "re-protocol-reusd",
+    "coingeckoId": "re-protocol-reusd",
+    "mint": null,
+    "symbol": "REUSD",
+    "name": "Re Protocol reUSD",
+    "assetClass": "stablecoin",
+    "priceUsd": 1.12,
+    "change24hPct": 0.13466,
+    "marketCapUsd": 230496712,
+    "volumeUsd": 20943633,
+    "liquidityUsd": 20943633,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/66291/large/Points_Program_Group_91.png?1749676055",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 541,
+    "volatilityPct": 0.89,
+    "drawdownPct": 0.03,
+    "palette": [
+      "#97fedd"
+    ]
+  },
+  {
+    "id": "spx6900",
+    "coingeckoId": "spx6900",
+    "mint": null,
+    "symbol": "SPX",
+    "name": "SPX6900",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.238093,
+    "change24hPct": -5.64774,
+    "marketCapUsd": 221661966,
+    "volumeUsd": 3051112,
+    "liquidityUsd": 3051112,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/31401/large/centeredcoin_%281%29.png?1737048493",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1205,
+    "volatilityPct": 101.43,
+    "drawdownPct": 54.24,
+    "palette": [
+      "#d6a644",
+      "#f9f171",
+      "#967638"
+    ]
+  },
+  {
+    "id": "pudgy-penguins",
+    "coingeckoId": "pudgy-penguins",
+    "mint": null,
+    "symbol": "PENGU",
+    "name": "Pudgy Penguins",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.0033019,
+    "change24hPct": -0.00862,
+    "marketCapUsd": 207543091,
+    "volumeUsd": 45459463,
+    "liquidityUsd": 45459463,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 724,
+    "volatilityPct": 94.7,
+    "drawdownPct": 67.92,
+    "palette": [
+      "#8cb3fe",
+      "#212a3b"
+    ]
+  },
+  {
+    "id": "lombard-staked-btc",
+    "coingeckoId": "lombard-staked-btc",
+    "mint": null,
+    "symbol": "LBTC",
+    "name": "Lombard BTC",
+    "assetClass": "onchain-token",
+    "priceUsd": 47008,
+    "change24hPct": -1.15894,
+    "marketCapUsd": 206198425,
+    "volumeUsd": 3103213,
+    "liquidityUsd": 3103213,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/39969/large/lbtc-token-circle-200.png?1786635984",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 834,
+    "volatilityPct": 58.65,
+    "drawdownPct": 45.87,
+    "palette": [
+      "#00e676",
+      "#0e3824"
+    ]
+  },
+  {
+    "id": "societe-generale-forge-eurcv",
+    "coingeckoId": "societe-generale-forge-eurcv",
+    "mint": null,
+    "symbol": "EURCV",
+    "name": "EUR CoinVertible",
+    "assetClass": "stablecoin",
+    "priceUsd": 1.077,
+    "change24hPct": -0.10149,
+    "marketCapUsd": 184122332,
+    "volumeUsd": 33374995,
+    "liquidityUsd": 33374995,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/33415/large/eurcv_%281%29.png?1701752017",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1100,
+    "volatilityPct": 5.43,
+    "drawdownPct": 7.08,
+    "palette": [
+      "#e60028"
+    ]
+  },
+  {
+    "id": "world-liberty-financial",
+    "coingeckoId": "world-liberty-financial",
+    "mint": null,
+    "symbol": "WLFI",
+    "name": "World Liberty Financial",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.00669724,
+    "change24hPct": -6.89906,
+    "marketCapUsd": 178624572,
+    "volumeUsd": 34793326,
+    "liquidityUsd": 34793326,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 466,
+    "volatilityPct": 141.02,
+    "drawdownPct": 88.65,
+    "palette": [
+      "#e7aa08",
+      "#a97d0b",
+      "#77590d"
+    ]
+  },
+  {
+    "id": "virtual-protocol",
+    "coingeckoId": "virtual-protocol",
+    "mint": null,
+    "symbol": "VIRTUAL",
+    "name": "Virtuals Protocol",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.268019,
+    "change24hPct": 1.35665,
+    "marketCapUsd": 176458438,
+    "volumeUsd": 9798838,
+    "liquidityUsd": 9798838,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/34057/large/LOGOMARK.png?1708356054",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1079,
+    "volatilityPct": 87.76,
+    "drawdownPct": 68.79,
+    "palette": [
+      "#369797"
+    ]
+  },
+  {
+    "id": "bonk",
+    "coingeckoId": "bonk",
+    "mint": null,
+    "symbol": "BONK",
+    "name": "Bonk",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.00000189,
+    "change24hPct": 0.91454,
+    "marketCapUsd": 166179288,
+    "volumeUsd": 13149749,
+    "liquidityUsd": 13149749,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1443,
+    "volatilityPct": 91.82,
+    "drawdownPct": 51.9
+  },
+  {
+    "id": "soon-2",
+    "coingeckoId": "soon-2",
+    "mint": null,
+    "symbol": "SOON",
+    "name": "SOON",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.235933,
+    "change24hPct": 6.83413,
+    "marketCapUsd": 153561977,
+    "volumeUsd": 6567091,
+    "liquidityUsd": 6567091,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/55124/large/red_2.PNG?1743843131",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 567,
+    "volatilityPct": 151.64,
+    "drawdownPct": 52.19,
+    "palette": [
+      "#c40d3b"
+    ]
+  },
+  {
+    "id": "backpack",
+    "coingeckoId": "backpack",
+    "mint": null,
+    "symbol": "BP",
+    "name": "Backpack",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.605701,
+    "change24hPct": -2.3441,
+    "marketCapUsd": 151489889,
+    "volumeUsd": 2288401,
+    "liquidityUsd": 2288401,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/102171961/large/image_%285%29.png?1774269858",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 263,
+    "volatilityPct": 161.43,
+    "drawdownPct": 55.14,
+    "palette": [
+      "#e33e3e",
+      "#e78989"
+    ]
+  },
+  {
+    "id": "agora-dollar",
+    "coingeckoId": "agora-dollar",
+    "mint": null,
+    "symbol": "AUSD",
+    "name": "AUSD",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.999025,
+    "change24hPct": -0.02133,
+    "marketCapUsd": 147640051,
+    "volumeUsd": 7068714,
+    "liquidityUsd": 7068714,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/39284/large/AUSD_1024px.png?1764684132",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 859,
+    "volatilityPct": 0.61,
+    "drawdownPct": 0.09,
+    "palette": [
+      "#9a9350"
+    ]
+  },
+  {
+    "id": "cash-4",
+    "coingeckoId": "cash-4",
+    "mint": null,
+    "symbol": "CASH",
+    "name": "CASH",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.999422,
+    "change24hPct": -0.06424,
+    "marketCapUsd": 138421227,
+    "volumeUsd": 4475743,
+    "liquidityUsd": 4475743,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/69679/large/cash.jpg?1759283906",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 429,
+    "volatilityPct": 0.57,
+    "drawdownPct": 0.09
+  },
+  {
+    "id": "tbtc",
+    "coingeckoId": "tbtc",
+    "mint": null,
+    "symbol": "TBTC",
+    "name": "tBTC",
+    "assetClass": "onchain-token",
+    "priceUsd": 46859,
+    "change24hPct": -1.1337,
+    "marketCapUsd": 134444826,
+    "volumeUsd": 4839338,
+    "liquidityUsd": 4839338,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/11224/large/0x18084fba666a33d37592fa2633fd49a74dd93a88.png?1696511155",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 2270,
+    "volatilityPct": 58.64,
+    "drawdownPct": 45.89,
+    "palette": [
+      "#1d2229"
+    ]
+  },
+  {
+    "id": "zebec-network",
+    "coingeckoId": "zebec-network",
+    "mint": null,
+    "symbol": "ZBCN",
+    "name": "Zebec Network",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.00133143,
+    "change24hPct": -2.50308,
+    "marketCapUsd": 133197758,
+    "volumeUsd": 6902015,
+    "liquidityUsd": 6902015,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/37052/large/zbcn.jpeg?1713168241",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 970,
+    "volatilityPct": 89.7,
+    "drawdownPct": 49.77
+  },
+  {
+    "id": "nvidia-xstock",
+    "coingeckoId": "nvidia-xstock",
+    "mint": null,
+    "symbol": "NVDAX",
+    "name": "NVIDIA xStock",
+    "assetClass": "onchain-token",
+    "priceUsd": 127.65,
+    "change24hPct": 0.94844,
+    "marketCapUsd": 127462866,
+    "volumeUsd": 12289449,
+    "liquidityUsd": 12289449,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 532,
+    "volatilityPct": 76.43,
+    "drawdownPct": 46.92,
+    "palette": [
+      "#4cc947",
+      "#266524"
+    ]
+  },
+  {
+    "id": "dogwifcoin",
+    "coingeckoId": "dogwifcoin",
+    "mint": null,
+    "symbol": "WIF",
+    "name": "dogwifhat",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.116968,
+    "change24hPct": -0.65575,
+    "marketCapUsd": 116833683,
+    "volumeUsd": 27138117,
+    "liquidityUsd": 27138117,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 1094,
+    "volatilityPct": 95.89,
+    "drawdownPct": 54.19
+  },
+  {
+    "id": "collector-crypt",
+    "coingeckoId": "collector-crypt",
+    "mint": null,
+    "symbol": "CARDS",
+    "name": "Collector Crypt",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.128996,
+    "change24hPct": -2.39951,
+    "marketCapUsd": 115641877,
+    "volumeUsd": 2322523,
+    "liquidityUsd": 2322523,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg?1756534539",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 468,
+    "volatilityPct": 194.24,
+    "drawdownPct": 65.63,
+    "palette": [
+      "#f87401",
+      "#0283fd",
+      "#5be8fd"
+    ]
+  },
+  {
+    "id": "kamino",
+    "coingeckoId": "kamino",
+    "mint": null,
+    "symbol": "KMNO",
+    "name": "Kamino",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.01850509,
+    "change24hPct": -0.29064,
+    "marketCapUsd": 114640328,
+    "volumeUsd": 3869389,
+    "liquidityUsd": 3869389,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 955,
+    "volatilityPct": 108.74,
+    "drawdownPct": 63.05,
+    "palette": [
+      "#04162e",
+      "#c9f0fa"
+    ]
+  },
+  {
+    "id": "circle-xstock",
+    "coingeckoId": "circle-xstock",
+    "mint": null,
+    "symbol": "CRCLX",
+    "name": "Circle xStock",
+    "assetClass": "onchain-token",
+    "priceUsd": 45.09,
+    "change24hPct": -3.0415,
+    "marketCapUsd": 100840092,
+    "volumeUsd": 4592035,
+    "liquidityUsd": 4592035,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/66918/large/CRCLx.png?1751052233",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 529,
+    "volatilityPct": 75.75,
+    "drawdownPct": 52.51,
+    "palette": [
+      "#7dbaf4",
+      "#57dfbb",
+      "#3d6077"
+    ]
+  },
+  {
+    "id": "meteora",
+    "coingeckoId": "meteora",
+    "mint": null,
+    "symbol": "MET",
+    "name": "Meteora",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.168381,
+    "change24hPct": -0.33643,
+    "marketCapUsd": 96413066,
+    "volumeUsd": 4765531,
+    "liquidityUsd": 4765531,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png?1757517561",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 414,
+    "volatilityPct": 148.98,
+    "drawdownPct": 62.12,
+    "palette": [
+      "#e85317",
+      "#bd4963",
+      "#a14326"
+    ]
+  },
+  {
+    "id": "zama",
+    "coingeckoId": "zama",
+    "mint": null,
+    "symbol": "ZAMA",
+    "name": "Zama",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.03833752,
+    "change24hPct": -4.82518,
+    "marketCapUsd": 94178038,
+    "volumeUsd": 3349921,
+    "liquidityUsd": 3349921,
+    "capturedAt": "2026-12-11T18:05:51.353Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/70921/large/zama.png?1764591992",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 312,
+    "volatilityPct": 135.26,
+    "drawdownPct": 62.26,
+    "palette": [
+      "#fdd218"
+    ]
+  },
+  {
+    "id": "tether-gold-tokens",
+    "coingeckoId": "tether-gold-tokens",
+    "mint": null,
+    "symbol": "XAUT0",
+    "name": "Tether Gold Tokens",
+    "assetClass": "onchain-token",
+    "priceUsd": 3697.61,
+    "change24hPct": -0.29408,
+    "marketCapUsd": 106039023,
+    "volumeUsd": 2260571,
+    "liquidityUsd": 2260571,
+    "capturedAt": "2026-12-11T18:03:54.564Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/66560/large/XAUt0_Token_Icon_Gold.png?1749747942",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 547,
+    "volatilityPct": 24.27,
+    "drawdownPct": 15.46,
+    "palette": [
+      "#d09803"
+    ]
+  },
+  {
+    "id": "frax-usd",
+    "coingeckoId": "frax-usd",
+    "mint": null,
+    "symbol": "FRXUSD",
+    "name": "Frax USD",
+    "assetClass": "stablecoin",
+    "priceUsd": 0.999643,
+    "change24hPct": -0.01055,
+    "marketCapUsd": 85152010,
+    "volumeUsd": 2306653,
+    "liquidityUsd": 2306653,
+    "capturedAt": "2026-12-11T14:02:41.452Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/53963/large/frxUSD.png?1737792154",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume",
+      "ageFromFirstChartPoint"
+    ],
+    "ageDays": 663,
+    "volatilityPct": 0.56,
+    "drawdownPct": 0.07
+  },
+  {
+    "id": "basic-attention-token",
+    "coingeckoId": "basic-attention-token",
+    "mint": null,
+    "symbol": "BAT",
+    "name": "Basic Attention",
+    "assetClass": "onchain-token",
+    "priceUsd": 0.056436,
+    "change24hPct": -1.01873,
+    "marketCapUsd": 84417440,
+    "volumeUsd": 8736227,
+    "liquidityUsd": 8736227,
+    "capturedAt": "2026-12-11T14:02:41.452Z",
+    "source": "imported",
+    "verifiedBy": "coingecko",
+    "image": "https://coin-images.coingecko.com/coins/images/677/large/basic-attention-token.png?1696501867",
+    "missing": [
+      "securityScore"
+    ],
+    "proxies": [
+      "liquidityFromVolume"
+    ],
+    "palette": [
+      "#fe5001",
+      "#9e2062",
+      "#662c8e"
+    ],
+    "ageDays": 3483,
+    "volatilityPct": 150.18,
+    "drawdownPct": 74.7
+  }
+]

@@ -1,0 +1,341 @@
+{
+  "id": "dogwifcoin",
+  "name": "dogwifcoin",
+  "epithet": "the hatted shiba",
+  "lore": "dogwifcoin does not know what a market is. It knows it has a hat, that the hat is excellent, and that everyone it meets should see the hat.",
+  "about": "dogwifcoin's mark is a shiba wearing a knitted hat, so its familiar is exactly that: a round tan body, a cream muzzle, two upright ears, a curled tail, and a pink beanie with a rolled brim that never comes off. Creature frame: x to its left, y up, z forward, feet on y = 0.",
+  "plan": "quadruped",
+  "medium": "land",
+  "palette": {
+    "body": "#D9A867",
+    "cream": "#F3DFC0",
+    "hat": "#E86A8A",
+    "ink": "#3A2418"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.92,
+        0.22
+      ],
+      "idleTilt": 8
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ears": {
+      "pivot": "head"
+    },
+    "tail": {
+      "pivot": "body"
+    },
+    "legs": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "torso",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.52,
+        0
+      ],
+      "scale": [
+        0.38,
+        0.34,
+        0.44
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.8,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.9,
+          "height": -0.22
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "chest",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.46,
+        0.24
+      ],
+      "scale": [
+        0.26,
+        0.24,
+        0.16
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.7,
+          "height": 0.16
+        }
+      ],
+      "paint": "cream"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.84,
+        0.34
+      ],
+      "scale": [
+        0.3,
+        0.28,
+        0.28
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.16
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "muzzle",
+      "role": "muzzle",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.74,
+        0.56
+      ],
+      "scale": [
+        0.16,
+        0.12,
+        0.14
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.7,
+          "height": 0.2
+        }
+      ],
+      "paint": "cream"
+    },
+    {
+      "name": "hat",
+      "role": "crest",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1.06,
+        0.3
+      ],
+      "scale": [
+        0.32,
+        0.2,
+        0.3
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": 0.18
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.9,
+          "height": 0.12
+        }
+      ],
+      "paint": "hat"
+    },
+    {
+      "name": "ear",
+      "role": "ear",
+      "group": "ears",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.26,
+        1.02,
+        0.28
+      ],
+      "scale": [
+        0.1,
+        0.16,
+        0.07
+      ],
+      "bumps": [
+        {
+          "at": [
+            0.4,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.3
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "leg",
+      "role": "leg",
+      "group": "legs",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.22,
+          0.34,
+          0.26
+        ],
+        [
+          0.22,
+          0.18,
+          0.28
+        ],
+        [
+          0.22,
+          0.06,
+          0.3
+        ]
+      ],
+      "radius": [
+        0.09,
+        0.07
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "tail",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.62,
+          -0.4
+        ],
+        [
+          0.12,
+          0.76,
+          -0.5
+        ],
+        [
+          0.06,
+          0.86,
+          -0.38
+        ],
+        [
+          -0.04,
+          0.8,
+          -0.3
+        ]
+      ],
+      "radius": [
+        0.09,
+        0.05
+      ],
+      "paint": "cream"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.36,
+      "vertical": 0.06,
+      "scale": 1.25
+    },
+    "mouth": {
+      "vertical": -0.42,
+      "width": 1.1
+    },
+    "blush": {
+      "lateral": 0.66,
+      "vertical": -0.18
+    },
+    "nose": {
+      "vertical": -0.2,
+      "size": [
+        0.045,
+        0.03,
+        0.03
+      ],
+      "paint": "ink"
+    }
+  },
+  "gait": {
+    "hop": 1.3,
+    "seconds": 0.8,
+    "rest": 0.9,
+    "arc": 1.5,
+    "pause": 0.8
+  },
+  "signature": [
+    "crest",
+    "tail"
+  ]
+}

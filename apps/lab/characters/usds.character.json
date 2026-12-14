@@ -1,0 +1,298 @@
+{
+  "id": "usds",
+  "name": "USDS",
+  "epithet": "the night ledger",
+  "lore": "USDS keeps the sky in order and every number in it. It drifts across the dark with a constellation on its back, correcting one decimal at a time.",
+  "about": "USDS is Sky's dollar, and Sky's mark is a star field, so its familiar is a night ledger: a wide dark body that drifts, a constellation crest on the brow, three star points along its flank, and a long tail that trails like a comet.",
+  "plan": "spectre",
+  "medium": "air",
+  "float": 0.6,
+  "palette": {
+    "body": "#1B2A6B",
+    "star": "#8FB8FF",
+    "dark": "#0A1233",
+    "ink": "#04071A"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.92,
+        0.18
+      ],
+      "idleTilt": 4
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "stars": {
+      "pivot": "body"
+    },
+    "tail": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "sheet",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.62,
+        0
+      ],
+      "scale": [
+        0.52,
+        0.22,
+        0.46
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.9,
+          "height": 0.16
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 1,
+          "height": -0.18
+        },
+        {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.12,
+          "mirror": true
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "map",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.58,
+        0.18
+      ],
+      "scale": [
+        0.3,
+        0.08,
+        0.26
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.8,
+          "height": 0.1
+        }
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.86,
+        0.3
+      ],
+      "scale": [
+        0.26,
+        0.2,
+        0.22
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": 0.14
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.12
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "constellation",
+      "role": "crest",
+      "group": "stars",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.16,
+        1.02,
+        0.22
+      ],
+      "scale": [
+        0.045,
+        0.045,
+        0.04
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": 0.3
+        }
+      ],
+      "paint": "star"
+    },
+    {
+      "name": "star.mid",
+      "role": "ear",
+      "group": "stars",
+      "kind": "blob",
+      "at": [
+        0,
+        1.06,
+        0.24
+      ],
+      "scale": [
+        0.05,
+        0.05,
+        0.045
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": 0.3
+        }
+      ],
+      "paint": "star"
+    },
+    {
+      "name": "flank",
+      "role": "wing",
+      "group": "stars",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.36,
+          0.64,
+          0.14
+        ],
+        [
+          0.5,
+          0.68,
+          0
+        ],
+        [
+          0.58,
+          0.6,
+          -0.16
+        ]
+      ],
+      "radius": [
+        0.04,
+        0.015
+      ],
+      "paint": "star"
+    },
+    {
+      "name": "comet",
+      "role": "tail",
+      "group": "tail",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.6,
+          -0.4
+        ],
+        [
+          0.06,
+          0.56,
+          -0.68
+        ],
+        [
+          -0.04,
+          0.5,
+          -0.9
+        ]
+      ],
+      "radius": [
+        0.07,
+        0.015
+      ],
+      "paint": "star"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.04,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.64,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.7,
+    "seconds": 1.3,
+    "rest": 1.2,
+    "arc": 0.96,
+    "pause": 1.6
+  },
+  "signature": [
+    "crest",
+    "tail"
+  ]
+}

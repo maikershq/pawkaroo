@@ -1,0 +1,305 @@
+{
+  "id": "usd1-wlfi",
+  "name": "USD1",
+  "epithet": "the gilded keystone",
+  "lore": "USD1 stands where the arch would fall if it did not. It has been asked to move aside for a bigger stone and has, so far, declined in writing.",
+  "about": "USD1's mark is a numeral in a ring, set in the coin's cream and gold, so its familiar is a keystone: a tall cream block with a squared cap, a gold ring on the chest, and a base it never leaves.",
+  "plan": "shelled",
+  "medium": "land",
+  "palette": {
+    "body": "#F3CD54",
+    "cream": "#FFF0C0",
+    "ring": "#B98A06",
+    "ink": "#3A2802"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.94,
+        0.14
+      ],
+      "idleTilt": 3
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ring": {
+      "pivot": "body"
+    },
+    "cap": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "block",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.54,
+        0
+      ],
+      "scale": [
+        0.34,
+        0.46,
+        0.3
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.4,
+          "height": -0.18
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.4,
+          "height": -0.2
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.1
+        }
+      ],
+      "paint": "cream"
+    },
+    {
+      "name": "ring",
+      "role": "belly",
+      "group": "ring",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.66,
+          0.28
+        ],
+        [
+          0.14,
+          0.56,
+          0.3
+        ],
+        [
+          0,
+          0.46,
+          0.32
+        ],
+        [
+          -0.14,
+          0.56,
+          0.3
+        ],
+        [
+          0,
+          0.66,
+          0.28
+        ]
+      ],
+      "radius": [
+        0.035,
+        0.035
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.98,
+        0.1
+      ],
+      "scale": [
+        0.26,
+        0.22,
+        0.22
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": -0.16
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "cream"
+    },
+    {
+      "name": "cap",
+      "role": "crest",
+      "group": "cap",
+      "kind": "blob",
+      "at": [
+        0,
+        1.2,
+        0.08
+      ],
+      "scale": [
+        0.24,
+        0.06,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.2
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "arm",
+      "role": "arm",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.3,
+          0.7,
+          0.06
+        ],
+        [
+          0.4,
+          0.58,
+          0.12
+        ],
+        [
+          0.42,
+          0.46,
+          0.16
+        ]
+      ],
+      "radius": [
+        0.07,
+        0.035
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "base",
+      "role": "leg",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.08,
+        0
+      ],
+      "scale": [
+        0.26,
+        0.08,
+        0.24
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.5,
+          "height": -0.2
+        }
+      ],
+      "paint": "ring"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "body",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.5,
+          -0.28
+        ],
+        [
+          0.05,
+          0.4,
+          -0.4
+        ],
+        [
+          -0.02,
+          0.32,
+          -0.46
+        ]
+      ],
+      "radius": [
+        0.04,
+        0.015
+      ],
+      "paint": "ring"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.32,
+      "vertical": 0,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.6,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.7,
+    "seconds": 1.15,
+    "rest": 1.2,
+    "arc": 0.84,
+    "pause": 1.6
+  },
+  "signature": [
+    "belly",
+    "crest"
+  ]
+}

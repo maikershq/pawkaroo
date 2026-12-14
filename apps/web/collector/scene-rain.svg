@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="180" viewBox="0 0 202 180">
+  <defs>
+    <linearGradient id="drop" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#dfebff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f0fbff" stop-opacity=".7"/>
+    </linearGradient>
+    <rect id="streak" width="1.25" height="22" rx=".62" fill="url(#drop)"/>
+  </defs>
+  <g opacity=".76">
+    <use href="#streak" x="9" y="12"/><use href="#streak" x="54" y="100"/>
+    <use href="#streak" x="69" y="46"/><use href="#streak" x="94" y="154"/>
+    <use href="#streak" x="143" y="4"/><use href="#streak" x="156" y="72"/>
+    <use href="#streak" x="186" y="127"/><use href="#streak" x="29" y="140"/>
+  </g>
+  <path stroke="#e7f7ff" opacity=".29" stroke-linecap="round"
+        d="M3 113v8M17 66v13M25 42v6M38 81v9M52 6v14M76 134v7M86 78v8M105 34v9M114 93v16M126 4v7M131 121v11M146 153v6M163 43v11M179 11v9M197 85v15"/>
+</svg>

@@ -1,0 +1,1998 @@
+{
+  "builtAt": "2026-12-12T19:31:11.165Z",
+  "pets": {
+    "aave": {
+      "id": "aave",
+      "name": "Aave",
+      "epithet": "the lilac spectre",
+      "lore": "Aave haunts the liquidity pools, polite as a librarian. It lends whatever it is not using, keeps the ghost light on, and never once forgets a repayment.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.72,
+        "seconds": 1.08,
+        "rest": 1.2,
+        "arc": 1.08,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "arms",
+        "wisp"
+      ],
+      "height": 1.5526,
+      "footprint": {
+        "x": 0.5248,
+        "z": 0.3934,
+        "cx": 0.0959,
+        "cz": 0.0132
+      },
+      "triangles": 16096,
+      "meshes": 18,
+      "sheet": "characters/aave.character.json",
+      "sha256": "e2eb33288fefb1c70f4564b5a498c819f456b156d0c94a20702cfd4d461712ee"
+    },
+    "agora-dollar": {
+      "id": "agora-dollar",
+      "name": "Agora",
+      "epithet": "the stall keeper",
+      "lore": "Agora keeps a stall in the middle of the square and sells nothing until everyone has arrived. It remembers every price ever quoted across its counter.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.96,
+        "seconds": 0.92,
+        "rest": 1.2,
+        "arc": 1.44,
+        "pause": 1.5
+      },
+      "groups": [
+        "head",
+        "body",
+        "awning",
+        "counter"
+      ],
+      "height": 1.3071,
+      "footprint": {
+        "x": 0.4671,
+        "z": 0.4123,
+        "cx": -0.008,
+        "cz": -0.0398
+      },
+      "triangles": 11920,
+      "meshes": 17,
+      "sheet": "characters/agora-dollar.character.json",
+      "sha256": "fdcf0414f793c9633c3410e39dd6eee3623f3bba84be78c0123416e41952e6ba"
+    },
+    "backpack": {
+      "id": "backpack",
+      "name": "Backpack",
+      "epithet": "the carried world",
+      "lore": "Backpack holds everything its owner owns and complains about none of it. It has one zip that opens the wrong compartment and it has never once apologised.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 1.08,
+        "seconds": 0.85,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.4
+      },
+      "groups": [
+        "head",
+        "body",
+        "straps",
+        "roll"
+      ],
+      "height": 1.1081,
+      "footprint": {
+        "x": 0.3992,
+        "z": 0.4356,
+        "cx": 0,
+        "cz": -0.029
+      },
+      "triangles": 11912,
+      "meshes": 18,
+      "sheet": "characters/backpack.character.json",
+      "sha256": "f064fccf3e02908345a17c5787f50f5886a3616c2c495794512ae3bda6dda6fc"
+    },
+    "basic-attention-token": {
+      "id": "basic-attention-token",
+      "name": "Basic Attention Token",
+      "epithet": "the small bat",
+      "lore": "Basic Attention Token eats the advertisement, not the reader. It hangs upside down in the browser tab and only comes out when someone is paid fairly.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.72,
+        "seconds": 1.15,
+        "rest": 1.2,
+        "arc": 1.2,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "wings",
+        "ears"
+      ],
+      "height": 1.1491,
+      "footprint": {
+        "x": 0.5862,
+        "z": 0.4097,
+        "cx": 0,
+        "cz": -0.0447
+      },
+      "triangles": 9856,
+      "meshes": 19,
+      "sheet": "characters/basic-attention-token.character.json",
+      "sha256": "73e5e77bb26b95cfb8f48e845d60dbee710872221ab566f10f221c665e8dba2d"
+    },
+    "bonk": {
+      "id": "bonk",
+      "name": "Bonk",
+      "epithet": "the good dog of the chain",
+      "lore": "Bonk runs on pure joy: every candle is a stick to fetch and every dip is a puddle worth jumping in. It guards nothing, greets everyone, and is convinced a wallet is a very good boy.",
+      "plan": "quadruped",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 0.6,
+        "arc": 1.5,
+        "pause": 0.8
+      },
+      "groups": [
+        "head",
+        "ears",
+        "marks",
+        "body",
+        "ruff"
+      ],
+      "height": 2.0685,
+      "footprint": {
+        "x": 0.507,
+        "z": 0.9842,
+        "cx": 0,
+        "cz": -0.0464
+      },
+      "triangles": 25608,
+      "meshes": 34,
+      "sheet": "characters/bonk.character.json",
+      "sha256": "8d568740f453270f499af19d39bdde4a3c0a0415d178ebc5e191a89bc16389c2"
+    },
+    "cash-4": {
+      "id": "cash-4",
+      "name": "CASH",
+      "epithet": "the folded note",
+      "lore": "CASH is a banknote that has been folded so many times it forgot the original crease. It pays instantly, which is the only thing it will say about itself.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 1.2,
+        "seconds": 0.8,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.2
+      },
+      "groups": [
+        "head",
+        "body",
+        "fold",
+        "band"
+      ],
+      "height": 1.1562,
+      "footprint": {
+        "x": 0.5134,
+        "z": 0.2593,
+        "cx": -0.0007,
+        "cz": 0.0216
+      },
+      "triangles": 9952,
+      "meshes": 19,
+      "sheet": "characters/cash-4.character.json",
+      "sha256": "d68b739ecff8e17023e257f75fb9241016deae14691eaadb56be28750d041a18"
+    },
+    "chainlink": {
+      "id": "chainlink",
+      "name": "Chainlink",
+      "epithet": "the link-warden",
+      "lore": "Chainlink carries one truth out of six places at once. It speaks in blue hexagons, checks every door twice, and would rather say nothing than guess.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.15,
+        "rest": 1.2,
+        "arc": 1.32,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "links",
+        "cable"
+      ],
+      "height": 1.4212,
+      "footprint": {
+        "x": 0.6151,
+        "z": 0.4247,
+        "cx": 0,
+        "cz": -0.0263
+      },
+      "triangles": 14108,
+      "meshes": 20,
+      "sheet": "characters/chainlink.character.json",
+      "sha256": "b599d96195d37e3b8f415392359daaeba31967ef3c9a02f7d5516be4e1534701"
+    },
+    "circle-xstock": {
+      "id": "circle-xstock",
+      "name": "Circle xStock",
+      "epithet": "the open ring",
+      "lore": "Circle xStock is a ring with nothing in the middle, which it considers the point. It rolls where it likes, closes only at settlement, and never claims the centre.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 1.08,
+        "seconds": 0.85,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.4
+      },
+      "groups": [
+        "head",
+        "body",
+        "band",
+        "roll"
+      ],
+      "height": 1.1931,
+      "footprint": {
+        "x": 0.4385,
+        "z": 0.391,
+        "cx": 0,
+        "cz": -0.026
+      },
+      "triangles": 10640,
+      "meshes": 16,
+      "sheet": "characters/circle-xstock.character.json",
+      "sha256": "c6302726288b70f6a12d02571b92c057ff68fe8aa267a4ce03cefcc6e7b94998"
+    },
+    "coinbase-wrapped-btc": {
+      "id": "coinbase-wrapped-btc",
+      "name": "Coinbase Wrapped BTC",
+      "epithet": "the shielded carrier",
+      "lore": "Coinbase Wrapped BTC carries the coin in a locked case and the key in its mouth. It has been asked to hurry and explained, politely, that it would rather arrive.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.2
+      },
+      "groups": [
+        "head",
+        "body",
+        "shield",
+        "ring"
+      ],
+      "height": 1.1679,
+      "footprint": {
+        "x": 0.5206,
+        "z": 0.4234,
+        "cx": 0.0001,
+        "cz": 0.0641
+      },
+      "triangles": 14828,
+      "meshes": 17,
+      "sheet": "characters/coinbase-wrapped-btc.character.json",
+      "sha256": "fc29801518e70af325237c550fef3d26234d18780ffd4e504a07d4c0ca703d81"
+    },
+    "collector-crypt": {
+      "id": "collector-crypt",
+      "name": "Collector Crypt",
+      "epithet": "the holo card",
+      "lore": "Collector Crypt is a card that knows it is being looked at. Turn it to the light and it shows you a different collector; it denies doing this on purpose.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.2
+      },
+      "groups": [
+        "head",
+        "body",
+        "slab",
+        "sheen"
+      ],
+      "height": 1.2727,
+      "footprint": {
+        "x": 0.4266,
+        "z": 0.2839,
+        "cx": 0.0035,
+        "cz": 0.0169
+      },
+      "triangles": 10252,
+      "meshes": 17,
+      "sheet": "characters/collector-crypt.character.json",
+      "sha256": "4b9ccd4201d7b8aa680fdbbb9be988ce3d7142bfa2ea82f65a6d549854bc9329"
+    },
+    "dogwifcoin": {
+      "id": "dogwifcoin",
+      "name": "dogwifcoin",
+      "epithet": "the hatted shiba",
+      "lore": "dogwifcoin does not know what a market is. It knows it has a hat, that the hat is excellent, and that everyone it meets should see the hat.",
+      "plan": "quadruped",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 0.9,
+        "arc": 1.5,
+        "pause": 0.8
+      },
+      "groups": [
+        "head",
+        "body",
+        "ears",
+        "tail",
+        "legs"
+      ],
+      "height": 1.2371,
+      "footprint": {
+        "x": 0.3739,
+        "z": 0.6213,
+        "cx": 0,
+        "cz": 0.1036
+      },
+      "triangles": 17584,
+      "meshes": 23,
+      "sheet": "characters/dogwifcoin.character.json",
+      "sha256": "63634c5d57e37dbc73195e9b2a8c626a2717439b64518913ec816dfa47552311"
+    },
+    "ethena-staked-usde": {
+      "id": "ethena-staked-usde",
+      "name": "Ethena Staked USDe",
+      "epithet": "the haloed walker",
+      "lore": "Ethena Staked USDe is the same walker, further along, with a halo it earned by not falling. It accepts the halo and still checks the rope.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.3,
+        "rest": 1.2,
+        "arc": 0.72,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "pole",
+        "halo"
+      ],
+      "height": 1.2732,
+      "footprint": {
+        "x": 0.64,
+        "z": 0.3727,
+        "cx": 0,
+        "cz": -0.0277
+      },
+      "triangles": 9376,
+      "meshes": 17,
+      "sheet": "characters/ethena-staked-usde.character.json",
+      "sha256": "193de62de2775677cfceb500f4fe37692e08909b24cfb72a552b2faf23486d80"
+    },
+    "ethena-usde": {
+      "id": "ethena-usde",
+      "name": "Ethena USDe",
+      "epithet": "the tightrope dollar",
+      "lore": "Ethena USDe walks a line between two positions and calls the wobble a yield. It has never fallen, and it checks both ends of the rope every morning.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.3,
+        "rest": 1.2,
+        "arc": 0.72,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "pole",
+        "line"
+      ],
+      "height": 1.0865,
+      "footprint": {
+        "x": 0.6,
+        "z": 0.3727,
+        "cx": 0,
+        "cz": -0.0277
+      },
+      "triangles": 9376,
+      "meshes": 17,
+      "sheet": "characters/ethena-usde.character.json",
+      "sha256": "a4a16d842edcdb5f3d80efdd821b73f25fe7c1c27bc75a326a10f21f3907f49f"
+    },
+    "ethena": {
+      "id": "ethena",
+      "name": "Ethena",
+      "epithet": "the wave crest",
+      "lore": "Ethena rides the wave it makes. It is long on one side and short on the other, always, and it calls the resulting calm a design.",
+      "plan": "spectre",
+      "medium": "either",
+      "gait": {
+        "hop": 0.72,
+        "seconds": 1.08,
+        "rest": 1.2,
+        "arc": 1.08,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "crest",
+        "tail"
+      ],
+      "height": 0.9563,
+      "footprint": {
+        "x": 0.5129,
+        "z": 0.5739,
+        "cx": -0.0017,
+        "cz": -0.0673
+      },
+      "triangles": 13120,
+      "meshes": 19,
+      "sheet": "characters/ethena.character.json",
+      "sha256": "d3296a3de7e7871e97e963d12d866dadb287db0d552bc8ef40554624ca6f8783"
+    },
+    "euro-coin": {
+      "id": "euro-coin",
+      "name": "Euro Coin",
+      "epithet": "the star ring",
+      "lore": "Euro Coin carries a ring of stars it did not count itself. It will lend you a euro in any of the countries it remembers, and it remembers all of them.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 1.08,
+        "seconds": 0.92,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.5
+      },
+      "groups": [
+        "head",
+        "body",
+        "ring",
+        "stars"
+      ],
+      "height": 1.0946,
+      "footprint": {
+        "x": 0.4308,
+        "z": 0.3362,
+        "cx": 0.012,
+        "cz": -0.0224
+      },
+      "triangles": 11348,
+      "meshes": 20,
+      "sheet": "characters/euro-coin.character.json",
+      "sha256": "3aa34a4657ae11128c008da580c6489e39321846b326f214f7bcfadd5517e8b9"
+    },
+    "frax-usd": {
+      "id": "frax-usd",
+      "name": "Frax USD",
+      "epithet": "the fractional knot",
+      "lore": "Frax USD is one coin made of several arguments tied together. It holds its peg by refusing to come untied, and it will explain the mechanism to anyone who asks twice.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 0.96,
+        "seconds": 1,
+        "rest": 1.2,
+        "arc": 1.44,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "knot",
+        "end"
+      ],
+      "height": 1.2316,
+      "footprint": {
+        "x": 0.4456,
+        "z": 0.4468,
+        "cx": 0.0015,
+        "cz": -0.054
+      },
+      "triangles": 9964,
+      "meshes": 17,
+      "sheet": "characters/frax-usd.character.json",
+      "sha256": "f4ae648a45e411a1abd099806c36425e2e382b890ebfba8ce7830d8cd924fe82"
+    },
+    "gatechain-token": {
+      "id": "gatechain-token",
+      "name": "Gate",
+      "epithet": "the open portal",
+      "lore": "Gate stands open all night because someone always arrives at three in the morning. It remembers every passing coin and mentions none of them.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 0.96,
+        "seconds": 1,
+        "rest": 1.2,
+        "arc": 1.44,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "arch",
+        "slot"
+      ],
+      "height": 1.2981,
+      "footprint": {
+        "x": 0.5086,
+        "z": 0.4169,
+        "cx": 0.0005,
+        "cz": 0.006
+      },
+      "triangles": 12736,
+      "meshes": 18,
+      "sheet": "characters/gatechain-token.character.json",
+      "sha256": "7bf3fe688841e67b180ee1767ebc7e74f20dc571651936197fa409572992affe"
+    },
+    "global-dollar": {
+      "id": "global-dollar",
+      "name": "Global Dollar",
+      "epithet": "the turning globe",
+      "lore": "Global Dollar is a sphere with a wallet in every time zone. It turns slowly so that no one has to be awake at the same hour as everyone else.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.3,
+        "rest": 1.2,
+        "arc": 0.84,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "orbit",
+        "tail"
+      ],
+      "height": 0.8513,
+      "footprint": {
+        "x": 0.4795,
+        "z": 0.5685,
+        "cx": 0,
+        "cz": -0.1332
+      },
+      "triangles": 12440,
+      "meshes": 18,
+      "sheet": "characters/global-dollar.character.json",
+      "sha256": "bcb954f38e9973c85bcf45b7c539a6f89e0c8a4e04f863bc113d7dc9eeea7866"
+    },
+    "grass": {
+      "id": "grass",
+      "name": "Grass",
+      "epithet": "the listening tuft",
+      "lore": "Grass grows where the web is thickest and listens without blinking. It repeats your own words back to you later, correctly, which is not always welcome.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.23,
+        "rest": 1.2,
+        "arc": 0.96,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "blades",
+        "root"
+      ],
+      "height": 1.1291,
+      "footprint": {
+        "x": 0.4956,
+        "z": 0.4421,
+        "cx": -0.0011,
+        "cz": -0.0051
+      },
+      "triangles": 12328,
+      "meshes": 20,
+      "sheet": "characters/grass.character.json",
+      "sha256": "8e18ed45625dc666e8134b07c524562e3f47b7d817f2c9656886a6bc3098e8e9"
+    },
+    "injective-protocol": {
+      "id": "injective-protocol",
+      "name": "Injective",
+      "epithet": "the arrow racer",
+      "lore": "Injective never idles: it runs the straight line between two blocks and arrives early. Ask it to slow down and it will point out that slow is not a direction.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 0.92,
+        "rest": 1.2,
+        "arc": 0.96,
+        "pause": 1.4
+      },
+      "groups": [
+        "head",
+        "body",
+        "fin",
+        "exhaust"
+      ],
+      "height": 0.8166,
+      "footprint": {
+        "x": 0.5085,
+        "z": 0.8764,
+        "cx": 0,
+        "cz": -0.0436
+      },
+      "triangles": 14744,
+      "meshes": 20,
+      "sheet": "characters/injective-protocol.character.json",
+      "sha256": "374538b517cb2abbc1902b6487e0a79c734a64ec3125b9428ea7c170196c921d"
+    },
+    "jito-staked-sol": {
+      "id": "jito-staked-sol",
+      "name": "Jito Staked SOL",
+      "epithet": "the droplet sprout",
+      "lore": "Jito Staked SOL is what happens when a coin is left in the rain: it grows a little, quietly, and gives the difference away in droplets.",
+      "plan": "spectre",
+      "medium": "either",
+      "gait": {
+        "hop": 0.84,
+        "seconds": 1,
+        "rest": 1.2,
+        "arc": 1.32,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "sprout",
+        "drip"
+      ],
+      "height": 1.3823,
+      "footprint": {
+        "x": 0.4376,
+        "z": 0.3643,
+        "cx": -0.0002,
+        "cz": 0.0247
+      },
+      "triangles": 11764,
+      "meshes": 19,
+      "sheet": "characters/jito-staked-sol.character.json",
+      "sha256": "6af5c358a0c59022dc78640eabf4e8f95e1dd6724f3a62db1be962c5e0cbf7c9"
+    },
+    "jupiter-exchange-solana": {
+      "id": "jupiter-exchange-solana",
+      "name": "Jupiter",
+      "epithet": "the ring shearer",
+      "lore": "Jupiter is the biggest thing in its sky and still finds a route for everyone. It keeps a ring of small orders turning around its waist and never drops one.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.23,
+        "rest": 1.2,
+        "arc": 1.2,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "ring",
+        "moons"
+      ],
+      "height": 1.2316,
+      "footprint": {
+        "x": 0.68,
+        "z": 0.6011,
+        "cx": 0,
+        "cz": 0.0878
+      },
+      "triangles": 17368,
+      "meshes": 19,
+      "sheet": "characters/jupiter-exchange-solana.character.json",
+      "sha256": "4c5efa3cec83095fb5ca7b243bdfd8957cbd0f332a49ca211114111679f2e4f9"
+    },
+    "jupiter-perpetuals-liquidity-provider-token": {
+      "id": "jupiter-perpetuals-liquidity-provider-token",
+      "name": "Jupiter Perps LP",
+      "epithet": "the raft of many",
+      "lore": "JLP is a raft made of everything traders are sure of. It rides higher when they are wrong together, and never once lists which crate came from whom.",
+      "plan": "spectre",
+      "medium": "either",
+      "gait": {
+        "hop": 0.84,
+        "seconds": 1.08,
+        "rest": 1.2,
+        "arc": 1.2,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "crates",
+        "mast"
+      ],
+      "height": 0.8995,
+      "footprint": {
+        "x": 0.4889,
+        "z": 0.5456,
+        "cx": 0,
+        "cz": -0.0026
+      },
+      "triangles": 12356,
+      "meshes": 20,
+      "sheet": "characters/jupiter-perpetuals-liquidity-provider-token.character.json",
+      "sha256": "20cc23276c2a04a37d1106a61320e3dee72ccb64347b92d006088804015e3874"
+    },
+    "kamino": {
+      "id": "kamino",
+      "name": "Kamino",
+      "epithet": "the ice vault",
+      "lore": "Kamino keeps what you leave with it under a lid of ice and returns it a little heavier. It has never lost a coin, though it has misplaced several penguins.",
+      "plan": "spectre",
+      "medium": "either",
+      "gait": {
+        "hop": 1.08,
+        "seconds": 0.85,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.4
+      },
+      "groups": [
+        "head",
+        "body",
+        "fin",
+        "kmark"
+      ],
+      "height": 1.4163,
+      "footprint": {
+        "x": 0.5789,
+        "z": 0.538,
+        "cx": 0,
+        "cz": -0.046
+      },
+      "triangles": 14756,
+      "meshes": 20,
+      "sheet": "characters/kamino.character.json",
+      "sha256": "3070e941721b7608704efd8cb5d9ec74a7ab0f757e1d9e589c32d52fcc994b4f"
+    },
+    "lombard-staked-btc": {
+      "id": "lombard-staked-btc",
+      "name": "Lombard Staked BTC",
+      "epithet": "the vine bearer",
+      "lore": "Lombard Staked BTC put the coin in the ground and something grew. It now carries the vine everywhere and refuses to say what will fruit.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.2
+      },
+      "groups": [
+        "head",
+        "body",
+        "vine",
+        "root"
+      ],
+      "height": 1.3771,
+      "footprint": {
+        "x": 0.4182,
+        "z": 0.3868,
+        "cx": 0,
+        "cz": 0.0083
+      },
+      "triangles": 14348,
+      "meshes": 22,
+      "sheet": "characters/lombard-staked-btc.character.json",
+      "sha256": "019029ae18bed4a9f4b10a7b13a154d9a73a3b1c5b092732e00f6cfaec0707db"
+    },
+    "meteora": {
+      "id": "meteora",
+      "name": "Meteora",
+      "epithet": "the falling stone",
+      "lore": "Meteora arrives hot and settles where the liquidity is thinnest. It has burned a groove across three chains and calls each one a landing.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 1.2,
+        "seconds": 0.8,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.3
+      },
+      "groups": [
+        "head",
+        "body",
+        "plume",
+        "crater"
+      ],
+      "height": 0.9428,
+      "footprint": {
+        "x": 0.5111,
+        "z": 0.5906,
+        "cx": 0,
+        "cz": -0.1705
+      },
+      "triangles": 12100,
+      "meshes": 18,
+      "sheet": "characters/meteora.character.json",
+      "sha256": "7e9a9a86ebf0ba14d653bc776f4adc996754332eeeba7b3e02c7e384aeeca48a"
+    },
+    "nvidia-xstock": {
+      "id": "nvidia-xstock",
+      "name": "NVIDIA xStock",
+      "epithet": "the die that thinks",
+      "lore": "NVIDIA xStock has no fans of its own, so it spins the ones it has. Ask it for a picture of a cat and it will produce one, smugly, in a thousandth of a second.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 1.2,
+        "seconds": 0.8,
+        "rest": 1.1,
+        "arc": 1.5,
+        "pause": 1.2
+      },
+      "groups": [
+        "head",
+        "body",
+        "fan",
+        "pins"
+      ],
+      "height": 1.1721,
+      "footprint": {
+        "x": 0.4981,
+        "z": 0.5255,
+        "cx": 0.005,
+        "cz": -0.0665
+      },
+      "triangles": 12692,
+      "meshes": 19,
+      "sheet": "characters/nvidia-xstock.character.json",
+      "sha256": "abdf119176ab376071c9f19908a1ccd4d2f15aa74e9bbac070980df65767ec63"
+    },
+    "official-trump": {
+      "id": "official-trump",
+      "name": "Official Trump",
+      "epithet": "the torch bearer",
+      "lore": "Official Trump carries a torch it did not light and will not put down. It marches the length of the plate twice a day, in step with nobody, and salutes the flag it brought itself.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.72,
+        "seconds": 1.08,
+        "rest": 1.2,
+        "arc": 1.08,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "torch",
+        "cape"
+      ],
+      "height": 1.3864,
+      "footprint": {
+        "x": 0.4092,
+        "z": 0.3216,
+        "cx": 0.0776,
+        "cz": 0.0418
+      },
+      "triangles": 11512,
+      "meshes": 19,
+      "sheet": "characters/official-trump.character.json",
+      "sha256": "3edc88bc8f37917a38ac2faa17fb5446fb0dad23d0d88d73d5ae67a2ff0285ed"
+    },
+    "ondo-us-dollar-yield": {
+      "id": "ondo-us-dollar-yield",
+      "name": "Ondo USDY",
+      "epithet": "the slow fountain",
+      "lore": "Ondo USDY does not splash: it accrues. Every morning there is a little more water in the basin than there was the night before, and nobody sees it happen.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.72,
+        "seconds": 1.15,
+        "rest": 1.2,
+        "arc": 1.08,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "column",
+        "drops"
+      ],
+      "height": 0.9153,
+      "footprint": {
+        "x": 0.4501,
+        "z": 0.4684,
+        "cx": 0,
+        "cz": -0.0575
+      },
+      "triangles": 10420,
+      "meshes": 18,
+      "sheet": "characters/ondo-us-dollar-yield.character.json",
+      "sha256": "e6a8da88477704599b46ebb92ecb6b41a2cd8c50050ac566eea6478103e02849"
+    },
+    "onyc": {
+      "id": "onyc",
+      "name": "ONYC",
+      "epithet": "the amber facet",
+      "lore": "ONYC was cut, not born. It keeps one facet polished for company and the rest of itself dark, and it will not say which side is the real one.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 0.84,
+        "seconds": 1,
+        "rest": 1.2,
+        "arc": 1.32,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "point",
+        "vein"
+      ],
+      "height": 1.2773,
+      "footprint": {
+        "x": 0.4673,
+        "z": 0.4169,
+        "cx": 0.0023,
+        "cz": -0.0576
+      },
+      "triangles": 11612,
+      "meshes": 17,
+      "sheet": "characters/onyc.character.json",
+      "sha256": "b257a5e7bf50477ed2f03f11ea132dc62994a3e362b3fe46efa86e9605b8d347"
+    },
+    "open-usd": {
+      "id": "open-usd",
+      "name": "Open USD",
+      "epithet": "the open book",
+      "lore": "Open USD is a book that stays open at the middle. Anyone may read the page, and anyone who tries to close it is politely wedged back with a bookmark.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 0.72,
+        "seconds": 1.08,
+        "rest": 1.2,
+        "arc": 1.08,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "covers",
+        "mark"
+      ],
+      "height": 0.8659,
+      "footprint": {
+        "x": 0.5331,
+        "z": 0.4747,
+        "cx": 0.0015,
+        "cz": 0.0323
+      },
+      "triangles": 14080,
+      "meshes": 18,
+      "sheet": "characters/open-usd.character.json",
+      "sha256": "bdb0cc4c607407d3c10123baaebecf01e3874471abcc863e2cdd32af2d5ec75b"
+    },
+    "pancakeswap-token": {
+      "id": "pancakeswap-token",
+      "name": "PancakeSwap",
+      "epithet": "the stack keeper",
+      "lore": "PancakeSwap flips one pancake at a time and never drops it. The syrup is for later, the stack is for everyone, and breakfast never ends on its chain.",
+      "plan": "quadruped",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 0.9,
+        "arc": 1.5,
+        "pause": 0.8
+      },
+      "groups": [
+        "head",
+        "body",
+        "ears",
+        "tail",
+        "legs"
+      ],
+      "height": 1.5007,
+      "footprint": {
+        "x": 0.433,
+        "z": 0.4857,
+        "cx": 0,
+        "cz": -0.0527
+      },
+      "triangles": 15600,
+      "meshes": 22,
+      "sheet": "characters/pancakeswap-token.character.json",
+      "sha256": "3f6b11ea6d2613897709dffbb6651de62a1e809bd26473b00167d264da0b598c"
+    },
+    "pax-gold": {
+      "id": "pax-gold",
+      "name": "PAX Gold",
+      "epithet": "the stamped bar",
+      "lore": "PAX Gold is a bar with legs and no interest in your opinion of gold. It has been weighed, stamped and audited, and it would like to go back to sitting down.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.84,
+        "seconds": 1,
+        "rest": 1.2,
+        "arc": 1.2,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "bar",
+        "legs"
+      ],
+      "height": 0.7063,
+      "footprint": {
+        "x": 0.439,
+        "z": 0.6525,
+        "cx": 0,
+        "cz": 0.0365
+      },
+      "triangles": 13872,
+      "meshes": 19,
+      "sheet": "characters/pax-gold.character.json",
+      "sha256": "075b9aa6f9bec2b6e06143f5e049b0ef4fe372713b03f0437f87287f5d23c499"
+    },
+    "paypal-usd": {
+      "id": "paypal-usd",
+      "name": "PayPal USD",
+      "epithet": "the double hare",
+      "lore": "PayPal USD has two ears and one balance, and it will not move until both agree. It settles everything in a day and apologises for the two it once took.",
+      "plan": "quadruped",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 0.9,
+        "arc": 1.5,
+        "pause": 0.9
+      },
+      "groups": [
+        "head",
+        "body",
+        "ears",
+        "tail",
+        "legs"
+      ],
+      "height": 1.6696,
+      "footprint": {
+        "x": 0.3742,
+        "z": 0.5061,
+        "cx": 0,
+        "cz": -0.0087
+      },
+      "triangles": 13980,
+      "meshes": 20,
+      "sheet": "characters/paypal-usd.character.json",
+      "sha256": "9a6c1b1be8d8850bf8e3039c3d1d5031c7c83195f0b98bc99c0ec7447a570284"
+    },
+    "pudgy-penguins": {
+      "id": "pudgy-penguins",
+      "name": "Pudgy Penguins",
+      "epithet": "the waddling landlord",
+      "lore": "Pudgy Penguin owns the ice, or says it does. It slides on its belly when nobody is looking and invoices the weather for the privilege.",
+      "plan": "waddle",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 0.6,
+        "arc": 1.5,
+        "pause": 0.8
+      },
+      "groups": [
+        "head",
+        "body",
+        "wings",
+        "feet",
+        "bib"
+      ],
+      "height": 1.4924,
+      "footprint": {
+        "x": 0.6542,
+        "z": 0.5469,
+        "cx": 0,
+        "cz": 0.0922
+      },
+      "triangles": 26448,
+      "meshes": 20,
+      "sheet": "characters/pudgy-penguins.character.json",
+      "sha256": "bdfe863beb5451e87f3e36199fb36164a0b49ef2d45f4d0ba25d589f11a2b7b3"
+    },
+    "pump-fun": {
+      "id": "pump-fun",
+      "name": "Pump.fun",
+      "epithet": "the pressure keeper",
+      "lore": "Pump.fun primes everything it meets and lets go at exactly the wrong moment. It has no opinions about what it launches, only that the gauge reads full.",
+      "plan": "quadruped",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 1.1,
+        "arc": 1.5,
+        "pause": 1
+      },
+      "groups": [
+        "head",
+        "body",
+        "gauge",
+        "hose",
+        "legs"
+      ],
+      "height": 1.3339,
+      "footprint": {
+        "x": 0.5817,
+        "z": 0.6448,
+        "cx": 0.0001,
+        "cz": -0.0107
+      },
+      "triangles": 14528,
+      "meshes": 20,
+      "sheet": "characters/pump-fun.character.json",
+      "sha256": "676f6496aa27791f3dd85ffb5ec8afa753a626897b3c8b149a46164a5d1dbdbc"
+    },
+    "pyth-network": {
+      "id": "pyth-network",
+      "name": "Pyth",
+      "epithet": "the hooded reader",
+      "lore": "Pyth says what a price is before the market agrees. It reads one number at a time, from six places at once, and repeats it exactly as it heard it.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 0.84,
+        "seconds": 1,
+        "rest": 1.2,
+        "arc": 1.2,
+        "pause": 1.5
+      },
+      "groups": [
+        "head",
+        "body",
+        "hood",
+        "tongue"
+      ],
+      "height": 1.3683,
+      "footprint": {
+        "x": 0.4985,
+        "z": 0.499,
+        "cx": 0,
+        "cz": 0.0813
+      },
+      "triangles": 15312,
+      "meshes": 20,
+      "sheet": "characters/pyth-network.character.json",
+      "sha256": "4cffccffc6e18c796cb29aaf2305beb6301546946e9643dd1c74c15e762debd6"
+    },
+    "raydium": {
+      "id": "raydium",
+      "name": "Raydium",
+      "epithet": "the pool glider",
+      "lore": "Raydium glides the top of the pool with its mouth open, taking one side of a trade and leaving the other. It has never been hurried and has never missed a fill.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.3,
+        "rest": 1.2,
+        "arc": 0.96,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "wings",
+        "whip"
+      ],
+      "height": 0.8298,
+      "footprint": {
+        "x": 0.9266,
+        "z": 0.9047,
+        "cx": 0,
+        "cz": -0.2553
+      },
+      "triangles": 17384,
+      "meshes": 19,
+      "sheet": "characters/raydium.character.json",
+      "sha256": "291e52f27e48523f16b9b5066c0688ab381ce55e32626abbfa637cc5657e8ec2"
+    },
+    "re-protocol-reusd": {
+      "id": "re-protocol-reusd",
+      "name": "reUSD",
+      "epithet": "the loop coin",
+      "lore": "reUSD takes what it is given, puts it back where it came from, and calls the circle a return. It has never lost the thread, only the loose end.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 0.84,
+        "seconds": 1,
+        "rest": 1.2,
+        "arc": 1.32,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "loop",
+        "tail"
+      ],
+      "height": 1.0776,
+      "footprint": {
+        "x": 0.3985,
+        "z": 0.3104,
+        "cx": 0,
+        "cz": -0.0054
+      },
+      "triangles": 10864,
+      "meshes": 17,
+      "sheet": "characters/re-protocol-reusd.character.json",
+      "sha256": "dff6cdc16afea315cf52c8c6df58712770a334856d36e1ff3ff86910f850d132"
+    },
+    "render-token": {
+      "id": "render-token",
+      "name": "Render",
+      "epithet": "the little node",
+      "lore": "Render sleeps in other machines and wakes up to draw one frame at a time. It has never seen the picture it made, which it says is the point.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 1.08,
+        "seconds": 0.8,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.3
+      },
+      "groups": [
+        "head",
+        "body",
+        "rays",
+        "cables"
+      ],
+      "height": 1.4118,
+      "footprint": {
+        "x": 0.4316,
+        "z": 0.4966,
+        "cx": -0.0003,
+        "cz": -0.1244
+      },
+      "triangles": 12572,
+      "meshes": 20,
+      "sheet": "characters/render-token.character.json",
+      "sha256": "689150f93fb7b409819ea749c99cef3ac43549da44b95607941be4172f1b8952"
+    },
+    "societe-generale-forge-eurcv": {
+      "id": "societe-generale-forge-eurcv",
+      "name": "EURCV",
+      "epithet": "the red key",
+      "lore": "EURCV turns a very old lock with a very new key. It answers to a bank, keeps the ledger in euros, and has never once been locked out of its own vault.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.84,
+        "seconds": 1,
+        "rest": 1.2,
+        "arc": 1.32,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "ward",
+        "ring"
+      ],
+      "height": 1.1423,
+      "footprint": {
+        "x": 0.2405,
+        "z": 0.3168,
+        "cx": 0,
+        "cz": 0.0684
+      },
+      "triangles": 9744,
+      "meshes": 18,
+      "sheet": "characters/societe-generale-forge-eurcv.character.json",
+      "sha256": "78112d1ce0f45fca20fc35502e71bc5a5a660187e3d868ecdf4d3d39091b1b11"
+    },
+    "sofiusd": {
+      "id": "sofiusd",
+      "name": "SoFiUSD",
+      "epithet": "the double ring",
+      "lore": "SoFiUSD was minted by a bank that would rather be an app. It keeps two rings polished, one for the ledger and one for the customer, and never mixes them up.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.96,
+        "seconds": 0.92,
+        "rest": 1.2,
+        "arc": 1.44,
+        "pause": 1.5
+      },
+      "groups": [
+        "head",
+        "body",
+        "ring",
+        "tail"
+      ],
+      "height": 1.2234,
+      "footprint": {
+        "x": 0.4188,
+        "z": 0.3451,
+        "cx": 0,
+        "cz": -0.0401
+      },
+      "triangles": 11192,
+      "meshes": 17,
+      "sheet": "characters/sofiusd.character.json",
+      "sha256": "1194de253113ae7a70e50031de5eaecc288eb1ce65dd16ec2fb8c221c4fcb436"
+    },
+    "solana": {
+      "id": "solana",
+      "name": "Solana",
+      "epithet": "the shore runner",
+      "lore": "Solana keeps one foot in the surf and one on the validator. Fast, light and always early to the next block, it arrives before the wave it rode in on.",
+      "plan": "wader",
+      "medium": "either",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 0.6,
+        "arc": 1.5,
+        "pause": 0.8
+      },
+      "groups": [
+        "head",
+        "body",
+        "tail",
+        "legs",
+        "plumage",
+        "crown"
+      ],
+      "height": 1.7599,
+      "footprint": {
+        "x": 0.5905,
+        "z": 0.9501,
+        "cx": 0,
+        "cz": -0.1701
+      },
+      "triangles": 24292,
+      "meshes": 30,
+      "sheet": "characters/solana.character.json",
+      "sha256": "2f595907075fa472c17a7f9626bd167b96b24aa27b375790c474e3d66d779320"
+    },
+    "soon-2": {
+      "id": "soon-2",
+      "name": "SOON",
+      "epithet": "the small rocket",
+      "lore": "SOON has been about to launch for a while now. It counts down in its sleep, gets to six, and starts again, which it insists is a rounding problem.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.15,
+        "rest": 1.2,
+        "arc": 1.2,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "fins",
+        "plume"
+      ],
+      "height": 1.3162,
+      "footprint": {
+        "x": 0.4132,
+        "z": 0.3362,
+        "cx": 0,
+        "cz": 0.0697
+      },
+      "triangles": 9976,
+      "meshes": 19,
+      "sheet": "characters/soon-2.character.json",
+      "sha256": "bd90082542f80125042d195604015f78c05e3129fa729a93d93f8b96f246f21f"
+    },
+    "spx6900": {
+      "id": "spx6900",
+      "name": "SPX6900",
+      "epithet": "the gilded bull",
+      "lore": "SPX6900 believes, sincerely and at volume, that the number only goes one way. It has been wrong before and it has never once been discouraged.",
+      "plan": "quadruped",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 0.9,
+        "arc": 1.5,
+        "pause": 0.9
+      },
+      "groups": [
+        "head",
+        "body",
+        "horns",
+        "tail",
+        "legs"
+      ],
+      "height": 1.2594,
+      "footprint": {
+        "x": 0.477,
+        "z": 0.6569,
+        "cx": 0,
+        "cz": 0.0458
+      },
+      "triangles": 15504,
+      "meshes": 22,
+      "sheet": "characters/spx6900.character.json",
+      "sha256": "dd7f8b69e06976b823fa28b0e7d60aae01819b7fe928e5a3f5bde44a61f6cd42"
+    },
+    "starknet": {
+      "id": "starknet",
+      "name": "Starknet",
+      "epithet": "the proof shard",
+      "lore": "Starknet proves things it has not shown you yet. It sleeps in a lattice of small proofs and wakes up certain, which is either reassuring or unnerving depending on the proof.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 0.96,
+        "seconds": 0.96,
+        "rest": 1.2,
+        "arc": 1.44,
+        "pause": 1.5
+      },
+      "groups": [
+        "head",
+        "body",
+        "star",
+        "lattice"
+      ],
+      "height": 1.4617,
+      "footprint": {
+        "x": 0.5227,
+        "z": 0.4986,
+        "cx": 0,
+        "cz": 0.0146
+      },
+      "triangles": 13932,
+      "meshes": 20,
+      "sheet": "characters/starknet.character.json",
+      "sha256": "f8b7a48c1a260b3f79573a9b0c0584ef3dbb7daa99ffddd9a0f8c1b96f9e848d"
+    },
+    "syrupusdc": {
+      "id": "syrupusdc",
+      "name": "syrupUSDC",
+      "epithet": "the pouring jug",
+      "lore": "syrupUSDC pours slowly and never spills. Whatever it is paying you arrives in a thin, steady line, and it would like you to notice the line rather than the rate.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.96,
+        "seconds": 0.92,
+        "rest": 1.2,
+        "arc": 1.44,
+        "pause": 1.5
+      },
+      "groups": [
+        "head",
+        "body",
+        "spout",
+        "drip"
+      ],
+      "height": 1.165,
+      "footprint": {
+        "x": 0.403,
+        "z": 0.4045,
+        "cx": 0.0443,
+        "cz": -0.0416
+      },
+      "triangles": 10768,
+      "meshes": 17,
+      "sheet": "characters/syrupusdc.character.json",
+      "sha256": "b532360fbd1b307867250a1cf25308e4128718cbfd79d85ced88c2a008b9f1a4"
+    },
+    "tbtc": {
+      "id": "tbtc",
+      "name": "tBTC",
+      "epithet": "the dark vault",
+      "lore": "tBTC keeps the coin behind a door that only opens for the person who brought it. It does not sleep; it waits, which for a bear looks identical.",
+      "plan": "quadruped",
+      "medium": "land",
+      "gait": {
+        "hop": 1.2,
+        "seconds": 0.81,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.5
+      },
+      "groups": [
+        "head",
+        "body",
+        "door",
+        "ears",
+        "legs"
+      ],
+      "height": 1.1861,
+      "footprint": {
+        "x": 0.4146,
+        "z": 0.5335,
+        "cx": 0,
+        "cz": 0.0002
+      },
+      "triangles": 15944,
+      "meshes": 23,
+      "sheet": "characters/tbtc.character.json",
+      "sha256": "c90e52f777d37e14d58a0442bc1058fb6c236f06bf7310949aba497078c7c0c7"
+    },
+    "tether-gold-tokens": {
+      "id": "tether-gold-tokens",
+      "name": "Tether Gold",
+      "epithet": "the bullion voucher",
+      "lore": "Tether Gold does not trust a promise with its gold. It keeps the bars numbered, weighs them at dawn, and hands you a receipt that says exactly where they sit.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.15,
+        "rest": 1.2,
+        "arc": 0.96,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "bars",
+        "seal"
+      ],
+      "height": 1.2186,
+      "footprint": {
+        "x": 0.5231,
+        "z": 0.446,
+        "cx": 0.0246,
+        "cz": -0.037
+      },
+      "triangles": 11504,
+      "meshes": 17,
+      "sheet": "characters/tether-gold-tokens.character.json",
+      "sha256": "599cd97312874e4bd1a83b653b54dbcbb690da8fe4ed2af9339fe15c5ee79b3f"
+    },
+    "tether-gold": {
+      "id": "tether-gold",
+      "name": "Tether Gold",
+      "epithet": "the winged ounce",
+      "lore": "Tether Gold is the same ounce, in the air, on its own. It circles the vault once an hour to check that the bar it remembers is still there.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.15,
+        "rest": 1.2,
+        "arc": 1.08,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "wings",
+        "ring"
+      ],
+      "height": 1.0196,
+      "footprint": {
+        "x": 0.7525,
+        "z": 0.3509,
+        "cx": 0,
+        "cz": -0.0659
+      },
+      "triangles": 11684,
+      "meshes": 18,
+      "sheet": "characters/tether-gold.character.json",
+      "sha256": "2ac27a79fc76e989c8202142838a36fb81a3336aa6891dddf55e9efe04f6c172"
+    },
+    "tether": {
+      "id": "tether",
+      "name": "Tether",
+      "epithet": "the moored buoy",
+      "lore": "Tether floats where it is put and does not drift. Every chain in the harbour ties off at its ring, and it holds them all without complaining once.",
+      "plan": "spectre",
+      "medium": "either",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.15,
+        "rest": 1.2,
+        "arc": 1.2,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "ring",
+        "chain"
+      ],
+      "height": 1.3065,
+      "footprint": {
+        "x": 0.447,
+        "z": 0.4761,
+        "cx": 0.0033,
+        "cz": 0.0364
+      },
+      "triangles": 13040,
+      "meshes": 19,
+      "sheet": "characters/tether.character.json",
+      "sha256": "c48ad5069e6aa7b9110cd341c6011f0f28c33deb9d1f2720bcf79b53e684e44e"
+    },
+    "usd-coin": {
+      "id": "usd-coin",
+      "name": "USD Coin",
+      "epithet": "the steady shell",
+      "lore": "USD Coin carries its house on its back and never hurries. One dollar in, one dollar out, whatever the weather does in between.",
+      "plan": "shelled",
+      "medium": "either",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.4
+      },
+      "groups": [
+        "head",
+        "body"
+      ],
+      "height": 0.9562,
+      "footprint": {
+        "x": 0.5045,
+        "z": 0.862,
+        "cx": 0,
+        "cz": 0.0918
+      },
+      "triangles": 17036,
+      "meshes": 18,
+      "sheet": "characters/usd-coin.character.json",
+      "sha256": "581350699b2621dd15f441726b4efe306bb24a10e260396168b1757fff75af81"
+    },
+    "usd1-wlfi": {
+      "id": "usd1-wlfi",
+      "name": "USD1",
+      "epithet": "the gilded keystone",
+      "lore": "USD1 stands where the arch would fall if it did not. It has been asked to move aside for a bigger stone and has, so far, declined in writing.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.15,
+        "rest": 1.2,
+        "arc": 0.84,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "ring",
+        "cap"
+      ],
+      "height": 1.3778,
+      "footprint": {
+        "x": 0.4427,
+        "z": 0.3931,
+        "cx": -0.0003,
+        "cz": -0.044
+      },
+      "triangles": 12284,
+      "meshes": 17,
+      "sheet": "characters/usd1-wlfi.character.json",
+      "sha256": "f9d30fc3fa773ed5af13ee77cc86090831fe49dc65e6c625350642d8ae2fd0d0"
+    },
+    "usdgo": {
+      "id": "usdgo",
+      "name": "USDGO",
+      "epithet": "the green light",
+      "lore": "USDGO is a dollar with somewhere to be. It leans forward at rest, and every payment it makes arrives before the receipt does.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 0.96,
+        "seconds": 0.85,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.4
+      },
+      "groups": [
+        "head",
+        "body",
+        "arrow",
+        "skirt"
+      ],
+      "height": 1.0366,
+      "footprint": {
+        "x": 0.5289,
+        "z": 0.4459,
+        "cx": -0.0012,
+        "cz": -0.0557
+      },
+      "triangles": 10780,
+      "meshes": 18,
+      "sheet": "characters/usdgo.character.json",
+      "sha256": "63d2537d16d11d483728ce19afd3bb8337806eb4a4c073d2308e3772401b5208"
+    },
+    "usds": {
+      "id": "usds",
+      "name": "USDS",
+      "epithet": "the night ledger",
+      "lore": "USDS keeps the sky in order and every number in it. It drifts across the dark with a constellation on its back, correcting one decimal at a time.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.3,
+        "rest": 1.2,
+        "arc": 0.96,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "stars",
+        "tail"
+      ],
+      "height": 0.7431,
+      "footprint": {
+        "x": 0.5845,
+        "z": 0.7224,
+        "cx": 0,
+        "cz": -0.1776
+      },
+      "triangles": 13252,
+      "meshes": 21,
+      "sheet": "characters/usds.character.json",
+      "sha256": "08636d626064b1dad4deca6f57a0da1fd4d91bc2cebf162382552b2fc5fb0b0f"
+    },
+    "virtual-protocol": {
+      "id": "virtual-protocol",
+      "name": "Virtuals",
+      "epithet": "the robed agent",
+      "lore": "Virtuals is a small robed thing that listens to everything and answers in one careful sentence. It has never been seen without its hood, and nobody has asked twice.",
+      "plan": "spectre",
+      "medium": "air",
+      "gait": {
+        "hop": 0.7,
+        "seconds": 1.3,
+        "rest": 1.2,
+        "arc": 1.08,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "hood",
+        "cuffs",
+        "mantle"
+      ],
+      "height": 1.6558,
+      "footprint": {
+        "x": 0.5193,
+        "z": 0.5165,
+        "cx": 0,
+        "cz": 0.0305
+      },
+      "triangles": 24668,
+      "meshes": 23,
+      "sheet": "characters/virtual-protocol.character.json",
+      "sha256": "3747b334c86416d83c797b18f4d6b3e8be6d11f5b062619d79c0baab0f4d70ff"
+    },
+    "world-liberty-financial": {
+      "id": "world-liberty-financial",
+      "name": "World Liberty Financial",
+      "epithet": "the gilded eagle",
+      "lore": "World Liberty Financial perches above the market and pretends not to watch it. When it finally moves, it moves the whole sky and then goes back to being an ornament.",
+      "plan": "waddle",
+      "medium": "either",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.2
+      },
+      "groups": [
+        "head",
+        "body",
+        "wings",
+        "tail"
+      ],
+      "height": 1.2741,
+      "footprint": {
+        "x": 0.8941,
+        "z": 0.5731,
+        "cx": 0,
+        "cz": 0.0088
+      },
+      "triangles": 13120,
+      "meshes": 21,
+      "sheet": "characters/world-liberty-financial.character.json",
+      "sha256": "513af5768faf57817824d87843918737eea16eb4b12c987e6b64832367870d3e"
+    },
+    "wrapped-bitcoin": {
+      "id": "wrapped-bitcoin",
+      "name": "Wrapped Bitcoin",
+      "epithet": "the bound coin",
+      "lore": "Wrapped Bitcoin left one chain and arrived on another with the tape still on. It does not mind being carried; it minds being unwrapped without asking.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 1.1,
+        "arc": 1.5,
+        "pause": 1.1
+      },
+      "groups": [
+        "head",
+        "body",
+        "bandage",
+        "ribbon"
+      ],
+      "height": 1.2348,
+      "footprint": {
+        "x": 0.4818,
+        "z": 0.4739,
+        "cx": 0.0003,
+        "cz": -0.0736
+      },
+      "triangles": 14316,
+      "meshes": 19,
+      "sheet": "characters/wrapped-bitcoin.character.json",
+      "sha256": "55bdc795a45d026285e7f406ef09df1f82a11cdcc0e2cc81eed6c6671f32d638"
+    },
+    "wrapped-solana": {
+      "id": "wrapped-solana",
+      "name": "Wrapped SOL",
+      "epithet": "the parcel bird",
+      "lore": "Wrapped SOL is a shore runner in a box, with the lid left ajar for airflow. It has crossed a bridge it cannot name and arrived still carrying the three bars of home.",
+      "plan": "wader",
+      "medium": "either",
+      "gait": {
+        "hop": 1.3,
+        "seconds": 0.8,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.2
+      },
+      "groups": [
+        "head",
+        "body",
+        "crate",
+        "wings"
+      ],
+      "height": 1.156,
+      "footprint": {
+        "x": 0.6044,
+        "z": 0.5032,
+        "cx": 0,
+        "cz": 0.0285
+      },
+      "triangles": 12960,
+      "meshes": 21,
+      "sheet": "characters/wrapped-solana.character.json",
+      "sha256": "c5db84a5c891d2e299cfbe3b396a558c5d2388857bdc7a384a175ba966e931b8"
+    },
+    "zama": {
+      "id": "zama",
+      "name": "Zama",
+      "epithet": "the sealed box",
+      "lore": "Zama keeps a padlock where a face should be and a secret where the rest should be. It will compute anything you like and never once tell you what it saw.",
+      "plan": "shelled",
+      "medium": "land",
+      "gait": {
+        "hop": 0.96,
+        "seconds": 0.92,
+        "rest": 1.2,
+        "arc": 1.44,
+        "pause": 1.5
+      },
+      "groups": [
+        "head",
+        "body",
+        "hasp",
+        "keyhole"
+      ],
+      "height": 1.2491,
+      "footprint": {
+        "x": 0.4774,
+        "z": 0.4171,
+        "cx": -0.0015,
+        "cz": -0.0722
+      },
+      "triangles": 10800,
+      "meshes": 17,
+      "sheet": "characters/zama.character.json",
+      "sha256": "34ad22fd21738906bd9af2791d3ec035452de1d99977a6379a7b4d24ca6624d8"
+    },
+    "zebec-network": {
+      "id": "zebec-network",
+      "name": "Zebec Network",
+      "epithet": "the streaming channel",
+      "lore": "Zebec Network never pays in a lump. It opens a channel and lets the money run, hour by hour, and it is faintly offended by a closing balance.",
+      "plan": "spectre",
+      "medium": "either",
+      "gait": {
+        "hop": 0.84,
+        "seconds": 1.08,
+        "rest": 1.2,
+        "arc": 1.2,
+        "pause": 1.6
+      },
+      "groups": [
+        "head",
+        "body",
+        "gate",
+        "run"
+      ],
+      "height": 0.9749,
+      "footprint": {
+        "x": 0.4301,
+        "z": 0.6817,
+        "cx": 0.0025,
+        "cz": -0.0601
+      },
+      "triangles": 11028,
+      "meshes": 17,
+      "sheet": "characters/zebec-network.character.json",
+      "sha256": "b476debb56044848987e4ec29e228db49881e1f593caa944eed2d2d1956a8241"
+    },
+    "zerb-new-token": {
+      "id": "zerb-new-token",
+      "name": "Zerb",
+      "epithet": "the newly listed",
+      "lore": "Zerb arrived yesterday and is still deciding what to be. It has a question mark where a crest should be, greets every asset it meets, and takes notes.",
+      "plan": "spectre",
+      "medium": "land",
+      "gait": {
+        "hop": 1.2,
+        "seconds": 0.85,
+        "rest": 1.2,
+        "arc": 1.5,
+        "pause": 1.4
+      },
+      "groups": [
+        "head",
+        "body",
+        "curl",
+        "shell"
+      ],
+      "height": 1.2877,
+      "footprint": {
+        "x": 0.4501,
+        "z": 0.3601,
+        "cx": -0.0053,
+        "cz": 0.0207
+      },
+      "triangles": 12100,
+      "meshes": 17,
+      "sheet": "characters/zerb-new-token.character.json",
+      "sha256": "0a1df28596d5413c63ec63bb1cf4dd7b30c31df112c956269bd37e144dffde90"
+    }
+  }
+}

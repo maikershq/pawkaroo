@@ -1,0 +1,23 @@
+@media (prefers-reduced-motion: no-preference) {
+  #home[data-ambient="active"] .park-butterfly {
+    animation: park-butterfly-flight var(--flight-time) ease-in-out var(--flight-delay) infinite;
+  }
+
+  #home[data-ambient="active"] .park-butterfly-wings {
+    transform-origin: 0 0;
+    animation: park-butterfly-wings .48s ease-in-out var(--flight-delay) infinite alternate;
+  }
+}
+
+@keyframes park-butterfly-flight {
+  0%, 100% { transform: translate(0, 0) rotate(-12deg); }
+  21% { transform: translate(12px, -7px) rotate(18deg); }
+  42% { transform: translate(20px, -3px) rotate(-5deg); }
+  65% { transform: translate(9px, 2px) rotate(-22deg); }
+  84% { transform: translate(3px, -2px) rotate(9deg); }
+}
+
+@keyframes park-butterfly-wings {
+  from { transform: scaleX(.38); }
+  to { transform: scaleX(1); }
+}

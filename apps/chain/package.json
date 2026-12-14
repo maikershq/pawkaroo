@@ -1,0 +1,13 @@
+{
+  "name": "@zoofolio/chain",
+  "private": true,
+  "type": "module",
+  "description": "Local-validator checks for the zoofolio program. Isolated deps, not part of the zero-dependency app.",
+  "scripts": {
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4"
+  }
+}

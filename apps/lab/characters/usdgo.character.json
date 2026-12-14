@@ -1,0 +1,259 @@
+{
+  "id": "usdgo",
+  "name": "USDGO",
+  "epithet": "the green light",
+  "lore": "USDGO is a dollar with somewhere to be. It leans forward at rest, and every payment it makes arrives before the receipt does.",
+  "about": "USDGO's mark is a bright green puck with a forward arrow, so its familiar is a puck: a rounded green body that leans into a go, an arrow for a crest, and a speed skirt behind it.",
+  "plan": "spectre",
+  "medium": "land",
+  "palette": {
+    "body": "#5DCD00",
+    "bright": "#B6F37A",
+    "deep": "#3D8700",
+    "ink": "#122400"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.94,
+        0.16
+      ],
+      "idleTilt": 3
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "arrow": {
+      "pivot": "head"
+    },
+    "skirt": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "puck",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.54,
+        0.02
+      ],
+      "scale": [
+        0.44,
+        0.34,
+        0.3
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.6,
+          "height": 0.24
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.6,
+          "height": -0.28
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "face-plate",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.56,
+        0.26
+      ],
+      "scale": [
+        0.2,
+        0.18,
+        0.06
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.6,
+          "height": 0.2
+        }
+      ],
+      "paint": "bright"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.94,
+        0.14
+      ],
+      "scale": [
+        0.24,
+        0.2,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "arrow",
+      "role": "crest",
+      "group": "arrow",
+      "kind": "tube",
+      "points": [
+        [
+          -0.02,
+          1.14,
+          0.12
+        ],
+        [
+          0.14,
+          1.24,
+          0.12
+        ],
+        [
+          0.3,
+          1.2,
+          0.1
+        ]
+      ],
+      "radius": [
+        0.03,
+        0.014
+      ],
+      "paint": "deep"
+    },
+    {
+      "name": "skirt",
+      "role": "tail",
+      "group": "skirt",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.16,
+          0.34,
+          -0.24
+        ],
+        [
+          0.24,
+          0.26,
+          -0.4
+        ],
+        [
+          0.2,
+          0.2,
+          -0.5
+        ]
+      ],
+      "radius": [
+        0.05,
+        0.016
+      ],
+      "paint": "deep"
+    },
+    {
+      "name": "arm",
+      "role": "arm",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.34,
+          0.62,
+          0.12
+        ],
+        [
+          0.46,
+          0.58,
+          0.02
+        ],
+        [
+          0.52,
+          0.54,
+          -0.1
+        ]
+      ],
+      "radius": [
+        0.06,
+        0.022
+      ],
+      "paint": "bright"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.32,
+      "vertical": 0.04,
+      "scale": 1.1
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.6,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.96,
+    "seconds": 0.85,
+    "rest": 1.2,
+    "arc": 1.5,
+    "pause": 1.4
+  },
+  "signature": [
+    "crest",
+    "tail"
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" preserveAspectRatio="none">
+  <radialGradient id="warm" cx=".48" cy=".35" r=".72">
+    <stop stop-color="#fffaf0"/>
+    <stop offset="1" stop-color="#fff0d9"/>
+  </radialGradient>
+  <path fill="url(#warm)" d="M0 0h640v640H0z"/>
+</svg>

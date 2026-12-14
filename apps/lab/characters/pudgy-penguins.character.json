@@ -1,0 +1,276 @@
+{
+  "id": "pudgy-penguins",
+  "name": "Pudgy Penguins",
+  "plan": "waddle",
+  "medium": "land",
+  "about": "A penguin, because the project's mark is one: a chubby dark body with a white front, a stubby orange beak, flipper wings and wide feet. Creature frame: x to its left, y up, z forward, feet on y = 0.",
+  "epithet": "the waddling landlord",
+  "lore": "Pudgy Penguin owns the ice, or says it does. It slides on its belly when nobody is looking and invoices the weather for the privilege.",
+  "palette": {
+    "body": "#2B3046",
+    "front": "#FFFFFF",
+    "beak": "#F2A33C",
+    "ink": "#10121C",
+    "blush": "#F4B8C4"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.98,
+        0.12
+      ],
+      "idleTilt": 6
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 16
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "wings": {
+      "pivot": "body"
+    },
+    "feet": {
+      "pivot": "body"
+    },
+    "bib": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "torso",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.601,
+        -0.025
+      ],
+      "scale": [
+        0.475,
+        0.534,
+        0.43
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            -0.9,
+            1
+          ],
+          "width": 1,
+          "height": 0.1
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "belly",
+      "role": "belly",
+      "group": "bib",
+      "kind": "blob",
+      "at": [
+        0,
+        0.575,
+        0.243
+      ],
+      "scale": [
+        0.376,
+        0.451,
+        0.269
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            -0.6,
+            1
+          ],
+          "width": 1,
+          "height": 0.08
+        }
+      ],
+      "paint": "front",
+      "ink": false
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1.105,
+        0.091
+      ],
+      "scale": [
+        0.42,
+        0.393,
+        0.388
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.9,
+          "height": -0.13
+        }
+      ],
+      "paint": "body",
+      "regions": [
+        {
+          "at": [
+            0.133,
+            -0.067,
+            0.286
+          ],
+          "radii": [
+            0.205,
+            0.248,
+            0.199
+          ],
+          "paint": "front",
+          "mirror": true
+        },
+        {
+          "at": [
+            0,
+            -0.249,
+            0.191
+          ],
+          "radii": [
+            0.29,
+            0.2,
+            0.24
+          ],
+          "paint": "front"
+        }
+      ]
+    },
+    {
+      "name": "beak",
+      "role": "beak",
+      "group": "head",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          1.072,
+          0.434
+        ],
+        [
+          0,
+          1.027,
+          0.639
+        ]
+      ],
+      "radius": [
+        0.107,
+        0.023
+      ],
+      "aspect": [
+        1.31,
+        0.73
+      ],
+      "paint": "beak"
+    },
+    {
+      "name": "wing",
+      "role": "wing",
+      "group": "wings",
+      "kind": "tube",
+      "points": [
+        [
+          0.356,
+          0.826,
+          0.012
+        ],
+        [
+          0.564,
+          0.69,
+          0.085
+        ],
+        [
+          0.636,
+          0.383,
+          0.082
+        ]
+      ],
+      "radius": [
+        0.124,
+        0.043
+      ],
+      "paint": "body",
+      "mirror": true,
+      "aspect": [
+        0.68,
+        1.24
+      ]
+    },
+    {
+      "name": "foot",
+      "role": "paw",
+      "group": "feet",
+      "kind": "blob",
+      "at": [
+        0.217,
+        0.083,
+        0.176
+      ],
+      "scale": [
+        0.158,
+        0.085,
+        0.244
+      ],
+      "paint": "beak",
+      "mirror": true,
+      "bumps": [
+        {
+          "at": [
+            0.53,
+            0,
+            0.8
+          ],
+          "width": 0.58,
+          "height": 0.13
+        }
+      ]
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.35,
+      "vertical": 0.08,
+      "scale": 1.2
+    },
+    "blush": {
+      "lateral": 0.58,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 1.3,
+    "seconds": 0.8,
+    "rest": 0.6,
+    "arc": 1.5,
+    "pause": 0.8
+  },
+  "signature": [
+    "wing",
+    "beak",
+    "belly",
+    "paw"
+  ]
+}

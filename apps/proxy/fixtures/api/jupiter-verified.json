@@ -1,0 +1,197 @@
+[
+  {
+    "id": "So11111111111111111111111111111111111111112",
+    "name": "Wrapped SOL",
+    "symbol": "SOL",
+    "icon": "https://static.datapi.jup.ag/token-icons/79a96c7b893fd899512411dd07a8adf6f9e26dd135989f51d46ddb50f0b8bb6c.webp",
+    "mcap": 33790675032.03565,
+    "usdPrice": 57.27391354786431,
+    "liquidity": 687010298.9561243,
+    "holderCount": 3820662,
+    "organicScore": 99.10617442701027,
+    "isVerified": true,
+    "tags": [
+      "verified",
+      "major",
+      "community",
+      "moonshot-verified",
+      "strict"
+    ],
+    "createdAt": "2024-06-05T08:55:25.527Z",
+    "stats24h": {
+      "priceChange": -4.776826711955347,
+      "liquidityChange": -45.55941082575936,
+      "volumeChange": -7.980554556890638,
+      "buyVolume": 1116763272.5344512,
+      "sellVolume": 1140557245.1388178,
+      "buyOrganicVolume": 12556540.258975489,
+      "sellOrganicVolume": 12657995.179812562,
+      "numBuys": 11117539,
+      "numSells": 14742481,
+      "numTraders": 734353,
+      "numOrganicBuyers": 5262,
+      "numNetBuyers": 70956
+    },
+    "audit": {
+      "mintAuthorityDisabled": true,
+      "freezeAuthorityDisabled": true,
+      "topHoldersPercentage": 0.5787244405990802,
+      "devMints": 1
+    }
+  },
+  {
+    "id": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "name": "USD Coin",
+    "symbol": "USDC",
+    "icon": "https://static.datapi.jup.ag/token-icons/6c4e5669d2a438653105399865445682e4a6cb51e19e1e61dc97578cd27bb9b2.webp",
+    "mcap": 8311781737.553835,
+    "usdPrice": 0.9998135071264199,
+    "liquidity": 317560182.168836,
+    "holderCount": 5248202,
+    "organicScore": 100,
+    "isVerified": true,
+    "tags": [
+      "community",
+      "moonshot-verified",
+      "strict",
+      "verified",
+      "stable"
+    ],
+    "createdAt": "2024-06-05T08:55:25.527Z",
+    "stats24h": {
+      "priceChange": 0.00017157011313550933,
+      "liquidityChange": -64.03042152099626,
+      "volumeChange": -9.440160886191974,
+      "buyVolume": 435063825.9706268,
+      "sellVolume": 431681611.1908253,
+      "buyOrganicVolume": 18452384.137159683,
+      "sellOrganicVolume": 18698992.528799787,
+      "numBuys": 2566004,
+      "numSells": 2743965,
+      "numTraders": 176486,
+      "numOrganicBuyers": 3625,
+      "numNetBuyers": 26128
+    },
+    "audit": {
+      "topHoldersPercentage": 24.8080592787328,
+      "devBalancePercentage": 2.410563504908789e-07,
+      "devMints": 1
+    }
+  },
+  {
+    "id": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+    "name": "Coinbase Wrapped BTC",
+    "symbol": "cbBTC",
+    "icon": "https://static.datapi.jup.ag/token-icons/f67b80a3c422478855cc97f72c1fb65b625bd6542c28164ddbcc9ef3f3286e1f.webp",
+    "mcap": 159809219.57451743,
+    "usdPrice": 46714.42197617173,
+    "liquidity": 16860455.866039395,
+    "holderCount": 87324,
+    "organicScore": 95.8029397843431,
+    "isVerified": true,
+    "tags": [
+      "community",
+      "moonshot-verified",
+      "verified"
+    ],
+    "createdAt": "2024-10-08T16:54:05Z",
+    "stats24h": {
+      "priceChange": -3.4831859140880472,
+      "holderChange": 0.8080901366826746,
+      "liquidityChange": -0.03111142443215197,
+      "volumeChange": -12.645958223851478,
+      "buyVolume": 34159603.82005792,
+      "sellVolume": 36076388.01422695,
+      "buyOrganicVolume": 1127322.5937134614,
+      "sellOrganicVolume": 1483913.928788794,
+      "numBuys": 258969,
+      "numSells": 257147,
+      "numTraders": 26498,
+      "numOrganicBuyers": 366,
+      "numNetBuyers": 2793
+    },
+    "audit": {
+      "topHoldersPercentage": 13.912862591369777,
+      "devMints": 1
+    }
+  },
+  {
+    "id": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "name": "Wrapped BTC (Portal)",
+    "symbol": "WBTC",
+    "icon": "https://static.datapi.jup.ag/token-icons/010fb6db6c343cd0f90214ab1770278012d0c58a091d1f64715343817dbfb27e.webp",
+    "mcap": 122042843.0634417,
+    "usdPrice": 46755.70499727933,
+    "liquidity": 23710338.35125725,
+    "holderCount": 246166,
+    "organicScore": 98.05208633498198,
+    "isVerified": true,
+    "tags": [
+      "birdeye-trending",
+      "community",
+      "strict",
+      "verified",
+      "major"
+    ],
+    "createdAt": "2024-06-07T10:45:14.408Z",
+    "stats24h": {
+      "priceChange": -3.430827801876181,
+      "holderChange": 2.504247310036977,
+      "liquidityChange": -2.179585966903009,
+      "volumeChange": -0.8272523588284826,
+      "buyVolume": 33354878.410802472,
+      "sellVolume": 32304494.816271383,
+      "buyOrganicVolume": 1305082.6831018205,
+      "sellOrganicVolume": 1450096.7432260602,
+      "numBuys": 604829,
+      "numSells": 628124,
+      "numTraders": 55820,
+      "numOrganicBuyers": 1532,
+      "numNetBuyers": 37893
+    },
+    "audit": {
+      "freezeAuthorityDisabled": true,
+      "topHoldersPercentage": 7.803936928835882,
+      "devMints": 1
+    }
+  },
+  {
+    "id": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+    "name": "Anthropic - Backpack Securities",
+    "symbol": "ANT",
+    "icon": "https://static.datapi.jup.ag/token-icons/adda81d7bf3cc34849142bfacea36d9eb88755a8594b9d4aae9ea1c9ba2495f6.webp",
+    "mcap": 5601079.720731341,
+    "usdPrice": 117.21998482189686,
+    "liquidity": 3109534.23237217,
+    "holderCount": 26223,
+    "organicScore": 86.1319868103299,
+    "isVerified": true,
+    "tags": [
+      "stocks",
+      "rwa",
+      "backpack",
+      "token-2022",
+      "verified"
+    ],
+    "createdAt": "2026-11-04T22:07:49Z",
+    "stats24h": {
+      "priceChange": -3.185846330985339,
+      "holderChange": 5.325942884684902,
+      "liquidityChange": -10.530344194537989,
+      "volumeChange": 15.986891401592217,
+      "buyVolume": 19083836.80198743,
+      "sellVolume": 19718593.26169196,
+      "buyOrganicVolume": 97236.25513390164,
+      "sellOrganicVolume": 151493.47607243477,
+      "numBuys": 115903,
+      "numSells": 120417,
+      "numTraders": 10549,
+      "numOrganicBuyers": 246,
+      "numNetBuyers": 8144
+    },
+    "audit": {
+      "topHoldersPercentage": 25.16493995915902,
+      "devMints": 1151
+    }
+  }
+]

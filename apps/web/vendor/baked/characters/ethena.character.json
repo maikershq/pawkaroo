@@ -1,0 +1,274 @@
+{
+  "id": "ethena",
+  "name": "Ethena",
+  "epithet": "the wave crest",
+  "lore": "Ethena rides the wave it makes. It is long on one side and short on the other, always, and it calls the resulting calm a design.",
+  "about": "Ethena's mark is a wave, and its product is a dollar built from a hedge, so its familiar is a crest: an indigo body that leans like surf, a cyan wave along its back, and a forked tail it uses as a rudder.",
+  "plan": "spectre",
+  "medium": "either",
+  "palette": {
+    "body": "#2B2A6E",
+    "wave": "#5FE0E8",
+    "deep": "#141340",
+    "ink": "#05051A"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.92,
+        0.2
+      ],
+      "idleTilt": 6
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "crest": {
+      "pivot": "body"
+    },
+    "tail": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "sail",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.58,
+        0
+      ],
+      "scale": [
+        0.36,
+        0.4,
+        0.44
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0.4
+          ],
+          "width": 0.6,
+          "height": 0.3
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.9,
+          "height": -0.26
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.6,
+          "height": 0.16
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "belly",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.48,
+        0.22
+      ],
+      "scale": [
+        0.24,
+        0.26,
+        0.14
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.7,
+          "height": 0.16
+        }
+      ],
+      "paint": "wave"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.94,
+        0.18
+      ],
+      "scale": [
+        0.26,
+        0.22,
+        0.22
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "crest",
+      "role": "crest",
+      "group": "crest",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.1,
+          1.06,
+          -0.06
+        ],
+        [
+          0.22,
+          1.12,
+          -0.2
+        ],
+        [
+          0.16,
+          1.2,
+          -0.34
+        ],
+        [
+          0.02,
+          1.1,
+          -0.42
+        ]
+      ],
+      "radius": [
+        0.05,
+        0.02
+      ],
+      "paint": "wave"
+    },
+    {
+      "name": "fin",
+      "role": "wing",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.32,
+          0.6,
+          0.1
+        ],
+        [
+          0.46,
+          0.52,
+          0
+        ],
+        [
+          0.5,
+          0.42,
+          -0.12
+        ]
+      ],
+      "radius": [
+        0.08,
+        0.025
+      ],
+      "paint": "deep"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "tail",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.08,
+          0.34,
+          -0.36
+        ],
+        [
+          0.18,
+          0.28,
+          -0.52
+        ],
+        [
+          0.24,
+          0.34,
+          -0.64
+        ]
+      ],
+      "radius": [
+        0.05,
+        0.015
+      ],
+      "paint": "wave"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.04,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.32,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.64,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.72,
+    "seconds": 1.08,
+    "rest": 1.2,
+    "arc": 1.08,
+    "pause": 1.6
+  },
+  "signature": [
+    "crest",
+    "tail"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "about": "Vinyl proportions with the lab’s shorter stance.",
+  "forms": [
+    {
+      "name": "leg.front",
+      "points": [
+        [
+          0.375,
+          0.065,
+          0.24
+        ],
+        [
+          0.375,
+          0.34,
+          0.24
+        ]
+      ]
+    },
+    {
+      "name": "leg.back",
+      "points": [
+        [
+          0.386,
+          0.065,
+          -0.385
+        ],
+        [
+          0.386,
+          0.34,
+          -0.385
+        ]
+      ]
+    }
+  ],
+  "face": {
+    "mouth": {
+      "omega": true
+    }
+  }
+}

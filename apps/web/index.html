@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff7e5">
+<title>Pawkaroo · Solana wallet &amp; creature collection</title>
+<meta name="description" content="What’s living in your wallet? Meet the creatures behind your Solana tokens, check balances and collect your favourites.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="collector.css">
+<link rel="stylesheet" href="collector/park-theme.css">
+<link rel="stylesheet" href="collector/park-guide.css">
+<link rel="stylesheet" href="collector/park-wind.css">
+<link rel="stylesheet" href="collector/park-river.css">
+<link rel="stylesheet" href="collector/park-butterflies.css">
+<link rel="stylesheet" href="collector/empty-camp.css">
+<link rel="stylesheet" href="collector/fieldwork.css">
+<link rel="stylesheet" href="collector/photo-ui.css">
+<link rel="stylesheet" href="collector/collector-card.css">
+<link rel="stylesheet" href="collector/appearance-facts.css">
+<link rel="stylesheet" href="collector/wallet-actions.css">
+<link rel="stylesheet" href="collector/skr-panel.css">
+<link rel="stylesheet" href="collector/habitat-history.css">
+<link rel="stylesheet" href="collector/park-interface.css">
+<link rel="stylesheet" href="collector/asset-information.css">
+<link rel="stylesheet" href="collector/asset-detail.css">
+<link rel="stylesheet" href="collector/asset-turn.css">
+<link rel="stylesheet" href="collector/park-entry.css">
+<link rel="stylesheet" href="collector/entry-gathering.css">
+<link rel="stylesheet" href="collector/park-settings.css">
+<link rel="stylesheet" href="collector/park-menu.css">
+<link rel="stylesheet" href="collector/arena.css">
+<link rel="stylesheet" href="collector/park-drag.css">
+<link rel="stylesheet" href="collector/park-wide.css">
+<link rel="stylesheet" href="collector/wide-screens.css">
+</head>
+<body>
+<section id="park-entry" aria-label="Welcome to Pawkaroo">
+  <div class="entry-card">
+    <header class="entry-masthead">
+      <h1 class="entry-brand">
+        <img class="entry-pop" src="pop.svg" width="320" height="320" alt="">
+        <img src="wordmark.svg" width="721" height="124" alt="Pawkaroo">
+      </h1>
+      <figure class="entry-attribution">
+        <img src="collector/coingecko-solana-cubes.webp" width="747" height="597" alt="">
+        <figcaption>CoinGecko × Solana</figcaption>
+      </figure>
+    </header>
+    <div class="entry-landscape">
+      <img class="entry-backdrop" src="collector/lantern-clearing.webp" width="1024" height="1024" alt="" fetchpriority="high">
+      <div class="entry-clearing" role="group" aria-label="Meet the creatures" inert>
+        <button type="button" class="entry-guest" data-guest="watcher" data-name="Kamino" data-symbol="KMNO"><span class="entry-puppet">
+          <img class="entry-portrait" src="collector/portraits/kamino.webp" width="256" height="256" alt="">
+          <img class="entry-stride" src="collector/walks/kamino.webp" width="576" height="144" alt="" srcset="collector/walks-hd/kamino.webp 2x">
+        </span></button>
+        <button type="button" class="entry-guest" data-guest="grazer" data-name="Grass" data-symbol="GRASS"><span class="entry-puppet">
+          <img class="entry-portrait" src="collector/portraits/grass.webp" width="256" height="256" alt="">
+          <img class="entry-stride" src="collector/walks/grass.webp" width="576" height="144" alt="" srcset="collector/walks-hd/grass.webp 2x">
+        </span></button>
+        <button type="button" class="entry-guest" data-guest="wader" data-name="Solana" data-symbol="SOL"><span class="entry-puppet">
+          <img class="entry-portrait" src="collector/portraits/solana.webp" width="256" height="256" alt="">
+          <img class="entry-stride" src="collector/walks/solana.webp" width="576" height="144" alt="" srcset="collector/walks-hd/solana.webp 2x">
+        </span></button>
+        <button type="button" class="entry-guest" data-guest="waddler" data-name="Pudgy Penguins" data-symbol="PENGU"><span class="entry-puppet">
+          <img class="entry-portrait" src="collector/portraits/pudgy-penguins.webp" width="256" height="256" alt="">
+          <img class="entry-stride" src="collector/walks/pudgy-penguins.webp" width="576" height="144" alt="" srcset="collector/walks-hd/pudgy-penguins.webp 2x">
+        </span></button>
+        <button type="button" class="entry-guest" data-guest="hopper" data-name="PancakeSwap" data-symbol="CAKE"><span class="entry-puppet">
+          <img class="entry-portrait" src="collector/portraits/pancakeswap-token.webp" width="256" height="256" alt="">
+          <img class="entry-stride" src="collector/walks/pancakeswap-token.webp" width="576" height="144" alt="" srcset="collector/walks-hd/pancakeswap-token.webp 2x">
+        </span></button>
+        <button type="button" class="entry-guest" data-guest="scout" data-name="Bonk" data-symbol="BONK"><span class="entry-puppet">
+          <img class="entry-portrait" src="collector/portraits/bonk.webp" width="256" height="256" alt="">
+          <img class="entry-stride" src="collector/walks/bonk.webp" width="576" height="144" alt="" srcset="collector/walks-hd/bonk.webp 2x">
+        </span></button>
+        <span class="entry-tag" aria-hidden="true" hidden><img src="collector/portraits/bonk.webp" alt=""><strong></strong><span></span></span>
+        <span class="entry-firefly-flight"></span>
+      </div>
+    </div>
+    <div class="entry-copy">
+      <div data-entry-splash role="status">Finding your park…</div>
+      <div data-entry-connect hidden>
+        <div class="entry-action">
+          <p data-entry-status role="status" aria-live="polite"></p>
+          <p class="entry-explainer">Tap a creature to see its token.</p>
+          <button type="button" data-connect-wallet>Connect wallet</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div id="park-shell" hidden inert>
+<section class="screen park" id="home" hidden aria-label="Pawkaroo Park">
+  <div class="hud">
+    <div class="park-homebar">
+      <h1 class="park-name"><img src="lockup.svg" width="914" height="178" alt="Pawkaroo Park"></h1>
+      <a class="history-key park-home-count" id="park-history-key" href="#/home/history" aria-haspopup="dialog" aria-label="Open visitor log">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6" cy="8" rx="2.4" ry="3"/><ellipse cx="12" cy="5.6" rx="2.4" ry="3"/><ellipse cx="18" cy="8" rx="2.4" ry="3"/><path d="M5 17c0-3 4.5-7 7-7s7 4 7 7c0 3-3.1 3.8-5.3 2.8a4.2 4.2 0 0 0-3.4 0C8.1 20.8 5 20 5 17Z"/></svg>
+        <b id="park-count">–</b><span>habitats</span>
+      </a>
+      <p id="park-sync-note" role="status" hidden></p>
+      <a class="round park-settings-key" id="park-settings-key" href="#/settings" aria-label="Open settings">
+        <svg class="ic" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10 3 .6-1h2.8l.6 2 1.8.8 2-.6 2 2-1 2 .8 1.8 2 .6v2.8l-2 .6-.8 1.8 1 2-2 2-2-.7-1.8.8-.6 2h-2.8l-.6-2-1.8-.8-2 .7-2-2 1-2-.8-1.8-2-.6v-2.8l2-.6.8-1.8-1-2 2-2 2 .6 1.8-.8Z"/><circle cx="12" cy="12" r="3.1"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="grounds">
+    <div class="park-camera" id="park-camera">
+      <div class="park-world">
+        <div class="park-fit-box" aria-hidden="true"></div>
+        <svg class="park-map" width="100%" height="100%" viewBox="0 0 400 800" preserveAspectRatio="none" role="group" aria-label="Park habitats">
+          <g class="park-terrain" id="park-landscape" aria-hidden="true" pointer-events="none"></g>
+          <rect id="park-ground-light" width="0" height="0" fill="none" aria-hidden="true" pointer-events="none"/>
+          <g id="park-traffic" aria-hidden="true" pointer-events="none"></g>
+          <g id="park-ambient" aria-hidden="true" pointer-events="none"></g>
+          <g id="habitats"></g>
+          <g id="camp-garden" aria-hidden="true" pointer-events="none"></g>
+        </svg>
+        <canvas id="park-weather" width="0" height="0" aria-hidden="true"></canvas>
+      </div>
+    </div>
+    <div class="park-camera-controls" role="group" aria-label="Map controls">
+      <button id="park-zoom-out" type="button" aria-controls="park-camera" aria-label="Zoom out" title="Zoom out" disabled>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
+      </button>
+      <button id="park-zoom-in" type="button" aria-controls="park-camera" aria-label="Zoom in" title="Zoom in">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>
+      </button>
+      <button id="park-fit" type="button" aria-controls="park-camera" aria-label="Fit whole park" title="Fit whole park" disabled>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg>
+      </button>
+    </div>
+    <div class="camp-card" id="camp-card" hidden>
+      <div><strong>Seedling Camp</strong><small id="camp-message" role="status"></small></div>
+      <button id="camp-plant" type="button">Plant a seed</button>
+    </div>
+    <nav class="keys" aria-label="Park navigation">
+      <a class="round key park-wallet-key" id="park-wallet" href="#/home/residents" aria-controls="habitat-sheet" aria-haspopup="dialog">
+        <svg class="ic" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8V5a1 1 0 0 0-1.2-1L5 6a2.5 2.5 0 0 0-2 2.5V18a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2H4"/><path d="M21 12h-4a2 2 0 0 0 0 4h4"/></svg><span>Pouch</span>
+      </a>
+      <a class="round key park-wildlife-key" id="park-wildlife" href="#/wildlife" aria-label="Open Wildlife">
+        <svg class="ic" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="2"/><circle cx="17" cy="7" r="2"/><circle cx="4.3" cy="12.2" r="1.5"/><circle cx="19.7" cy="12.2" r="1.5"/><path d="M6.5 17.4c0-2.5 3.5-5.4 5.5-5.4s5.5 2.9 5.5 5.4c0 2.2-2 2.9-3.7 2.1a4.3 4.3 0 0 0-3.6 0c-1.7.8-3.7.1-3.7-2.1Z"/></svg><span>Wildlife</span>
+      </a>
+      <a class="round key park-menu-key" id="park-menu-key" href="#/home/menu" aria-haspopup="dialog" aria-label="Park menu"><svg class="ic" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 7h14M5 12h14M5 17h14"/></svg><span>Menu</span></a>
+    </nav>
+  </div>
+  <aside class="park-intro" id="park-intro" aria-label="Welcome to the park" hidden>
+    <p><strong>Your tokens live here.</strong><span id="park-intro-step"></span></p>
+    <button id="park-intro-dismiss" type="button" aria-label="Dismiss welcome">×</button>
+  </aside>
+  <p id="park-movement" class="park-movement" role="status"></p>
+</section>
+
+<section class="screen park-settings" id="settings" hidden aria-labelledby="settings-title">
+  <header class="settings-head">
+    <a id="settings-back" href="#/home" aria-label="Go back">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6-6 6 6 6"/><path d="M8 12h12"/></svg>
+      <span>Back</span>
+    </a>
+    <h1 id="settings-title" tabindex="-1">Settings</h1>
+  </header>
+  <main class="settings-content">
+    <section class="settings-card settings-motion" aria-labelledby="settings-motion-title">
+      <div>
+        <h2 id="settings-motion-title">Park atmosphere</h2>
+        <p>Lighting follows your clock. Weather changes in the park without using your location.</p>
+      </div>
+      <div class="settings-skies">
+        <label>Lighting
+          <select id="settings-light">
+            <option value="auto">Device time</option>
+            <option value="sunrise">Sunrise</option>
+            <option value="day">Daylight</option>
+            <option value="sunset">Sunset</option>
+            <option value="night">Night</option>
+          </select>
+        </label>
+        <label>Weather
+          <select id="settings-weather">
+            <option value="auto">Changing</option>
+            <option value="clear">Clear</option>
+            <option value="clouds">Cloudy</option>
+            <option value="rain">Rain</option>
+            <option value="snow">Snow</option>
+          </select>
+        </label>
+      </div>
+      <div class="settings-traffic">
+        <div><strong>Solana traffic</strong><span id="settings-traffic">Standard speed</span></div>
+        <p>Cars speed up when Solana slots are shorter than the previous 10-minute average.</p>
+      </div>
+      <label class="settings-toggle" for="settings-pause">
+        <input id="settings-pause" type="checkbox">
+        <span aria-hidden="true"></span>
+        <b>Pause park motion</b>
+      </label>
+    </section>
+    <section class="settings-card settings-wallet" aria-labelledby="settings-wallet-title">
+      <div class="settings-wallet-head">
+        <div>
+          <h2 id="settings-wallet-title">Connected wallet</h2>
+          <p>Solana mainnet</p>
+        </div>
+        <code id="account-address"></code>
+      </div>
+      <p>Logging out closes this park on this device. Reconnect your wallet to return.</p>
+      <p id="account-message" role="status"></p>
+      <div class="settings-actions">
+        <button id="account-skr" class="account-action" type="button" aria-haspopup="dialog">Nest SKR</button>
+        <button id="account-action" class="account-action settings-logout" type="button">Log out</button>
+      </div>
+    </section>
+    <section class="settings-card settings-cosmetics" aria-labelledby="settings-cosmetics-title">
+      <div>
+        <h2 id="settings-cosmetics-title">Collector cosmetics</h2>
+        <p id="cosmetics-summary">Digital card finishes and park charms. Visual flair only, zero stat bonus.</p>
+      </div>
+      <label class="settings-toggle" for="settings-crown">
+        <input id="settings-crown" type="checkbox" disabled>
+        <span aria-hidden="true"></span>
+        <b>Wear Supporter Crown in park</b>
+      </label>
+      <div class="settings-actions">
+        <button id="account-cosmetics" class="account-action" type="button" aria-haspopup="dialog">Browse cosmetics</button>
+      </div>
+    </section>
+  </main>
+</section>
+
+<dialog class="habitat-sheet park-guide-sheet" id="park-guide" aria-labelledby="park-guide-title">
+  <header><h2 id="park-guide-title">Park guide</h2><button id="park-guide-close" type="button" aria-label="Close park guide">×</button></header>
+  <p class="guide-purpose">Each token in your Solana wallet brings a creature to Pawkaroo. Open Pouch to check balances or Wildlife to explore the full collection.</p>
+  <dl>
+    <dt>Explore the park</dt>
+    <dd><span id="park-guide-step"></span> Drag to look around. Hold a habitat to drag it into a new spot. Pinch or use + and − to zoom. Tap the habitat count to open the Visitor log and see which creatures have left or returned.</dd>
+    <dt>Play with a creature</dt>
+    <dd>Open Fieldwork to brush a companion or send it on a trail. On any creature’s page, open Field camera to photograph it at play. <a href="#/home/photos">Open photo album</a></dd>
+    <dt>Use your pouch</dt>
+    <dd>Open Overview to adopt or trade tokens (Pouch trade), dive into an Oasis Pool, Rally in Wildlife or Nest SKR. Review each transaction before approving it in your wallet.</dd>
+  </dl>
+  <a class="account-action" id="park-sub" href="#/settings">Wallet settings</a>
+</dialog>
+<dialog class="habitat-sheet park-menu" id="park-menu" aria-labelledby="park-menu-title">
+  <header><h2 id="park-menu-title">Park menu</h2><button id="park-menu-close" type="button" aria-label="Close park menu">×</button></header>
+  <nav class="park-menu-actions" aria-label="Park actions">
+    <a class="park-guide-key" id="park-guide-key" href="#/home/guide" aria-label="Park guide" aria-haspopup="dialog">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 5C9 2.8 5.3 2.5 2 3.2v13.2c3.4-.7 7-.4 10 1.8 3-2.2 6.6-2.5 10-1.8V3.2c-3.3-.7-7-.4-10 1.8Z"/><path d="M12 5v13M5 7l4 1m-4 3 4 1" stroke-linecap="round"/></svg><span>Guide</span>
+    </a>
+    <a class="park-menu-action" href="#/wildlife/search"><span>Search wildlife</span><span aria-hidden="true">›</span></a>
+    <a class="park-menu-action" href="#/arena"><span>The Arena</span><span aria-hidden="true">›</span></a>
+    <button class="park-menu-action" id="park-residents-key" type="button" aria-controls="habitat-sheet" aria-haspopup="dialog"><span>Pouch holdings</span><span class="key-n" id="park-residents-n">0</span></button>
+    <button class="park-menu-action fieldwork-open" id="fieldwork-home" type="button" aria-haspopup="dialog"><span>Fieldwork</span><span aria-hidden="true">›</span></button>
+    <button class="park-menu-action" id="park-reset-layout" type="button" hidden><span>Reset habitat layout</span><span aria-hidden="true">↺</span></button>
+  </nav>
+  <section class="park-menu-status" aria-labelledby="park-menu-status-title">
+    <div><h3 id="park-menu-status-title">Park status</h3><p><b id="park-habitats">0</b><span id="park-total"></span> biomes in wallet</p></div>
+    <button class="chip chip-mode" id="wallet-refresh" type="button" disabled>Updating…</button>
+    <div class="patronage"><span class="pat-label">Biomes</span><span class="pat-track" aria-hidden="true"><i id="park-bar"></i><span class="pat-ticks"></span><span class="pat-flag" id="park-flag"></span></span><span class="pat-score"><b id="park-score">0.0</b>%</span></div>
+  </section>
+  <section class="park-menu-section" aria-labelledby="park-menu-goals-title"><h3 id="park-menu-goals-title">Goals</h3><ul class="goals" id="park-goals" aria-label="Goals"></ul></section>
+  <p class="park-menu-notices" id="park-list" role="status"></p>
+</dialog>
+<dialog id="skr-panel"></dialog>
+<dialog id="collector-card" aria-labelledby="card-heading">
+  <header>
+    <h2 id="card-heading">Collector card</h2>
+    <button type="button" id="card-close" aria-label="Close card" autofocus>×</button>
+  </header>
+  <div class="card-print">
+    <canvas id="card-image" role="img" width="900" height="1260" hidden></canvas>
+  </div>
+  <div class="card-actions">
+    <div role="group" aria-label="Card finish">
+      <button type="button" id="card-full" aria-pressed="true">Full Art</button>
+      <button type="button" id="card-manga" aria-pressed="false">Manga Foil</button>
+      <button type="button" id="card-gold" aria-pressed="false">Gold Prism</button>
+      <button type="button" id="card-obsidian" aria-pressed="false">Obsidian Holo</button>
+    </div>
+    <button type="button" id="card-save" disabled>Save card</button>
+  </div>
+  <p role="status" id="card-status"></p>
+</dialog>
+<dialog id="photo-album" class="habitat-sheet photo-album" aria-labelledby="photo-album-title">
+  <header><h2 id="photo-album-title">Photo album</h2><button type="button" id="photo-album-close" aria-label="Close photo album">×</button></header>
+  <p class="photo-origin" id="photo-origin"></p>
+  <p id="photo-album-status" role="status"></p>
+  <div id="photo-grid"></div>
+  <button type="button" id="photo-previous" hidden>Previous photos</button>
+  <button type="button" id="photo-more" hidden>More photos</button>
+  <a class="photo-browse" href="#/wildlife">Explore Wildlife</a>
+</dialog>
+<dialog id="habitat-history" class="habitat-sheet history-sheet" aria-labelledby="history-title">
+  <header><div><h2 id="history-title">Visitor log</h2><p data-history-source></p></div>
+    <button class="round small" id="history-close" data-history-close type="button" aria-label="Close visitor log">×</button></header>
+  <div class="history-filters" role="group" aria-label="Filter holdings">
+    <button data-history-group="present" type="button" aria-controls="history-entries">In park</button>
+    <button data-history-group="away" type="button" aria-controls="history-entries">Away</button>
+    <button data-history-group="empty" type="button" aria-controls="history-entries">Seen at zero</button>
+  </div>
+  <ul id="history-entries"></ul>
+  <button class="history-more" data-history-more type="button" hidden>Show more</button>
+</dialog>
+<dialog class="habitat-sheet" id="habitat-sheet" aria-labelledby="habitat-title">
+  <header><div><h2 id="habitat-title"></h2><p id="habitat-count"></p></div>
+    <button class="round small" id="habitat-close" type="button" aria-label="Close habitat">×</button>
+  </header>
+  <div id="wallet-summary" hidden>
+    <a href="#/settings"><span class="visually-hidden">Wallet settings for </span><span>Solana mainnet</span><code id="wallet-short-address"></code></a>
+    <button id="wallet-update" type="button" disabled>Updating…</button>
+  </div>
+  <ul id="habitat-members" aria-label="Creatures from your wallet"></ul>
+</dialog>
+
+<section class="screen arena" id="arena" hidden aria-labelledby="arena-title"></section>
+
+<section class="screen zoo" id="wildlife" aria-labelledby="wordmark">
+  <header class="zoo-top">
+    <a class="wildlife-park-key" href="#/home" aria-label="Go back"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6-6 6 6 6M4 12h16"/></svg> Park</a>
+    <h1 class="wordmark" id="wordmark"><img class="brand-mark" src="familiar-mark.svg" alt="" width="34" height="34">Wildlife</h1>
+  </header>
+  <p class="count" id="count" aria-live="polite"></p>
+  <label class="search panel">
+    <span class="visually-hidden">Search assets</span>
+    <input id="search" type="search" placeholder="Search SOL, NVDAx, BONK…" autocomplete="off" spellcheck="false">
+  </label>
+  <section class="tracker panel" id="tracker" aria-label="Habitats seen on this phone"></section>
+  <ul class="shelf" id="shelf" aria-label="Assets"></ul>
+  <!-- The credit belongs to the shelf: it is the one screen that does not draw one
+       inside its price sheet, and it hides with this section instead of following
+       every route to the foot of the page. -->
+  <footer class="foot">
+    <p id="attribution">Data by Coingecko API (cached sample)</p>
+    <p>Sample figures are not live prices.</p>
+  </footer>
+</section>
+
+<section class="screen familiar" id="familiar" hidden aria-labelledby="name">
+  <div class="detail-exhibit">
+    <div class="camera-exhibit">
+    <div class="hero">
+      <div class="stage" id="stage"></div>
+      <div id="photo-illustration" class="stage" hidden></div>
+      <div class="seal" id="seal" role="button" tabindex="0" aria-label="Open the sealed offspring" hidden></div>
+      <div class="hero-top">
+        <button class="round asset-back" id="back" type="button" aria-label="Back"><svg class="ic" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span class="asset-source"></span><span class="asset-index"></span></button>
+      </div>
+      <div class="habitat-neighbours" id="asset-neighbours" role="group" aria-label="Browse assets" hidden>
+        <button type="button" class="round" data-direction="prev" aria-label="Previous asset"></button>
+        <button type="button" class="round" data-direction="next" aria-label="Next asset"></button>
+      </div>
+      <p class="sr" id="announce" aria-live="polite"></p>
+    </div>
+
+    <section id="photo-controls" aria-label="Field camera" hidden>
+      <div class="photo-topline">
+        <button type="button" id="photo-open" aria-label="Field camera" title="Field camera" aria-expanded="false" aria-controls="photo-panel"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h4l2-3h6l2 3h4v13H3z" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.7"/></svg><svg class="camera-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+        <strong>Field camera</strong><a href="#/home/photos" aria-haspopup="dialog">Photo album</a>
+      </div>
+      <div id="photo-panel" hidden>
+        <div class="photo-moments" role="group" aria-label="Choose a moment">
+          <button type="button" data-moment="habitat">In habitat</button>
+          <button type="button" data-moment="play">At play</button>
+          <button type="button" data-moment="rest">At rest</button>
+        </div>
+        <p id="photo-hint"></p>
+        <button type="button" id="photo-use-illustration" hidden>Use illustrated view</button>
+        <div class="photo-shutter-row"><button type="button" id="photo-shutter" disabled>Take photo</button><span id="photo-count"></span></div>
+        <p role="status" id="photo-status"></p>
+      </div>
+    </section>
+    </div>
+    <section class="name-block" id="foot" aria-label="Asset identity">
+      <div class="ribbon foil" id="ribbon" hidden></div>
+      <div class="name-row">
+        <span class="hero-crest" id="crest" aria-hidden="true"></span>
+        <div class="detail-identity">
+          <div class="asset-title">
+            <h2 class="name" id="name"></h2>
+            <span class="asset-symbol" id="asset-symbol" hidden></span>
+          </div>
+          <div class="types" id="types"></div>
+        </div>
+        <button type="button" id="card-open" aria-label="View collector card" aria-haspopup="dialog" aria-controls="collector-card" hidden>
+          <svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="4" y="5" width="14" height="19" rx="3" transform="rotate(-16 11 15)" fill="#b09aeb"/><rect x="10" y="3" width="15" height="21" rx="3" transform="rotate(10 17 13)" fill="#fffdf5"/><path d="m18 7 1 5 4 2-5 1-2 5-1-5-4-2 5-1Z" fill="#ffce5c"/></svg>
+          Card
+        </button>
+      </div>
+      <p class="asset-away" id="asset-away" role="status" hidden>This creature is away. <span id="asset-away-reason"></span> <a href="#/home/history">Visitor log</a></p>
+    </section>
+  </div>
+
+  <div class="body">
+    <div class="asset-tabs" role="tablist" aria-label="Asset sections">
+      <button type="button" id="overview-tab" role="tab" aria-selected="true" aria-controls="asset-overview">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4v16h16M8 14l4-5 4 3 5-7"/></svg>
+        Overview
+      </button>
+      <button type="button" id="creature-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="creature-profile">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="4.3" cy="10" rx="1.7" ry="2.4"/><ellipse cx="9.3" cy="5.6" rx="1.8" ry="2.6"/><ellipse cx="15.3" cy="5.6" rx="1.8" ry="2.6"/><ellipse cx="20" cy="10" rx="1.7" ry="2.4"/><path d="M6 17c0-2 4-6 6-6s6 4 6 6c0 3-2 4-4 3l-2-.5-2 .5c-2 1-4 0-4-3Z"/></svg>
+        Creature
+      </button>
+    </div>
+    <div id="asset-overview" role="tabpanel" aria-labelledby="overview-tab">
+      <section id="asset-information" aria-label="Token information" hidden>
+        <div id="asset-boost-banner" class="asset-boost-banner" hidden></div>
+        <div id="asset-summary"></div>
+        <p id="asset-invite-note" class="asset-info-note" hidden></p>
+        <div class="dock" id="dock" role="group" aria-label="Wallet actions">
+          <button id="asset-swap" type="button" aria-haspopup="dialog">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h17l-4-4M21 16H4l4 4"/></svg>
+            <span>Pouch trade</span>
+          </button>
+          <button id="asset-pools" type="button" aria-haspopup="dialog">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 14q2.5 3 5 0t5 0 5 0 5 0M2 19q2.5 3 5 0t5 0 5 0 5 0"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Oasis Pool</span>
+          </button>
+        </div>
+        <p id="asset-unavailable" class="asset-info-note" hidden>Pouch trades and Oasis Pools need a supported Solana token address.</p>
+        <p id="asset-native-note" class="asset-info-note" hidden>Wallet actions use your native SOL balance. Wrapped SOL is tracked separately.</p>
+        <button class="account-action" id="asset-boost" type="button" aria-haspopup="dialog" hidden>Rally in Wildlife</button>
+        <button class="account-action" id="asset-skr" type="button" aria-haspopup="dialog" hidden>Nest SKR</button>
+        <div id="asset-extra"></div>
+      </section>
+    </div>
+    <div id="creature-profile" role="tabpanel" aria-labelledby="creature-tab" hidden>
+      <div class="detail-habitat">
+        <p class="sub" id="sub"></p>
+        <div class="level" id="level" aria-label="Level"></div>
+      </div>
+      <p class="lore" id="lore" hidden></p>
+      <p class="interaction-guide" id="hint">Tap to call · tap again to play · hold to sit</p>
+      <button class="fieldwork-open" id="fieldwork-familiar" type="button" aria-haspopup="dialog" hidden><svg class="ic" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2 5.6-5.6 2 2-5.6 5.6-2Z"/></svg><span>Play &amp; explore</span></button>
+      <div id="collector-tools" class="collector-tools">
+        <button id="save-wildlife" type="button" aria-pressed="false">Log sighting</button>
+        <button id="preview-offspring" type="button">Hatch preview</button>
+      </div>
+      <details class="chain panel" id="chain">
+        <summary>Park passport</summary>
+        <p>Record this creature in your wallet on Solana. This is separate from logging a sighting in Wildlife. Your wallet will show the transaction and fees for approval.</p>
+        <label id="api-field" hidden>
+          <span class="visually-hidden">Proxy address</span>
+          <input id="api-base" type="text" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Proxy, e.g. http://192.168.1.20:8787">
+        </label>
+        <label>
+          <span>Connected wallet</span>
+          <input id="wallet" type="text" readonly>
+        </label>
+        <div class="chain-actions">
+          <button id="chain-prepare" type="button">Create wallet link</button>
+          <button id="chain-copy" type="button" hidden>Copy link</button>
+        </div>
+        <a id="chain-link" hidden>Open in your wallet</a>
+        <p class="note" id="chain-note" hidden aria-live="polite"></p>
+      </details>
+      <details class="creature-traits">
+        <summary>Creature traits &amp; health</summary>
+        <div class="sheet" role="group" aria-label="Asset facts">
+          <section class="slab" id="slab" aria-label="Health"></section>
+          <ul class="lines" id="lines" aria-label="Traits"></ul>
+          <details class="appearance-disclosure" id="character-appearance" hidden>
+            <summary>What shapes this creature?</summary>
+            <div class="appearance-facts" id="appearance-facts"></div>
+          </details>
+        </div>
+      </details>
+      <section class="detail-talk" aria-labelledby="detail-talk-heading">
+        <h3 class="detail-heading" id="detail-talk-heading">Ask the familiar</h3>
+        <div class="ask" id="ask" role="group" aria-labelledby="detail-talk-heading"></div>
+        <figure class="reply" id="reply" hidden>
+          <blockquote id="reply-text"></blockquote>
+          <ul class="citations" id="citations"></ul>
+        </figure>
+      </section>
+    </div>
+  </div>
+
+</section>
+
+
+
+<div class="sheet-backdrop" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+  <div class="sheet-panel">
+    <div class="sheet-head">
+      <h2 id="sheet-title">Hatch preview</h2>
+      <button class="round small" id="sheet-close" type="button" aria-label="Close">×</button>
+    </div>
+    <p class="sheet-explainer">Choose a second creature to see their offspring. This preview uses no tokens and needs no wallet approval.</p>
+    <p class="note" id="sheet-note" hidden aria-live="polite"></p>
+    <ul class="mates" id="mates"></ul>
+  </div>
+</div>
+
+</div>
+<script type="module" src="collector/app.js"></script>
+</body>
+</html>

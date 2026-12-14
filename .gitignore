@@ -1,0 +1,40 @@
+.DS_Store
+node_modules/
+dist/
+build/
+coverage/
+.expo/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.log
+.tmp/
+.venv/
+android/app/build/
+*.apk
+/infra/android/release.json
+/infra/android/.staging/
+*.keystore
+
+# Rust / Anchor build output
+target/
+.anchor/
+
+# Capacitor / Android: generated or machine-specific
+apps/mobile/android/.gradle/
+apps/mobile/android/local.properties
+apps/mobile/android/app/build/
+apps/mobile/android/app/src/main/assets/public/
+apps/mobile/android/build/
+apps/mobile/android/.idea/
+.cxx/
+keystore.properties
+*.jks
+
+# Brand render scratch
+apps/mobile/brand/.build/
+
+# Brand kit render scratch
+brand/.build/

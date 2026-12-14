@@ -1,0 +1,267 @@
+{
+  "id": "pax-gold",
+  "name": "PAX Gold",
+  "epithet": "the stamped bar",
+  "lore": "PAX Gold is a bar with legs and no interest in your opinion of gold. It has been weighed, stamped and audited, and it would like to go back to sitting down.",
+  "about": "PAX Gold is one troy ounce of gold you can carry, so its familiar is an ingot tortoise: a broad gold bar for a shell with a stamped rim, a small head poking out of the front, four stubby legs and a tag tail.",
+  "plan": "shelled",
+  "medium": "land",
+  "palette": {
+    "body": "#DBBA08",
+    "bar": "#F6E38A",
+    "stamp": "#8A7403",
+    "ink": "#2A2202"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.54,
+        0.34
+      ],
+      "idleTilt": 4
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "bar": {
+      "pivot": "body"
+    },
+    "legs": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "shell",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.44,
+        0
+      ],
+      "scale": [
+        0.44,
+        0.26,
+        0.5
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": -0.24
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.6,
+          "height": -0.2
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.4,
+          "height": -0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "bar",
+      "role": "belly",
+      "group": "bar",
+      "kind": "blob",
+      "at": [
+        0,
+        0.56,
+        -0.02
+      ],
+      "scale": [
+        0.3,
+        0.1,
+        0.34
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.16
+        }
+      ],
+      "paint": "bar"
+    },
+    {
+      "name": "stamp",
+      "role": "crest",
+      "group": "bar",
+      "kind": "blob",
+      "at": [
+        0,
+        0.66,
+        0.02
+      ],
+      "scale": [
+        0.1,
+        0.03,
+        0.1
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": 0.24
+        }
+      ],
+      "paint": "stamp"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.5,
+        0.46
+      ],
+      "scale": [
+        0.2,
+        0.18,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.14
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.16
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "leg",
+      "role": "leg",
+      "group": "legs",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.28,
+          0.24,
+          0.2
+        ],
+        [
+          0.3,
+          0.12,
+          0.22
+        ],
+        [
+          0.3,
+          0.04,
+          0.24
+        ]
+      ],
+      "radius": [
+        0.09,
+        0.07
+      ],
+      "paint": "stamp"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.34,
+        -0.5
+      ],
+      "scale": [
+        0.07,
+        0.05,
+        0.1
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            -1
+          ],
+          "width": 0.6,
+          "height": 0.24
+        }
+      ],
+      "paint": "stamp"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.36,
+      "vertical": 0,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.66,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.84,
+    "seconds": 1,
+    "rest": 1.2,
+    "arc": 1.2,
+    "pause": 1.6
+  },
+  "signature": [
+    "belly",
+    "crest"
+  ]
+}

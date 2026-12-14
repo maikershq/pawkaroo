@@ -1,0 +1,65 @@
+/* Clip the moving strip inside the document. Overflow on body alone is
+   propagated to the WebView viewport, which still measures both pages. */
+body[data-route="familiar"] #park-shell { overflow-x: clip; }
+/* A drag changes one transform. Avoid invalidating every number, SVG and
+   habitat underneath it on each pointer event. */
+@property --asset-drag {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+.familiar:not(.sealed) {
+  min-height: 100dvh;
+  touch-action: pan-y pinch-zoom;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .familiar.asset-dragging {
+    transform: translate3d(var(--asset-drag), 0, 0);
+    will-change: transform;
+    user-select: none;
+  }
+  /* The translated page is the containing block. Keep the neighbour at the
+     top of the viewport when the outgoing page is partway down its facts. */
+  .asset-preview {
+    position: absolute;
+    top: var(--asset-top);
+    left: 50%;
+    width: 100vw;
+    transform: translateX(calc(var(--asset-side) - 50%));
+    height: 100dvh;
+    overflow: clip;
+    background: var(--detail-paper);
+    box-shadow: 0 0 16px #0e345421;
+    touch-action: pan-y pinch-zoom;
+  }
+  .asset-preview.asset-cover {
+    position: fixed;
+    inset: 0;
+    z-index: 4;
+    pointer-events: none;
+    transform: none;
+    box-shadow: none;
+  }
+  .asset-preview [data-preview="photo-open"] svg { width: 23px; height: 23px; }
+  .asset-preview [data-preview="card-open"] { flex: none; align-items: center; align-self: center; font: 800 13px var(--display); }
+
+  :root.asset-next { --asset-travel: calc(100% + var(--asset-offset)); }
+  :root.asset-prev { --asset-travel: calc(-100% + var(--asset-offset)); }
+  :root:is(.asset-prev, .asset-next)::view-transition { pointer-events: none; }
+  :root:is(.asset-prev, .asset-next)::view-transition-group(root) { animation: none; }
+  :root:is(.asset-prev, .asset-next)::view-transition-old(root) {
+    animation: asset-page-out var(--asset-duration) cubic-bezier(.2,.7,.25,1) both;
+    mix-blend-mode: normal;
+  }
+  :root:is(.asset-prev, .asset-next)::view-transition-new(root) {
+    animation: asset-page-in var(--asset-duration) cubic-bezier(.2,.7,.25,1) both;
+    mix-blend-mode: normal;
+  }
+}
+@keyframes asset-page-out {
+  to { transform: translateX(calc(-1 * var(--asset-travel))); }
+}
+@keyframes asset-page-in {
+  from { transform: translateX(var(--asset-travel)); }
+}

@@ -1,0 +1,269 @@
+{
+  "id": "injective-protocol",
+  "name": "Injective",
+  "epithet": "the arrow racer",
+  "lore": "Injective never idles: it runs the straight line between two blocks and arrives early. Ask it to slow down and it will point out that slow is not a direction.",
+  "about": "Injective's mark is an arrow, and its chain is built for order books that never close, so its familiar is a racer: a long swept body with a pointed nose, a dorsal fin, and twin exhausts trailing light. Creature frame: x to its left, y up, z forward.",
+  "plan": "spectre",
+  "medium": "air",
+  "float": 0.58,
+  "palette": {
+    "body": "#4D3DFF",
+    "light": "#9C93FF",
+    "dark": "#241C8C",
+    "ink": "#0C0826"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.94,
+        0.3
+      ],
+      "idleTilt": 3
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "fin": {
+      "pivot": "body"
+    },
+    "exhaust": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "hull",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.26,
+        0.62
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.55,
+          "height": 0.34
+        },
+        {
+          "at": [
+            0,
+            0,
+            -1
+          ],
+          "width": 0.7,
+          "height": -0.24
+        },
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.1
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "spine",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.8,
+        -0.06
+      ],
+      "scale": [
+        0.12,
+        0.12,
+        0.38
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.6,
+          "height": 0.2
+        }
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.78,
+        0.5
+      ],
+      "scale": [
+        0.22,
+        0.2,
+        0.26
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.3
+        },
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        }
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "fin",
+      "role": "crest",
+      "group": "fin",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.98,
+          -0.1
+        ],
+        [
+          0,
+          1.16,
+          -0.26
+        ],
+        [
+          0,
+          1.14,
+          -0.42
+        ]
+      ],
+      "radius": [
+        0.05,
+        0.02
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "wing",
+      "role": "wing",
+      "group": "fin",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.22,
+          0.72,
+          0.12
+        ],
+        [
+          0.42,
+          0.78,
+          -0.08
+        ],
+        [
+          0.5,
+          0.8,
+          -0.28
+        ]
+      ],
+      "radius": [
+        0.07,
+        0.02
+      ],
+      "paint": "dark"
+    },
+    {
+      "name": "exhaust",
+      "role": "tail",
+      "group": "exhaust",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.12,
+          0.66,
+          -0.52
+        ],
+        [
+          0.12,
+          0.62,
+          -0.74
+        ],
+        [
+          0.1,
+          0.6,
+          -0.92
+        ]
+      ],
+      "radius": [
+        0.06,
+        0.02
+      ],
+      "paint": "light"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.32,
+      "vertical": 0.06,
+      "scale": 1.05
+    },
+    "mouth": {
+      "vertical": -0.3,
+      "width": 1
+    },
+    "blush": {
+      "lateral": 0.6,
+      "vertical": -0.12
+    }
+  },
+  "gait": {
+    "hop": 0.7,
+    "seconds": 0.92,
+    "rest": 1.2,
+    "arc": 0.96,
+    "pause": 1.4
+  },
+  "signature": [
+    "crest",
+    "tail"
+  ]
+}

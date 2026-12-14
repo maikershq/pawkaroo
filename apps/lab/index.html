@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Live familiar over a baked habitat</title>
+  <style>
+    :root { color-scheme: dark; --bg: #1e3b41; --ink: #e8efe9; --dim: #9fb5b0; --line: #2f5259; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.4 system-ui, sans-serif; display: flex; flex-wrap: wrap; gap: 16px; padding: 12px; justify-content: center; }
+    canvas { width: min(92vw, 80vh, 720px); aspect-ratio: 1; display: block; border-radius: 12px; touch-action: manipulation; }
+    form { width: min(92vw, 320px); display: grid; gap: 10px; align-content: start; }
+    label { display: grid; grid-template-columns: 70px 1fr 44px; align-items: center; gap: 8px; color: var(--dim); }
+    output { color: var(--ink); font-variant-numeric: tabular-nums; text-align: right; }
+    input[type=range] { width: 100%; }
+    .row { display: flex; gap: 6px; flex-wrap: wrap; }
+    button { flex: 1; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: #24464d; color: var(--ink); font: inherit; }
+    button[aria-pressed=true] { background: #3d6b5f; border-color: #5d9a86; }
+    pre { margin: 0; padding: 10px; border: 1px solid var(--line); border-radius: 8px; color: var(--dim); font: 12px/1.5 ui-monospace, monospace; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <canvas id="view" width="1024" height="1024"></canvas>
+  <form id="controls" onsubmit="return false">
+    <label>Habitat <select name="biome" id="biome">
+      <option value="quarry">Quarry (coins)</option>
+      <option value="sea">Sea (onchain)</option>
+      <option value="garden">Garden (stablecoins)</option>
+    </select></label>
+    <div class="row" id="states">
+      <button type="button" data-state="young">Young</button>
+      <button type="button" data-state="grown">Grown</button>
+      <button type="button" data-state="old">Old</button>
+    </div>
+    <label>Hue <input name="hue" type="range" min="0" max="359" step="1" value="160"><output></output></label>
+    <label>Feral <input name="feral" type="range" min="0" max="1" step="0.01" value="0.2"><output></output></label>
+    <label>Size <input name="scale" type="range" min="0.45" max="1.15" step="0.01" value="0.8"><output></output></label>
+    <label>Opacity <input name="opacity" type="range" min="0.3" max="1" step="0.01" value="1"><output></output></label>
+    <label>Species <select name="species">
+      <option value="">Sprout (no brand)</option>
+      <option value="shiba">Pup (BONK)</option>
+      <option value="bars">Streak (SOL)</option>
+      <option value="arcs">Shell (USDC)</option>
+      <option value="chip">Chip (NVDAx)</option>
+      <option value="ingot">Pangolin (XAUT)</option>
+      <option value="class:coin">By class: coin (disc)</option>
+      <option value="class:onchain-token">By class: onchain token (spike)</option>
+      <option value="class:stablecoin">By class: stablecoin (drum)</option>
+      <option value="class:tokenized-stock">By class: tokenized stock (column)</option>
+      <option value="class:commodity">By class: commodity (brick)</option>
+      <option value="class:rwa">By class: real-world asset (bridge)</option>
+    </select></label>
+    <label>Mood <select name="mood">
+      <option value="calm">Calm</option>
+      <option value="good">Good day</option>
+      <option value="bad">Bad day</option>
+      <option value="asleep">Asleep</option>
+    </select></label>
+    <div class="row">
+      <button type="button" id="random">New familiar</button>
+      <button type="button" id="sweep" aria-pressed="false">Sweep traits</button>
+      <button type="button" id="still" aria-pressed="false">Still</button>
+    </div>
+    <pre id="stats">loading…</pre>
+  </form>
+  <script type="module">
+    import { LivePet, loadState } from './live-pet.js';
+    import { sheetFor } from './pet-library.js';
+
+    const query = new URLSearchParams(location.search);
+    if (query.has('bare')) document.getElementById('controls').hidden = true;
+    const canvas = document.getElementById('view');
+    if (query.has('size')) canvas.style.width = `${query.get('size')}px`;
+    const form = document.getElementById('controls');
+    const statsBox = document.getElementById('stats');
+    // Full device pixels (3 on the Seeker): the plate is baked at least that wide, so nothing is upscaled.
+    const ratio = query.has('size') ? 1 : Number(query.get('dpr') ?? Math.min(window.devicePixelRatio || 1, 3));
+    const side = Math.round(canvas.getBoundingClientRect().width * ratio);
+    canvas.width = canvas.height = side;
+    // The lab owns the authored sheets, so it answers the resolver itself.
+    const lab = new LivePet(canvas, { sheetFor: (traits, style) => traits.sheet ?? sheetFor(traits.costume, style) });
+    const states = {};
+    const stats = { frames: [], cpu: [], gpu: [], state: null };
+    // GPU time per frame where the driver exposes timer queries (desktop Chrome, many Android GPUs).
+    const gl = lab.renderer.getContext();
+    const timer = gl.getExtension('EXT_disjoint_timer_query_webgl2');
+    const pending = [];
+    window.lab = { pet: lab, stats, states };
+
+    async function show(name) {
+      // The habitat the buttons act on: each biome has its own three states.
+      const biome = document.getElementById('biome').value;
+      const key = `${biome}/${name}`;
+      const fresh = !states[key];
+      states[key] ??= await loadState(key);
+      lab.useState(states[key], { fadeMs: fresh && !stats.state ? 0 : 700 });
+      stats.state = key;
+      for (const button of document.querySelectorAll('[data-state]')) button.setAttribute('aria-pressed', String(button.dataset.state === name));
+    }
+
+    // Brand colours as KNOWN_CRESTS in apps/web/collector/crests.js holds them (body, trim, dark).
+    const BRANDS = {
+      shiba: ['#f8a21c', '#ffe0a3', '#3a1f0a'], bars: ['#9945ff', '#19fb9b', '#43b4ca'], arcs: ['#2775ca', '#ffffff', '#163f73'],
+      chip: ['#76b900', '#f4f4f4', '#24321c'], ingot: ['#e0b040', '#fff1b0', '#9a6a12'],
+    };
+    const costumeOf = (kind) => {
+      if (!BRANDS[kind]) return null;
+      const [body, trim, dark] = BRANDS[kind];
+      return { marks: [{ kind, body, trim, dark }], body, trim, dark };
+    };
+
+    function readTraits() {
+      const traits = {};
+      for (const input of form.querySelectorAll('input[type=range]')) {
+        traits[input.name] = Number(input.value);
+        input.nextElementSibling.value = input.step === '1' ? input.value : Number(input.value).toFixed(2);
+      }
+      traits.mood = form.elements.mood.value;
+      // A brand picks a creature; "by class" is a token with no crest, which
+      // takes the body its asset class implies (pet-species.js FORM_OF_CLASS).
+      const picked = form.elements.species.value;
+      traits.costume = costumeOf(picked);
+      traits.species = picked.startsWith('class:') ? picked.slice('class:'.length) : null;
+      lab.setTraits(traits);
+    }
+
+    form.addEventListener('input', readTraits);
+    document.getElementById('states').addEventListener('click', (event) => event.target.dataset.state && show(event.target.dataset.state));
+    document.getElementById('random').addEventListener('click', () => {
+      const pick = (input) => { input.value = Number(input.min) + Math.random() * (Number(input.max) - Number(input.min)); };
+      for (const input of form.querySelectorAll('input[type=range]:not([name=opacity])')) pick(input);
+      readTraits();
+      lab.setTraits({ seed: Math.floor(Math.random() * 1e6) });
+    });
+    const sweep = document.getElementById('sweep');
+    sweep.addEventListener('click', () => sweep.setAttribute('aria-pressed', String(sweep.getAttribute('aria-pressed') !== 'true')));
+    const still = document.getElementById('still');
+    still.addEventListener('click', () => {
+      const on = still.getAttribute('aria-pressed') !== 'true';
+      still.setAttribute('aria-pressed', String(on));
+      lab.setStill(on);
+    });
+    // Tap the habitat to call the familiar there.
+    canvas.addEventListener('pointerdown', (event) => {
+      const box = canvas.getBoundingClientRect();
+      stats.call = lab.callTo((event.clientX - box.left) / box.width, (event.clientY - box.top) / box.height) ? 'on its way' : 'cannot reach';
+    });
+
+    const average = (list) => list.reduce((sum, value) => sum + value, 0) / Math.max(1, list.length);
+    let last = performance.now();
+    function tick(now) {
+      if (sweep.getAttribute('aria-pressed') === 'true') {
+        const t = now / 1000;
+        lab.setTraits({ hue: (t * 40) % 360, feral: 0.5 + 0.5 * Math.sin(t * 0.9), scale: 0.8 + 0.3 * Math.sin(t * 0.6) });
+      }
+      const started = performance.now();
+      const probe = timer && pending.length < 4 ? gl.createQuery() : null;
+      if (probe) gl.beginQuery(timer.TIME_ELAPSED_EXT, probe);
+      lab.frame(now);
+      if (probe) { gl.endQuery(timer.TIME_ELAPSED_EXT); pending.push(probe); }
+      while (pending.length && gl.getQueryParameter(pending[0], gl.QUERY_RESULT_AVAILABLE)) {
+        const done = pending.shift();
+        if (!gl.getParameter(timer.GPU_DISJOINT_EXT)) stats.gpu.push(gl.getQueryParameter(done, gl.QUERY_RESULT) / 1e6);
+        gl.deleteQuery(done);
+        if (stats.gpu.length > 120) stats.gpu.shift();
+      }
+      stats.cpu.push(performance.now() - started);
+      stats.frames.push(now - last);
+      last = now;
+      if (stats.frames.length > 120) { stats.frames.shift(); stats.cpu.shift(); }
+      requestAnimationFrame(tick);
+    }
+
+    function report() {
+      const state = states[stats.state];
+      if (state) {
+        const bake = state.meta.timings;
+        const h = state.meta.habitat;
+        stats.fps = Math.round(1000 / average(stats.frames));
+        stats.cpuMs = Number(average(stats.cpu).toFixed(2));
+        stats.gpuMs = stats.gpu.length ? Number(average(stats.gpu).toFixed(2)) : null;
+        statsBox.textContent = [
+          `${stats.fps} fps · CPU ${stats.cpuMs} ms · GPU ${stats.gpuMs ?? 'n/a'} ms · ${side}px`,
+          `state ${stats.state}: age ${h.age}, lushness ${h.lushness}, water ${h.water}`,
+          `baked in ${bake.total}s (plate ${bake.plate}s; depth, env, mask, ground, sun ${['depth', 'env', 'mask', 'ground', 'sun'].reduce((sum, k) => sum + (bake[k] ?? 0), 0).toFixed(1)}s)`,
+          `loaded in ${state.loadMs} ms · pattern ${lab.patternMs?.toFixed(1) ?? '–'} ms (seed ${lab.traits.seed})`,
+          `familiar: ${lab.pose?.mode ?? '–'} · tap the habitat to call it${stats.call ? ` (${stats.call})` : ''}`,
+        ].join('\n');
+      }
+      setTimeout(report, 500);
+    }
+
+    for (const input of form.querySelectorAll('input[type=range], select')) if (query.has(input.name)) input.value = query.get(input.name);
+    readTraits();
+    await show(query.get('state') ?? 'grown');
+    document.body.dataset.ready = 'true';
+    if (query.has('nopet')) lab.pet.visible = false;
+    if (query.has('still')) still.click();
+    requestAnimationFrame(tick);
+    report();
+  </script>
+</body>
+</html>

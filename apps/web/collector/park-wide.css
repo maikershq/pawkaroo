@@ -1,0 +1,66 @@
+/*
+  Wide screens: the park stops being a phone column.
+
+  The park is a 1:2 portrait map, so the honest desktop layout is a full-bleed
+  stage: the field fills the screen, the map keeps its shape and the whole
+  height, and the bar on top uses the width it now has. Nothing moves, nothing
+  is invented; the same furniture simply has room.
+
+  Phones never see this file: every rule is inside a wide-screen query, and the
+  landscape-phone layout in collector.css keeps its own breakpoint below 540px
+  of height.
+*/
+
+@media (min-width: 760px) and (min-height: 540px) {
+  html:has(body[data-route="home"]) { background-color: #aec885; }
+
+  body[data-route="home"] {
+    max-width: none;
+    margin: 0;
+  }
+
+  body[data-route="home"] #home.park {
+    height: 100dvh;
+    min-height: 100dvh;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  /* The map keeps its portrait shape and the whole height; the field fills the rest. */
+  body[data-route="home"] #home .park-fit-box {
+    width: min(100%, 50dvh);
+    height: auto;
+  }
+
+  /* A soft edge on the field: the sides read as depth, not as an empty margin. */
+  body[data-route="home"] #home .grounds::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: radial-gradient(120% 100% at 50% 45%, transparent 38%, rgba(26, 62, 30, 0.26) 100%);
+  }
+
+  /* The bar across the top belongs to the screen now, not to a 490px column,
+     but its content stops travelling a metre between the lockup and the keys. */
+  body[data-route="home"] #home .hud {
+    max-width: min(100% - 40px, 1100px);
+    margin-inline: auto;
+    padding: max(14px, env(safe-area-inset-top)) clamp(20px, 2vw, 32px) 0;
+  }
+
+  body[data-route="home"] #home .park-homebar { gap: clamp(12px, 2vw, 28px); }
+
+  /* The camera controls keep their own width: a small pill on the measure's
+     left edge, not a 1100px bar with two icons at one end. */
+  body[data-route="home"] #home .park-camera-controls {
+    left: max(clamp(20px, 3vw, 44px), calc((100% - 1100px) / 2 + 20px));
+    right: auto;
+    width: auto;
+    translate: none;
+  }
+
+  /* The keys keep to the map's edge rather than the screen's. */
+  body[data-route="home"] #home .keys { right: max(clamp(20px, 3vw, 44px), calc((100% - 1100px) / 2 + 20px)); }
+}

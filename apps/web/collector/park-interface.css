@@ -1,0 +1,207 @@
+/* Pawkaroo. Cobalt for wallet actions, gold for the collection, paper for reading. */
+:root {
+  --ui-ink: #101936;
+  --ui-navy: #263568;
+  --ui-muted: #535e79;
+  --ui-line: #d3d8e6;
+  --ui-aqua: var(--mist);
+  --ui-paper: #fffdf8;
+  --ui-ivory: var(--cream);
+  --ui-action: #6ae497;
+  --ui-orange: #ffaf61;
+  --ui-outline: 1.5px solid var(--ui-ink);
+  --ui-lift: 0 2px 0 var(--ui-ink), 0 4px 10px #10193624;
+  --ui-card: 0 2px 0 #c5cbdd, 0 4px 10px #1019360a;
+  --ui-green-button: linear-gradient(#81ecaa, #57d98a);
+  --ink: var(--ui-ink);
+  --muted: var(--ui-muted);
+  --dim: var(--ui-muted);
+  --bg: var(--cream);
+  --bg-2: var(--ui-aqua);
+  --panel: var(--ui-paper);
+  --panel-2: #e4f2ee;
+  --line: #cbd9d9;
+  --line-2: #a0b6c0;
+  --park-cream: var(--ui-paper);
+  --park-edge: var(--ui-line);
+  --park-leaf: #daeee7;
+  --park-forest: #246451;
+  --park-shadow: var(--ui-card);
+}
+
+body:is([data-route="wildlife"], [data-route="familiar"], [data-route="offspring"]) {
+  background: linear-gradient(165deg, var(--mist), var(--cream) 38rem);
+}
+
+.park {
+  --dock-space: max(8px, env(safe-area-inset-bottom));
+  --warm-ink: var(--ui-ink);
+  --warm-dim: var(--ui-muted);
+  --paper-edge: var(--ui-lift);
+}
+.park .chip, .park .patronage, .park .park-card, .park .round,
+.park .park-camera-controls, .park .camp-card, .park .park-intro {
+  border: var(--ui-outline);
+  background: var(--ui-paper);
+  color: var(--ui-ink);
+  box-shadow: var(--ui-lift);
+}
+.park .chip { font-weight: 850; }
+.park .chip-ic {
+  flex: none;
+  border: 1px solid #6c4a6f;
+  border-radius: 9px;
+  background: #f6a8e0;
+  color: #69355d;
+  box-shadow: inset 0 -2px 0 #cb70b3;
+}
+.park .chip-habitats .chip-ic { border-color: #347563; background: #a0edc0; color: #275b49; box-shadow: inset 0 -2px 0 #71bc9b; }
+.park .chip-mode { position: relative; font-size: 9px; letter-spacing: .015em; }
+.park .chip-mode::before { content: ""; position: absolute; inset: -9px 0; min-height: 44px; }
+.park .chip-mode[data-mode="live"] { color: #165741; background: #ddfbe5; }
+.park .key-search { width: 44px; height: 44px; }
+.park .pat-label { background: #ffcf95; color: #613b21; }
+.park .pat-track { height: 8px; background: #c6dbdf; }
+.park .pat-track i { background: linear-gradient(90deg, #ffb059, #ff9277); }
+.park .pat-flag { border-color: #7d5036; background: #ffbd6d; }
+.park .park-guide-key { border: 1px solid #5d82a0; background: #dbecff; color: #294b75; box-shadow: inset 0 -2px 0 #b0c9e6; }
+.park .park-account { background: #deefed; color: #294c68; }
+
+.park .goal {
+  overflow: hidden;
+  border: var(--ui-outline);
+  border-radius: 13px;
+  background: var(--ui-paper);
+  box-shadow: var(--ui-lift);
+}
+.park .goal .goal-key, .park .goal:nth-child(2).done .goal-key {
+  border: 0;
+  padding: 5px 3px 1px;
+  background: transparent;
+  color: var(--ui-navy);
+  box-shadow: none;
+}
+.park .goal .goal-ic { color: #956128; }
+.park .goal.done .goal-ic { color: #258257; }
+.park .goal .goal-ribbon, .park .goal:nth-child(2).done .goal-ribbon {
+  padding: 2px 3px 6px;
+  background: transparent;
+  color: var(--ui-muted);
+  box-shadow: none;
+}
+.park .goal.done .goal-ribbon, .park .goal:nth-child(2).done .goal-ribbon { color: #20694c; }
+.park .park-camera-controls button { color: var(--ui-navy); }
+.park .park-camera-controls button:disabled { color: #788b95; }
+.park .park-camera-controls button:active { background: #cde7ec; }
+.park .keys .key-n { border-color: var(--ui-ink); background: #ffe4ab; color: var(--ui-ink); }
+.park .resident { border: 1px solid #657f87; background: var(--ui-ivory); color: var(--ui-ink); box-shadow: 0 2px 0 #627984; }
+.park #fieldwork-home, .park .camp-card button {
+  border: var(--ui-outline);
+  background: var(--ui-green-button);
+  color: #193d35;
+  box-shadow: var(--ui-lift);
+}
+.park .park-intro { border-left: 4px solid #4fa783; }
+.park .park-intro button { color: var(--ui-navy); }
+
+.park .keys #park-wildlife, .wildlife-park-key {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  width: auto;
+  padding: 6px 12px;
+  border: var(--ui-outline);
+  border-radius: 15px;
+  background: var(--gold);
+  color: var(--ui-ink);
+  box-shadow: var(--ui-lift);
+  font: 800 14px/1.1 var(--display);
+  text-decoration: none;
+}
+.wildlife-park-key { flex: none; background: var(--ui-paper); }
+.wildlife-park-key svg { flex: none; width: 20px; height: 20px; }
+.park #park-wildlife:focus-visible, .wildlife-park-key:focus-visible { outline: 3px solid #1972a1; outline-offset: 3px; }
+body[data-route="wildlife"] .zoo { padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+
+@media (max-width: 599px) {
+  .park .keys { grid-auto-flow: row; }
+}
+
+.zoo-top {
+  border: var(--ui-outline);
+  background: var(--cobalt);
+  box-shadow: inset 0 1px 0 #9dcfda80, 0 3px 0 var(--ui-ink);
+}
+.zoo-top::before { background: var(--pat-dots) 0 0 / 16px 16px; opacity: .15; }
+.zoo .wordmark { color: var(--cream); }
+.zoo .search, .zoo .tracker, .zoo .tile { border: 1px solid #c1c8db; background: var(--ui-paper); box-shadow: var(--ui-card); }
+.zoo .search::before, .zoo .search::after { color: #41647a; }
+.zoo .tracker { background: var(--ui-paper); }
+.zoo .track i { background: #dce0ef; }
+.zoo .track i.on { background: var(--cobalt); }
+.zoo .slot.locked { background: #f2f3fb; color: #606b8b; box-shadow: inset 0 -2px 0 #daddef; }
+.zoo .tile-name { color: var(--ui-ink); }
+
+.account-action {
+  border-color: #91aab3;
+  background: var(--ui-paper);
+  color: var(--ui-navy);
+}
+#photo-controls { margin-inline: 0; border: 1px solid var(--ui-line); background: #dcefed; color: var(--ui-ink); }
+#photo-controls button { border-color: #8ba9af; background: var(--ui-paper); color: var(--ui-ink); }
+#photo-controls .photo-moments [aria-pressed="true"] { border-color: #458681; background: #afe9db; box-shadow: inset 0 -2px 0 #81c9bb; }
+#photo-controls #photo-shutter { border: var(--ui-outline); background: var(--ui-green-button); color: #193d35; box-shadow: var(--ui-lift); }
+.photo-topline a, .photo-browse, .fieldwork-nav a { color: #24566a; text-underline-offset: .15em; }
+
+.habitat-sheet, .fieldwork, .wallet-actions, .sheet-panel {
+  border: var(--ui-outline);
+  background: var(--ui-paper);
+  color: var(--ui-ink);
+  box-shadow: 0 3px 0 var(--ui-navy), 0 18px 56px #172f4959;
+}
+.habitat-sheet::backdrop, .fieldwork::backdrop, .wallet-actions::backdrop, .sheet-backdrop { background: #182b4299; }
+.habitat-sheet header, .sheet-head { border-color: var(--ui-line); background: var(--ui-aqua); }
+.habitat-sheet header h2, .park-guide-sheet dt { color: var(--ui-ink); }
+.park-guide-sheet .guide-purpose, .park-guide-sheet dd, .habitat-sheet p { color: var(--ui-muted); }
+.park-guide-sheet dt { border-color: var(--ui-line); }
+.habitat-sheet header .round, .park-guide-sheet header button, .photo-album #photo-album-close,
+.wallet-actions .wa-close, .fieldwork .fieldwork-close {
+  border: 1px solid #8da7b7;
+  background: var(--ui-paper);
+  color: var(--ui-navy);
+  box-shadow: inset 0 -2px 0 #c3d6dc;
+}
+.history-filters, .fieldwork-nav { background: #eaf5f3; border-color: var(--ui-line); }
+.history-filters button { color: var(--ui-muted); }
+.history-filters button[aria-pressed="true"], .fieldwork-nav button[aria-pressed="true"] { background: #b1e6df; color: #1c4552; }
+.photo-album figure { border-color: #b3c9cc; background: var(--ui-ivory); }
+.photo-album figcaption { color: var(--ui-ink); }
+.photo-album figcaption button, #photo-more, #photo-previous { color: var(--ui-navy); border-color: var(--ui-line); background: var(--ui-paper); }
+.fieldwork {
+  --paper: var(--ui-paper);
+  --paper-shade: var(--ui-aqua);
+  --field-ink: var(--ui-ink);
+  --field-dim: var(--ui-muted);
+  --field-line: var(--ui-line);
+  --field-green: #246451;
+}
+.fieldwork-header { border-bottom: 1px solid var(--ui-line); background: var(--ui-aqua); color: var(--ui-ink); }
+.fieldwork h2, .fieldwork .fieldwork-page-text h3 { font-family: var(--display); font-weight: 850; }
+.fieldwork-companion { border-color: #a4c6c5; background: #e0f1ec; }
+.fieldwork .fieldwork-primary { border: var(--ui-outline); background: var(--ui-green-button); color: #193d35; box-shadow: var(--ui-lift); }
+.wallet-actions .wa-header { border-color: var(--ui-line); background: var(--ui-paper); }
+.wallet-actions .wa-primary { background: var(--cobalt); border-color: #1733b3; color: var(--cream); box-shadow: 0 2px 0 #1733b3; }
+.wallet-actions .wa-summary { border-color: var(--ui-line); background: var(--mist); }
+.wallet-actions .wa-note { background: #f0f6f7; border-color: var(--ui-line); color: var(--ui-muted); }
+.wallet-actions button:disabled, #photo-controls #photo-shutter:disabled { box-shadow: none; }
+
+@media (max-width: 360px) {
+  .park .hud { padding-inline: 8px; }
+  .park .chips, .park .bar-top { gap: 4px; }
+  .park .chip { padding-right: 5px; }
+  .park .chip-mode { padding-inline: 5px; font-size: 8px; }
+  .park .park-row { gap: 5px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .park .goal-key { font-size: 12px; }
+}

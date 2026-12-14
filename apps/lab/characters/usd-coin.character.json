@@ -1,0 +1,284 @@
+{
+  "id": "usd-coin",
+  "name": "USD Coin",
+  "plan": "shelled",
+  "about": "A tortoise with a USDC blue shell and a pearl between two ivory arcs. Creature frame: x to its left, y up, z forward, feet on y = 0.",
+  "epithet": "the steady shell",
+  "lore": "USD Coin carries its house on its back and never hurries. One dollar in, one dollar out, whatever the weather does in between.",
+  "palette": {
+    "body": "#3289E5",
+    "light": "#A5D7FB",
+    "white": "#FFF8F3",
+    "ink": "#1E2B49"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.44,
+        0.44
+      ],
+      "idleTilt": 5
+    },
+    "inlay": {},
+    "feet": {
+      "blend": { "voxel": 0.012, "melt": 14 }
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 14
+      }
+    }
+  },
+  "forms": [
+    {
+      "name": "torso",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.494,
+        -0.054
+      ],
+      "scale": [
+        0.562,
+        0.444,
+        0.619
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 1.3,
+          "height": -0.3
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "plastron",
+      "role": "belly",
+      "group": "feet",
+      "kind": "blob",
+      "at": [0, 0.301, -0.056],
+      "scale": [0.492, 0.14, 0.548],
+      "paint": "light"
+    },
+    {
+      "name": "leg.front",
+      "role": "leg",
+      "group": "feet",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.375,
+          0.065,
+          0.24
+        ],
+        [
+          0.375,
+          0.373,
+          0.24
+        ]
+      ],
+      "radius": [
+        0.121,
+        0.146
+      ],
+      "paint": "light",
+      "cap": 0.24
+    },
+    {
+      "name": "leg.back",
+      "role": "leg",
+      "group": "feet",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.386,
+          0.065,
+          -0.385
+        ],
+        [
+          0.386,
+          0.373,
+          -0.385
+        ]
+      ],
+      "radius": [
+        0.121,
+        0.146
+      ],
+      "paint": "light",
+      "cap": 0.24
+    },
+    {
+      "name": "paw.front",
+      "role": "paw",
+      "group": "feet",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.375,
+        0.098,
+        0.284
+      ],
+      "scale": [
+        0.15,
+        0.1,
+        0.161
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "paw.back",
+      "role": "paw",
+      "group": "feet",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.386,
+        0.098,
+        -0.341
+      ],
+      "scale": [
+        0.15,
+        0.1,
+        0.161
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "body",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.4,
+          -0.6
+        ],
+        [
+          0,
+          0.37,
+          -0.77
+        ]
+      ],
+      "radius": [
+        0.06,
+        0.035
+      ],
+      "paint": "light"
+    },
+    {
+      "name": "arc",
+      "role": "arc",
+      "group": "inlay",
+      "kind": "tube",
+      "points": [
+        [0.187, 0.849, 0.283],
+        [0.426, 0.826, 0.132],
+        [0.426, 0.826, -0.24],
+        [0.187, 0.849, -0.391]
+      ],
+      "radius": [0.047, 0.047],
+      "cap": 0.061,
+      "paint": "white",
+      "mirror": true,
+      "ink": false
+    },
+    {
+      "name": "pearl",
+      "role": "pearl",
+      "group": "inlay",
+      "kind": "blob",
+      "at": [0, 0.907, 0.021],
+      "scale": [0.159, 0.126, 0.159],
+      "paint": "white",
+      "ink": false
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.468,
+        0.643
+      ],
+      "scale": [
+        0.319,
+        0.277,
+        0.316
+      ],
+      "bumps": [
+        {
+          "at": [
+            0.75,
+            -0.5,
+            0.3
+          ],
+          "width": 0.8,
+          "height": 0.1,
+          "mirror": true
+        }
+      ],
+      "paint": "light"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.432,
+      "vertical": 0.183,
+      "scale": 1.105,
+      "ratio": 1.065
+    },
+    "mouth": {
+      "vertical": -0.295,
+      "width": 1.2
+    },
+    "blush": {
+      "lateral": 0.697,
+      "vertical": -0.076,
+      "scale": 0.99
+    },
+    "nose": {
+      "vertical": -0.105,
+      "size": [
+        0.031,
+        0.021,
+        0.018
+      ],
+      "paint": "ink"
+    }
+  },
+  "medium": "either",
+  "gait": {
+    "hop": 1.3,
+    "seconds": 0.8,
+    "rest": 1.2,
+    "arc": 1.5,
+    "pause": 1.4
+  },
+  "signature": [
+    "arc",
+    "pearl"
+  ],
+  "notes": [
+    "From the logo: a blue coin with a white ring, broken at the top and the bottom into two arcs, and a dollar sign.",
+    "From the brand: the leading digital dollar, fully backed and redeemable one for one (circle.com/usdc, read 2026-12-11).",
+    "The ring: two white arcs across the shell. No dollar sign: the creature wears the brand's colours and geometry, not its logo.",
+    "Motion (for the app, not shown here): slow, even steps; a tap tucks head and legs into the shell."
+  ],
+  "finish": "vinyl"
+}

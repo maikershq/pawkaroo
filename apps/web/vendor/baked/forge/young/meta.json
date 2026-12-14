@@ -1,0 +1,125 @@
+{
+  "size": 1024,
+  "habitat": {
+    "biome": "forge",
+    "weather": "clear",
+    "wave": 0.2,
+    "lushness": 0.3,
+    "age": 1,
+    "water": 0.4,
+    "accent": 340,
+    "seed": 11,
+    "familiar": {
+      "body": "orb",
+      "hue": 160,
+      "feral": 0.2,
+      "opacity": 1,
+      "scale": 0.8
+    }
+  },
+  "camera": {
+    "position": [
+      18.30683,
+      15.5306,
+      18.30006
+    ],
+    "target": [
+      0.18184,
+      -0.05689,
+      0.17508
+    ],
+    "orthoScale": 6.169899940490723,
+    "near": 1.0,
+    "far": 60.0
+  },
+  "sun": {
+    "direction": [
+      0.42076,
+      -0.66119,
+      -0.62112
+    ],
+    "colour": [
+      1.0,
+      0.96,
+      0.9
+    ],
+    "strength": 3.2
+  },
+  "perch": [
+    0.0,
+    -0.12,
+    1.1
+  ],
+  "radius": 0.32000000000000006,
+  "deck": -0.12,
+  "depth": "red = high byte, green = low byte of round(65535 * (distance - near) / (far - near))",
+  "timings": {
+    "build": 1.06,
+    "plate": 4.98,
+    "depth": 1.14,
+    "env": 2.03,
+    "mask": 0.58,
+    "ground": 1.01,
+    "sun": 1.09,
+    "total": 12.68
+  },
+  "files": {
+    "plate": "plate.webp",
+    "depth": "depth.webp",
+    "env": "env.webp",
+    "mask": "mask.webp",
+    "ground": "ground.webp",
+    "sun": "sun.webp"
+  },
+  "bytes": {
+    "plate": 51030,
+    "depth": 124480,
+    "env": 4500,
+    "mask": 470,
+    "ground": 26274,
+    "sun": 33720
+  },
+  "water": -0.06,
+  "frame": {
+    "margin": 0.05,
+    "orthoScale": 6.1699,
+    "aim": [
+      0.18184,
+      -0.05689,
+      0.17508
+    ],
+    "box": [
+      49,
+      90,
+      974,
+      929
+    ]
+  },
+  "ground": {
+    "size": 256,
+    "x0": -2.0,
+    "x1": 2.0,
+    "y0": -2.0,
+    "y1": 2.0,
+    "low": -2.0,
+    "high": 3.0,
+    "layout": "Blender x,y; first PNG row = y1 (three.js z = -y1); red/green = 16-bit height from low to high; blue: 255 stone, 128 water, 0 none"
+  },
+  "sunView": {
+    "size": 512,
+    "orthoScale": 8.0,
+    "near": 1.0,
+    "far": 60.0,
+    "position": [
+      -12.62274,
+      20.13574,
+      18.63357
+    ],
+    "target": [
+      0.0,
+      0.3,
+      -0.0
+    ],
+    "depth": "packed as the iso depth map; up = world up, as three.js lookAt"
+  }
+}

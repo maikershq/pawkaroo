@@ -1,0 +1,12 @@
+@media (prefers-reduced-motion: no-preference) {
+  #home[data-ambient="active"] .park-grove-crown {
+    transform-box: view-box;
+    transform-origin: 0 0;
+    animation: park-crown-sway var(--park-wind-duration) ease-in-out var(--park-wind-delay) infinite;
+  }
+}
+
+@keyframes park-crown-sway {
+  0%, 100% { transform: rotate(-3.8deg); }
+  51% { transform: rotate(4.6deg); }
+}

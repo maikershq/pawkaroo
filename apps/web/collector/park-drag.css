@@ -1,0 +1,62 @@
+/* Home park habitat long-press drag positioning visuals. */
+.park-camera,
+.park-camera .habitat-link {
+  -webkit-touch-callout: none;
+}
+
+.park-camera.is-reordering,
+.park-camera.is-reordering .habitat-link {
+  cursor: grabbing;
+}
+
+.habitat-link.is-holding .habitat-floor {
+  fill: #ffe99966;
+  stroke: #f0a41a;
+  stroke-width: 2.6;
+}
+
+.habitat-link.is-swap-target .habitat-floor {
+  fill: #ffe88f75;
+  stroke: #2445ee;
+  stroke-width: 3.4;
+}
+
+.habitat-drop-slot {
+  fill: #fff8de52;
+  stroke: #fff9e9d9;
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+  stroke-linejoin: round;
+}
+
+.habitat-drop-slot.is-origin {
+  fill: #2445ee1f;
+  stroke: #2445ee99;
+}
+
+.habitat-drop-target {
+  fill: #6ae49766;
+  stroke: #1b6b4b;
+  stroke-width: 3.2;
+  stroke-linejoin: round;
+}
+
+.habitat-drop-target.is-swap {
+  fill: #ffe27a66;
+  stroke: #2445ee;
+}
+
+.habitat-drag-shadow {
+  fill: #1b2f1c38;
+  stroke: none;
+}
+
+.habitat-drag-lift {
+  filter: drop-shadow(0 12px 10px #162e1c52);
+}
+
+.habitat-link.is-dragging-habitat .habitat-floor {
+  fill: #fff6c229;
+  stroke: #ffcf4d;
+  stroke-width: 2.6;
+}

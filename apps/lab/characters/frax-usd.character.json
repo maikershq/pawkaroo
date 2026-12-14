@@ -1,0 +1,316 @@
+{
+  "id": "frax-usd",
+  "name": "Frax USD",
+  "epithet": "the fractional knot",
+  "lore": "Frax USD is one coin made of several arguments tied together. It holds its peg by refusing to come untied, and it will explain the mechanism to anyone who asks twice.",
+  "about": "Frax is a fractional-algorithmic stablecoin, so its familiar is a knot: a violet body spliced from two strands that never finish their splits, a tied crest, and a loose end for a tail.",
+  "plan": "spectre",
+  "medium": "land",
+  "palette": {
+    "body": "#4B3B8F",
+    "strand": "#A99BF0",
+    "tie": "#E4DEFF",
+    "ink": "#140E2E"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.96,
+        0.16
+      ],
+      "idleTilt": 5
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "knot": {
+      "pivot": "head"
+    },
+    "end": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "splice",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.54,
+        0
+      ],
+      "scale": [
+        0.32,
+        0.36,
+        0.3
+      ],
+      "bumps": [
+        {
+          "at": [
+            0.6,
+            0.7,
+            0.4
+          ],
+          "width": 0.5,
+          "height": 0.18
+        },
+        {
+          "at": [
+            -0.6,
+            0.7,
+            0.4
+          ],
+          "width": 0.5,
+          "height": 0.16
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.6,
+          "height": -0.24
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "tie",
+      "role": "belly",
+      "group": "body",
+      "kind": "tube",
+      "points": [
+        [
+          -0.2,
+          0.54,
+          0.22
+        ],
+        [
+          0,
+          0.58,
+          0.26
+        ],
+        [
+          0.2,
+          0.52,
+          0.22
+        ],
+        [
+          0,
+          0.48,
+          0.24
+        ],
+        [
+          -0.2,
+          0.54,
+          0.22
+        ]
+      ],
+      "radius": [
+        0.026,
+        0.026
+      ],
+      "paint": "tie"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.96,
+        0.14
+      ],
+      "scale": [
+        0.24,
+        0.21,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "strand"
+    },
+    {
+      "name": "knot",
+      "role": "crest",
+      "group": "knot",
+      "kind": "tube",
+      "points": [
+        [
+          -0.08,
+          1.14,
+          0.1
+        ],
+        [
+          0.12,
+          1.2,
+          0.08
+        ],
+        [
+          0.14,
+          1.3,
+          0.06
+        ],
+        [
+          -0.02,
+          1.26,
+          0.06
+        ],
+        [
+          -0.1,
+          1.18,
+          0.08
+        ]
+      ],
+      "radius": [
+        0.026,
+        0.016
+      ],
+      "paint": "strand"
+    },
+    {
+      "name": "arm",
+      "role": "arm",
+      "group": "body",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.28,
+          0.64,
+          0.1
+        ],
+        [
+          0.4,
+          0.54,
+          0.16
+        ],
+        [
+          0.44,
+          0.44,
+          0.2
+        ]
+      ],
+      "radius": [
+        0.05,
+        0.02
+      ],
+      "paint": "strand"
+    },
+    {
+      "name": "end",
+      "role": "tail",
+      "group": "end",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.44,
+          -0.26
+        ],
+        [
+          0.1,
+          0.36,
+          -0.38
+        ],
+        [
+          0.06,
+          0.28,
+          -0.5
+        ]
+      ],
+      "radius": [
+        0.03,
+        0.012
+      ],
+      "paint": "strand"
+    },
+    {
+      "name": "foot",
+      "role": "leg",
+      "group": "body",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.18,
+        0.1,
+        0.12
+      ],
+      "scale": [
+        0.08,
+        0.06,
+        0.1
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.2
+        }
+      ],
+      "paint": "tie"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.03,
+      "scale": 1.15
+    },
+    "mouth": {
+      "vertical": -0.34,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.62,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.96,
+    "seconds": 1,
+    "rest": 1.2,
+    "arc": 1.44,
+    "pause": 1.6
+  },
+  "signature": [
+    "crest",
+    "tail"
+  ]
+}

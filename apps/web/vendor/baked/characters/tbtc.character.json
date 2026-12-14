@@ -1,0 +1,309 @@
+{
+  "id": "tbtc",
+  "name": "tBTC",
+  "epithet": "the dark vault",
+  "lore": "tBTC keeps the coin behind a door that only opens for the person who brought it. It does not sleep; it waits, which for a bear looks identical.",
+  "about": "tBTC is a bitcoin you can take back without asking a company, and its palette is near-black, so its familiar is a vault bear: a heavy dark body, a wheel and spokes on the belly like a vault door, short ears, and a stub tail.",
+  "plan": "quadruped",
+  "medium": "land",
+  "palette": {
+    "body": "#1D2229",
+    "door": "#8C949E",
+    "spoke": "#C7CDD4",
+    "ink": "#05070A"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.94,
+        0.22
+      ],
+      "idleTilt": 6
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "door": {
+      "pivot": "body"
+    },
+    "ears": {
+      "pivot": "head"
+    },
+    "legs": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "body",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.54,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.4,
+        0.46
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.8,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.9,
+          "height": -0.2
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.7,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "door",
+      "role": "belly",
+      "group": "door",
+      "kind": "blob",
+      "at": [
+        0,
+        0.54,
+        0.3
+      ],
+      "scale": [
+        0.24,
+        0.24,
+        0.1
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.26
+        }
+      ],
+      "paint": "door"
+    },
+    {
+      "name": "spoke",
+      "role": "arc",
+      "group": "door",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.02,
+          0.54,
+          0.4
+        ],
+        [
+          0.16,
+          0.62,
+          0.38
+        ],
+        [
+          0.2,
+          0.7,
+          0.34
+        ]
+      ],
+      "radius": [
+        0.02,
+        0.02
+      ],
+      "paint": "spoke"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        0.96,
+        0.24
+      ],
+      "scale": [
+        0.3,
+        0.26,
+        0.26
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.14
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.75,
+          "height": 0.14
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "ear",
+      "role": "ear",
+      "group": "ears",
+      "kind": "blob",
+      "mirror": true,
+      "at": [
+        0.24,
+        1.14,
+        0.2
+      ],
+      "scale": [
+        0.1,
+        0.08,
+        0.06
+      ],
+      "bumps": [
+        {
+          "at": [
+            0.3,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.28
+        }
+      ],
+      "paint": "door"
+    },
+    {
+      "name": "leg",
+      "role": "leg",
+      "group": "legs",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.24,
+          0.3,
+          0.22
+        ],
+        [
+          0.24,
+          0.16,
+          0.24
+        ],
+        [
+          0.24,
+          0.05,
+          0.26
+        ]
+      ],
+      "radius": [
+        0.11,
+        0.09
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.48,
+        -0.44
+      ],
+      "scale": [
+        0.09,
+        0.09,
+        0.08
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            -1
+          ],
+          "width": 0.6,
+          "height": 0.24
+        }
+      ],
+      "paint": "door"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.34,
+      "vertical": 0.06,
+      "scale": 1.2
+    },
+    "mouth": {
+      "vertical": -0.36,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.62,
+      "vertical": -0.16
+    },
+    "nose": {
+      "vertical": -0.12,
+      "size": [
+        0.045,
+        0.03,
+        0.03
+      ],
+      "paint": "door"
+    }
+  },
+  "gait": {
+    "hop": 1.2,
+    "seconds": 0.81,
+    "rest": 1.2,
+    "arc": 1.5,
+    "pause": 1.5
+  },
+  "signature": [
+    "belly",
+    "arc"
+  ]
+}

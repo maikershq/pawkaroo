@@ -1,0 +1,259 @@
+{
+  "id": "soon-2",
+  "name": "SOON",
+  "epithet": "the small rocket",
+  "lore": "SOON has been about to launch for a while now. It counts down in its sleep, gets to six, and starts again, which it insists is a rounding problem.",
+  "about": "SOON's mark is an upward arrow in its deep red, read here as a rocket, so its familiar is one: a red hull with a pointed nose, three fins, and an exhaust plume it keeps for show.",
+  "plan": "spectre",
+  "medium": "air",
+  "float": 0.62,
+  "palette": {
+    "body": "#C40D3B",
+    "fin": "#F6D0D8",
+    "flame": "#FFB03A",
+    "ink": "#2A0410"
+  },
+  "groups": {
+    "head": {
+      "pivot": [
+        0,
+        0.98,
+        0.2
+      ],
+      "idleTilt": 3
+    },
+    "body": {
+      "blend": {
+        "voxel": 0.012,
+        "melt": 15
+      },
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "fins": {
+      "pivot": "body"
+    },
+    "plume": {
+      "pivot": "body"
+    }
+  },
+  "forms": [
+    {
+      "name": "hull",
+      "role": "torso",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.6,
+        0
+      ],
+      "scale": [
+        0.26,
+        0.42,
+        0.26
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.5,
+          "height": 0.3
+        },
+        {
+          "at": [
+            0,
+            -1,
+            0
+          ],
+          "width": 0.5,
+          "height": -0.2
+        }
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "band",
+      "role": "belly",
+      "group": "body",
+      "kind": "blob",
+      "at": [
+        0,
+        0.58,
+        0.22
+      ],
+      "scale": [
+        0.12,
+        0.1,
+        0.06
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.5,
+          "height": 0.24
+        }
+      ],
+      "paint": "fin"
+    },
+    {
+      "name": "head",
+      "role": "head",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1,
+        0.18
+      ],
+      "scale": [
+        0.22,
+        0.2,
+        0.2
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.7,
+          "height": -0.12
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "width": 0.8,
+          "height": 0.14
+        }
+      ],
+      "paint": "fin"
+    },
+    {
+      "name": "fin",
+      "role": "wing",
+      "group": "fins",
+      "kind": "tube",
+      "mirror": true,
+      "points": [
+        [
+          0.2,
+          0.4,
+          0
+        ],
+        [
+          0.36,
+          0.26,
+          -0.06
+        ],
+        [
+          0.4,
+          0.14,
+          -0.1
+        ]
+      ],
+      "radius": [
+        0.06,
+        0.02
+      ],
+      "paint": "body"
+    },
+    {
+      "name": "plume",
+      "role": "tail",
+      "group": "plume",
+      "kind": "tube",
+      "points": [
+        [
+          0,
+          0.26,
+          -0.06
+        ],
+        [
+          0.04,
+          0.14,
+          -0.1
+        ],
+        [
+          -0.02,
+          0.02,
+          -0.14
+        ]
+      ],
+      "radius": [
+        0.1,
+        0.02
+      ],
+      "paint": "flame"
+    },
+    {
+      "name": "nose",
+      "role": "crest",
+      "group": "head",
+      "kind": "blob",
+      "at": [
+        0,
+        1.2,
+        0.18
+      ],
+      "scale": [
+        0.06,
+        0.1,
+        0.06
+      ],
+      "bumps": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "width": 0.4,
+          "height": 0.4
+        }
+      ],
+      "paint": "body"
+    }
+  ],
+  "face": {
+    "on": "head",
+    "eyes": {
+      "lateral": 0.32,
+      "vertical": 0.02,
+      "scale": 1.1
+    },
+    "mouth": {
+      "vertical": -0.3,
+      "width": 1.05
+    },
+    "blush": {
+      "lateral": 0.58,
+      "vertical": -0.16
+    }
+  },
+  "gait": {
+    "hop": 0.7,
+    "seconds": 1.15,
+    "rest": 1.2,
+    "arc": 1.2,
+    "pause": 1.6
+  },
+  "signature": [
+    "wing",
+    "tail"
+  ]
+}
