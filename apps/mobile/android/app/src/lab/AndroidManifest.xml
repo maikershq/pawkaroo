@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The lab build type only: xyz.zoofolio.app.lab, debug key, never debug or release. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application android:networkSecurityConfig="@xml/lab_network_security">
+        <!-- Opened over adb, see LabActivity. -->
+        <activity
+            android:name=".LabActivity"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode"
+            android:theme="@style/AppTheme.NoActionBar"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:exported="true" />
+    </application>
+</manifest>

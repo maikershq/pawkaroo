@@ -1,0 +1,8 @@
+{
+  "appId": "xyz.zoofolio.app",
+  "appName": "Pawkaroo",
+  "webDir": "../web",
+  "android": {
+    "allowMixedContent": true
+  }
+}

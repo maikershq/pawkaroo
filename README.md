@@ -6,7 +6,7 @@
 [![CoinGecko API](https://img.shields.io/badge/Data-CoinGecko_API-8DC63F?logo=coingecko&logoColor=white)](https://www.coingecko.com/en/api)
 [![License: All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-111111.svg)](./LICENSE)
 
-[pawkaroo.com](https://pawkaroo.com/) · [Open Hosted App](https://app.pawkaroo.com/)
+[pawkaroo.com](https://pawkaroo.com/) · [Install Seeker / Android APK](https://app.pawkaroo.com/android/) · [Open Hosted Web App](https://app.pawkaroo.com/)
 
 Explore your Solana wallet as a creature park. Each holding lives in its own habitat, with a gem above every creature showing how its token moved today. Scan the park for jade or plum, tap a creature to inspect the live quote behind its gem, and save an illustrated collector card without exposing your address or balances.
 
@@ -14,16 +14,17 @@ Explore your Solana wallet as a creature park. Each holding lives in its own hab
 | --- | --- | --- | --- |
 | ![Pawkaroo welcome screen](./docs/screenshots/welcome.png) | ![JUP and RAY in neighboring reef habitats](./docs/screenshots/reef.png) | ![Jupiter's gem color, price and turnover with the quote time](./docs/screenshots/jade.png) | ![Jupiter's collector card](./docs/screenshots/card.png) |
 
-## Long Tail: Consumer Apps with Coingecko Data
+## Long Tail: Seeker Mobile Apps with Coingecko Data
 
-Built for [Long Tail: Consumer Apps with Coingecko Data](https://superteam.fun/earn/listing/long-tail-consumer-apps-with-coingecko-data/). Powered by [Coingecko API](https://www.coingecko.com/en/api).
+Built for [Long Tail: Seeker Mobile Apps with Coingecko Data](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data/). Powered by [Coingecko API](https://www.coingecko.com/en/api).
 
-### Try it live
+### Try it live on Seeker (or browser)
 
-1. Open [app.pawkaroo.com](https://app.pawkaroo.com/) (or [pawkaroo.com](https://pawkaroo.com/) -> **Open Pawkaroo**) with a Solana Wallet Standard browser wallet and select **Connect wallet**. Viewing the park and saving cards require no transaction.
-2. Tap a resident or open **Wildlife** and search for **Jupiter (JUP)** or **Raydium (RAY)**. Wildlife works even if you hold neither token.
-3. Check **Overview**, then **Creature -> Creature traits & health -> What shapes this creature?** to inspect the live CoinGecko price, 24h change, gem color rule, and quote timestamp.
-4. Tap **Card** and choose **Full Art** or **Manga Foil** -> **Save card** (exported JPEG omits wallet address, balances, and prices).
+1. **Solana Seeker / Android APK:** Install directly from [app.pawkaroo.com/android/](https://app.pawkaroo.com/android/) (offline-bundled core + 62-asset catalogue, native MWA 2.0 wallet bridge, `60 fps` on the Seeker's `90 Hz` `1104px` panel). Or preview immediately in any browser at [app.pawkaroo.com](https://app.pawkaroo.com/).
+2. Connect a Solana Seeker / Mobile Wallet Adapter wallet (or Wallet Standard browser wallet) via **Connect wallet**. Viewing the park and saving cards require no transaction.
+3. Tap a resident or open **Wildlife** and search for **Jupiter (JUP)** or **Raydium (RAY)**. Wildlife works even if you hold neither token.
+4. Check **Overview**, then **Creature -> Creature traits & health -> What shapes this creature?** to inspect the live CoinGecko price, 24h change, gem color rule, and quote timestamp.
+5. Pinch to zoom, drag to pan, swipe between assets, and tap **Card** -> **Full Art** or **Manga Foil** -> **Save card** (native Android `ACTION_CREATE_DOCUMENT` save; exported JPEG omits wallet address, balances, and prices).
 
 ![Raydium's timestamped gem color shift from plum to honey](./docs/screenshots/raydium.png)
 
@@ -34,10 +35,11 @@ Built for [Long Tail: Consumer Apps with Coingecko Data](https://superteam.fun/e
 - The Arena roster ([`scripts/import-arena.mjs`](./scripts/import-arena.mjs)) ingests Solana ecosystem tokens from CoinGecko alongside Jupiter's verified list and renders deterministic card battles with `Data by Coingecko API` attribution.
 - Attribution: [Data by Coingecko API](https://www.coingecko.com/en/api).
 
-## How Solana is used
+## How Solana & Seeker are used
 
+- **Native Seeker Android Bridge (`apps/mobile/`):** Custom native Java Mobile Wallet Adapter 2.0 bridge ([`SeekerWalletBridge.java`](./apps/mobile/android/app/src/main/java/xyz/zoofolio/app/SeekerWalletBridge.java)) using `com.solana.mobilewalletadapter.clientlib` (`LocalAssociationScenario`, native wallet chooser, persisted authorization in `noBackupFilesDir`, `solana:mainnet` Seed Vault / Seeker wallet signing), plus native Android plugins for immersive display control ([`ParkDisplayPlugin.java`](./apps/mobile/android/app/src/main/java/xyz/zoofolio/app/ParkDisplayPlugin.java)) and `ACTION_CREATE_DOCUMENT` JPEG export ([`ParkPhotosPlugin.java`](./apps/mobile/android/app/src/main/java/xyz/zoofolio/app/ParkPhotosPlugin.java)). Tuned for the Seeker `90 Hz` display (`60 fps` / `22.2 ms` frame budget) with offline bundled catalogue support (`minSdk 22`, `targetSdk 35`).
 - [Mainnet reads](./apps/web/collector/wallet-holdings.js) detect native SOL and every distinct positive SPL and Token-2022 mint in the connected wallet, populating a personal habitat per holding and sizing creatures from wallet supply share when available.
-- **Pouch** displays balances, **Visitor log** tracks on-device habitat arrivals/departures, and **Pouch trade** / **Oasis Pool** / **Nest SKR** prepare unsigned Jupiter, Kamino, and SKR staking transactions for wallet review and approval (Pawkaroo never holds keys).
+- **Pouch** displays balances, **Visitor log** tracks on-device habitat arrivals/departures, and **Pouch trade** / **Oasis Pool** / **Nest SKR** (Seeker `SKR` staking) prepare unsigned Jupiter, Kamino, and SKR staking transactions for wallet review and approval (Pawkaroo never holds keys).
 - The Anchor program in [`programs/`](./programs/) supports on-chain familiar registration and generation-two lineage via Solana Pay transaction requests (`apps/proxy/src/solana-pay.mjs`, deployed on devnet at `Ae1yt83QUomgBYHDR8GTrgVbVpZddNGf52zqgNSHqwmz`).
 
 ## Built from 1 December 2026
@@ -74,7 +76,8 @@ PORT=18786 node --env-file=.env apps/proxy/src/server.mjs
 ```text
 packages/core   pure deterministic logic: snapshot normalization, traits, genome hash, SVG creatures, combat & tx bytes
 apps/proxy      Node HTTP server: CoinGecko market proxy, wallet RPC/quote routes, caching & attribution headers
-apps/web        zero-build mobile/desktop web client, Three.js 3D habitats, collector cards & Arena UI
+apps/mobile     Android/Seeker app (targetSdk 35): native Java MWA 2.0 SeekerWalletBridge, ParkDisplayPlugin & ParkPhotosPlugin
+apps/web        mobile-first web client, Three.js 3D habitats, collector cards & Arena UI
 programs        Anchor Solana program for on-chain creature registration & lineage
 apps/chain      local-validator integration checks for the Anchor program
 scripts         bundling, Three.js tree-shaking, CoinGecko/Jupiter roster importers & brand audit

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <!-- Center the 256-unit Pop mark in the launcher's 58 dp box at 4×. -->
+        <vector
+            android:width="432dp"
+            android:height="432dp"
+            android:viewportWidth="432"
+            android:viewportHeight="432">
+            <group
+                android:translateX="100"
+                android:translateY="100"
+                android:scaleX="0.90625"
+                android:scaleY="0.90625">
+                <path
+                    android:name="paw"
+                    android:fillColor="#2445EE"
+                    android:fillType="evenOdd"
+                    android:pathData="M48 132C6 115 -3 73 20 54C43 35 81 48 94 79C86 32 107 7 138 7C169 7 193 38 172 88C210 37 262 74 245 118Q234 145 206 148C254 188 222 258 161 241C127 230 124 226 85 236C21 253 -1 174 48 132ZM111 160a17 17 0 1 0 34 0a17 17 0 1 0 -34 0ZM161 160a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z" />
+            </group>
+        </vector>
+    </aapt:attr>
+    <!-- Animate only the vertical radii of the two eye cutouts. -->
+    <target android:name="paw">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="@integer/splash_familiar_duration"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="pathData"
+                android:valueFrom="M48 132C6 115 -3 73 20 54C43 35 81 48 94 79C86 32 107 7 138 7C169 7 193 38 172 88C210 37 262 74 245 118Q234 145 206 148C254 188 222 258 161 241C127 230 124 226 85 236C21 253 -1 174 48 132ZM111 160a17 4.08 0 1 0 34 0a17 4.08 0 1 0 -34 0ZM161 160a17 4.08 0 1 0 34 0a17 4.08 0 1 0 -34 0Z"
+                android:valueTo="M48 132C6 115 -3 73 20 54C43 35 81 48 94 79C86 32 107 7 138 7C169 7 193 38 172 88C210 37 262 74 245 118Q234 145 206 148C254 188 222 258 161 241C127 230 124 226 85 236C21 253 -1 174 48 132ZM111 160a17 17 0 1 0 34 0a17 17 0 1 0 -34 0ZM161 160a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z"
+                android:valueType="pathType" />
+        </aapt:attr>
+    </target>
+</animated-vector>
