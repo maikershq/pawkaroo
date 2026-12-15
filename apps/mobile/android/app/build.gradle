@@ -17,14 +17,14 @@ if (hasReleaseKeystore) {
 }
 
 android {
-    namespace "xyz.zoofolio.app"
+    namespace "com.pawkaroo.seeker"
     compileSdk rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "xyz.zoofolio.app"
+        applicationId "com.pawkaroo.seeker"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 53
-        versionName "1.52"
+        versionCode 54
+        versionName "1.53"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -46,7 +46,7 @@ android {
     }
     buildTypes {
         // The look lab (apps/lab) in the app's WebView, for device measurements: a debug build
-        // installed beside the real app as xyz.zoofolio.app.lab. Its code and manifest live in
+        // installed beside the real app as com.pawkaroo.seeker.lab. Its code and manifest live in
         // src/lab, so neither debug nor release carries them.
         lab {
             initWith debug

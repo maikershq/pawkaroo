@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The lab build type only: xyz.zoofolio.app.lab, debug key, never debug or release. -->
+<!-- The lab build type only: com.pawkaroo.seeker.lab, debug key, never debug or release. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application android:networkSecurityConfig="@xml/lab_network_security">

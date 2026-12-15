@@ -1,4 +1,4 @@
-package xyz.zoofolio.app;
+package com.pawkaroo.seeker;
 
 import android.os.Bundle;
 import android.os.Build;

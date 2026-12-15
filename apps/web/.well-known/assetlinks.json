@@ -5,7 +5,7 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "xyz.zoofolio.app",
+      "package_name": "com.pawkaroo.seeker",
       "sha256_cert_fingerprints": [
         "6F:EF:7F:80:D6:E8:D8:48:FF:35:B7:1E:DF:9B:0E:61:D1:A1:E5:F2:26:4F:98:1C:3B:FC:48:A4:F9:E0:16:C1"
       ]

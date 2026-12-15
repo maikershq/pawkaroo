@@ -1,4 +1,4 @@
-package xyz.zoofolio.app;
+package com.pawkaroo.seeker;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;

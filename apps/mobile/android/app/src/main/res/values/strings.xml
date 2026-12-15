@@ -2,6 +2,6 @@
 <resources>
     <string name="app_name">Pawkaroo</string>
     <string name="title_activity_main">Pawkaroo</string>
-    <string name="package_name">xyz.zoofolio.app</string>
-    <string name="custom_url_scheme">xyz.zoofolio.app</string>
+    <string name="package_name">com.pawkaroo.seeker</string>
+    <string name="custom_url_scheme">com.pawkaroo.seeker</string>
 </resources>

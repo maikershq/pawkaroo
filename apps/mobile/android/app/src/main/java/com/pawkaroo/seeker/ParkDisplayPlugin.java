@@ -1,4 +1,4 @@
-package xyz.zoofolio.app;
+package com.pawkaroo.seeker;
 
 import androidx.webkit.JavaScriptReplyProxy;
 import androidx.webkit.WebMessageCompat;
