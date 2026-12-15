@@ -6,7 +6,7 @@
 [![CoinGecko API](https://img.shields.io/badge/Data-CoinGecko_API-8DC63F?logo=coingecko&logoColor=white)](https://www.coingecko.com/en/api)
 [![License: All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-111111.svg)](./LICENSE)
 
-[pawkaroo.com](https://pawkaroo.com/) · [Install Seeker / Android APK](https://app.pawkaroo.com/android/) · [Open Hosted Web App](https://app.pawkaroo.com/)
+[pawkaroo.com](https://pawkaroo.com/) · [Install Seeker / Android APK](https://pawkaroo.com/install/) · [Open Hosted Web App](https://app.pawkaroo.com/)
 
 Explore your Solana wallet as a creature park. Each holding lives in its own habitat, with a gem above every creature showing how its token moved today. Scan the park for jade or plum, tap a creature to inspect the live quote behind its gem, and save an illustrated collector card without exposing your address or balances.
 
@@ -20,7 +20,7 @@ Built for [Long Tail: Seeker Mobile Apps with Coingecko Data](https://superteam.
 
 ### Try it live on Seeker (or browser)
 
-1. **Solana Seeker / Android APK:** Install directly from [app.pawkaroo.com/android/](https://app.pawkaroo.com/android/) (offline-bundled core + 62-asset catalogue, native MWA 2.0 wallet bridge, `60 fps` on the Seeker's `90 Hz` `1104px` panel). Or preview immediately in any browser at [app.pawkaroo.com](https://app.pawkaroo.com/).
+1. **Solana Seeker / Android APK:** Install directly from [pawkaroo.com/install/](https://pawkaroo.com/install/) (offline-bundled core + 62-asset catalogue, native MWA 2.0 wallet bridge, `60 fps` on the Seeker's `90 Hz` `1104px` panel). Or preview immediately in any browser at [app.pawkaroo.com](https://app.pawkaroo.com/).
 2. Connect a Solana Seeker / Mobile Wallet Adapter wallet (or Wallet Standard browser wallet) via **Connect wallet**. Viewing the park and saving cards require no transaction.
 3. Tap a resident or open **Wildlife** and search for **Jupiter (JUP)** or **Raydium (RAY)**. Wildlife works even if you hold neither token.
 4. Check **Overview**, then **Creature -> Creature traits & health -> What shapes this creature?** to inspect the live CoinGecko price, 24h change, gem color rule, and quote timestamp.
