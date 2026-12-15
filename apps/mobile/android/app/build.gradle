@@ -25,6 +25,10 @@ android {
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 54
         versionName "1.53"
+        // Solana dApp Store Publisher Portal requires explicit arm64-v8a ABI metadata.
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -75,6 +79,9 @@ dependencies {
     implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
     implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
     implementation "androidx.webkit:webkit:$androidxWebkitVersion"
+    // Minimal official AndroidX native .so (zero extra permissions) so Capacitor's
+    // pure-JVM APK declares native-code: 'arm64-v8a' for Solana dApp Store.
+    implementation 'androidx.graphics:graphics-path:1.0.1'
     implementation 'com.solanamobile:mobile-wallet-adapter-clientlib:2.1.1'
     implementation project(':capacitor-android')
     testImplementation "junit:junit:$junitVersion"
