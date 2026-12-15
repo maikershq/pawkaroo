@@ -12,7 +12,7 @@ import { recoverSkr } from './collector/skr-recovery.js';
 
 const base = () => {
   const packaged = globalThis.Capacitor?.isNativePlatform?.() || globalThis.location?.origin === 'https://localhost';
-  const defaultBase = packaged ? 'https://zoofolio.maikers.com' : '';
+  const defaultBase = packaged ? 'https://pawkaroo.maikers.com' : '';
   try {
     return localStorage.getItem('zoofolio:api') || defaultBase;
   } catch {
@@ -170,7 +170,7 @@ export function solanaPayLink(requestUrl) {
 export async function walletRequest(path, body) {
   if (!path.startsWith('/api/wallet/') || path.includes('..')) throw new Error('Invalid wallet operation.');
   const native = globalThis.Capacitor?.isNativePlatform?.() || location.origin === 'https://localhost';
-  const origin = native || location.protocol === 'file:' ? 'https://zoofolio.maikers.com' : location.origin;
+  const origin = native || location.protocol === 'file:' ? 'https://pawkaroo.maikers.com' : location.origin;
   const response = await fetch(origin + path, {
     method: body === undefined ? 'GET' : 'POST',
     headers: body === undefined ? { accept: 'application/json' } : { accept: 'application/json', 'content-type': 'application/json' },

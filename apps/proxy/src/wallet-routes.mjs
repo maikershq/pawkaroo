@@ -9,7 +9,7 @@ export const MOBILE_ORIGIN = 'https://localhost';
 // Both public addresses of the web app. The original host stays for links
 // already in the wild and for the installed app; app.pawkaroo.com is the
 // address the brand uses now.
-const WEB_ORIGINS = new Set(['https://zoofolio.maikers.com', 'https://app.pawkaroo.com']);
+const WEB_ORIGINS = new Set(['https://pawkaroo.maikers.com', 'https://app.pawkaroo.com']);
 const LOOPBACK_ADDR = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1']);
 const TOKEN = 'TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA';
 const TOKEN_2022 = 'TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb';

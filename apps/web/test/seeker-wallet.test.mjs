@@ -123,7 +123,7 @@ test('native logout remains fenced when storage cannot record the logout', async
 });
 
 test('browser Wallet Standard checks the account and forwards only approved mainnet sends', async t => {
-  const window = fakeWindow(t, 'https://zoofolio.maikers.com');
+  const window = fakeWindow(t, 'https://pawkaroo.maikers.com');
   const account = mainnet;
   const calls = [];
   const provider = {
@@ -198,7 +198,7 @@ function eventWallet(name, accounts) {
 }
 
 test('silent restore requires a remembered provider and an authorized mainnet signing account', async t => {
-  const window = fakeWindow(t, 'https://zoofolio.maikers.com');
+  const window = fakeWindow(t, 'https://pawkaroo.maikers.com');
   const { provider, listeners, changeAccounts } = eventWallet('Saved wallet', [mainnet]);
   const { provider: unrelated } = eventWallet('Unrelated wallet', [other]);
   const calls = [];
@@ -228,7 +228,7 @@ test('silent restore requires a remembered provider and an authorized mainnet si
 });
 
 test('browser session follows the active provider and ignores callbacks from replaced or revoked sessions', async t => {
-  const window = fakeWindow(t, 'https://zoofolio.maikers.com');
+  const window = fakeWindow(t, 'https://pawkaroo.maikers.com');
   const first = eventWallet('First wallet', [mainnet]);
   const second = eventWallet('Second wallet', [other]);
   let removeSecond;
@@ -284,7 +284,7 @@ test('browser session follows the active provider and ignores callbacks from rep
 });
 
 test('interactive connect supersedes a pending silent restore and ignores its eventual result', async t => {
-  const window = fakeWindow(t, 'https://zoofolio.maikers.com');
+  const window = fakeWindow(t, 'https://pawkaroo.maikers.com');
   const { provider, listeners, changeAccounts } = eventWallet('Slow wallet', [mainnet]);
   let completeRestore;
   provider.features['standard:connect'].connect = options => options?.silent
@@ -306,7 +306,7 @@ test('interactive connect supersedes a pending silent restore and ignores its ev
 });
 
 test('disconnect cancels in-flight restore and an interactive rejection cannot reactivate it', async t => {
-  const window = fakeWindow(t, 'https://zoofolio.maikers.com');
+  const window = fakeWindow(t, 'https://pawkaroo.maikers.com');
   const { provider, listeners } = eventWallet('Slow wallet', [mainnet]);
   let completeRestore;
   provider.features['standard:connect'].connect = options => {
@@ -329,7 +329,7 @@ test('disconnect cancels in-flight restore and an interactive rejection cannot r
 });
 
 test('browser disconnect completes locally when the wallet rejects disconnect', async t => {
-  const window = fakeWindow(t, 'https://zoofolio.maikers.com');
+  const window = fakeWindow(t, 'https://pawkaroo.maikers.com');
   const { provider, listeners } = eventWallet('Test wallet', [mainnet]);
   let disconnects = 0;
   provider.features['standard:disconnect'].disconnect = async () => {
@@ -347,7 +347,7 @@ test('browser disconnect completes locally when the wallet rejects disconnect', 
 });
 
 test('browser logout returns before delayed deauthorization and permits explicit reconnect', async t => {
-  const window = fakeWindow(t, 'https://zoofolio.maikers.com');
+  const window = fakeWindow(t, 'https://pawkaroo.maikers.com');
   const { provider, listeners } = eventWallet('Slow disconnect wallet', [mainnet]);
   let rejectDisconnect;
   let disconnects = 0;
@@ -371,7 +371,7 @@ test('browser logout returns before delayed deauthorization and permits explicit
 });
 
 test('browser logout fences stale remembered wallets when removing storage fails', async t => {
-  const window = fakeWindow(t, 'https://zoofolio.maikers.com');
+  const window = fakeWindow(t, 'https://pawkaroo.maikers.com');
   const { provider } = eventWallet('Stale remembered wallet', [mainnet]);
   provider.features['standard:disconnect'].disconnect = () => {};
   window.addEventListener('wallet-standard:app-ready', ({ detail }) => detail.register(provider));
@@ -392,7 +392,7 @@ test('browser logout fences stale remembered wallets when removing storage fails
 });
 
 test('a logout storage event clears another tab and fences a late silent restore', async t => {
-  const window = fakeWindow(t, 'https://zoofolio.maikers.com');
+  const window = fakeWindow(t, 'https://pawkaroo.maikers.com');
   const { provider } = eventWallet('Shared wallet', [mainnet]);
   let completeRestore;
   provider.features['standard:connect'].connect = options => options?.silent

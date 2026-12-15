@@ -15,7 +15,7 @@ const USDC = 'EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v';
 const TOKEN = 'TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA';
 const TOKEN_2022 = 'TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb';
 const MOBILE = 'https://localhost';
-const PRODUCTION = 'https://zoofolio.maikers.com';
+const PRODUCTION = 'https://pawkaroo.maikers.com';
 const BRAND = 'https://app.pawkaroo.com';
 const CHECKED_AT = '2026-12-12T08:00:00Z';
 
@@ -455,7 +455,7 @@ test('wallet POST accepts native, production, brand, and its own loopback origin
     assert.equal(response.headers.get('access-control-allow-origin'), origin);
   }
   for (const origin of [
-    'https://zoofolio.maikers.com.example.com', 'http://zoofolio.maikers.com',
+    'https://pawkaroo.maikers.com.example.com', 'http://pawkaroo.maikers.com',
     'https://app.pawkaroo.com.example.com', 'http://app.pawkaroo.com',
     request.origin.replace('127.0.0.1', 'localhost'), 'http://127.0.0.1:1',
   ]) {

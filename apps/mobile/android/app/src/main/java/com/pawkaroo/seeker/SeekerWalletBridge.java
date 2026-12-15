@@ -45,7 +45,7 @@ import org.json.JSONObject;
 final class SeekerWalletBridge {
     private static final String CHANNEL = "zoofolioWallet";
     private static final String APP_ORIGIN = "https://localhost";
-    private static final Uri WALLET_IDENTITY = Uri.parse("https://zoofolio.maikers.com");
+    private static final Uri WALLET_IDENTITY = Uri.parse("https://pawkaroo.maikers.com");
     private static final String CHAIN = "solana:mainnet";
     private static final int CLIENT_TIMEOUT_MS = 120_000;
     private static final int ERROR_CHAIN_NOT_SUPPORTED = -7; // Mobile Wallet Adapter 2.0
