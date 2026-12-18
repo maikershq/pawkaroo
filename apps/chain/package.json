@@ -8,10 +8,18 @@
   },
   "dependencies": {
     "@solana/spl-token": "^0.4.14",
-    "@solana/web3.js": "^1.98.4"
+    "@solana/web3.js": "^1.98.4",
+    "bigint-buffer": "npm:bigint-buffer-fixed@^1.1.6"
   },
   "overrides": {
     "stream-json": "3.7.0",
-    "uuid": "11.1.1"
+    "uuid": "11.1.1",
+    "tar": "8.0.2",
+    "glob": "14.0.6",
+    "rimraf": "6.1.5",
+    "make-fetch-happen": "16.0.2",
+    "cacache": "21.0.2",
+    "node-gyp": "13.2.0",
+    "@npmcli/move-file": "3.0.0"
   }
 }
