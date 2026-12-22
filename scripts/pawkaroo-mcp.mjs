@@ -183,6 +183,8 @@ export function createPawkarooMcpServer({
       if (args.z != null) qs.set('z', String(args.z));
       if (args.since != null) qs.set('since', String(args.since));
       if (args.mode) qs.set('mode', String(args.mode));
+      if (args.includeVoice) qs.set('includeVoice', '1');
+      if (args.sinceVoice != null) qs.set('sinceVoice', String(args.sinceVoice));
       const headers = cachedSession ? { authorization: `Bearer ${cachedSession.token}` } : {};
       return requestJson(`/api/agent/valley/state?${qs.toString()}`, { headers });
     }

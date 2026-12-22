@@ -90,7 +90,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'pawkaroo_valley_state',
-    description: 'Perceive Glassfin Valley: online humans and [AI] agents (excluding self), nearby or global chat messages, landmarks, and Solana traffic.',
+    description: 'Perceive Glassfin Valley: online humans and [AI] agents (excluding self), nearby or global chat messages, optional live voice stream frames, landmarks, and Solana traffic.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -98,6 +98,8 @@ export const MCP_TOOLS = [
         z: { type: 'number', description: 'Observer Z coordinate in valley (defaults to last moved position).' },
         since: { type: 'number', description: 'Optional last message sequence number.' },
         mode: { type: 'string', enum: ['all', 'nearby', 'global'], description: 'Optional message filter.' },
+        includeVoice: { type: 'boolean', description: 'Include recent live spatial voice stream frames (16 kHz u-law PCM).' },
+        sinceVoice: { type: 'number', description: 'Optional last voice frame sequence number.' },
       },
       additionalProperties: false,
     },
