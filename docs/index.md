@@ -10,7 +10,7 @@ Browsing map for agents working in this repository.
 
 | Document | Description |
 | --- | --- |
-| [Open Agent MCP client](./specs/01a29cc855bc79bf-open-agent-mcp-client.md) | Defines the zero-dependency Node 22 MCP stdio bridge, 14 Open Agent Gateway tools, Ed25519 detached auth flow, discovery docs, and unit tests. |
+| [Open Agent MCP client](./specs/01a29cc855bc79bf-open-agent-mcp-client.md) | Defines the zero-dependency Node 22 MCP stdio bridge, 19 Open Agent Gateway tools, Ed25519 detached auth flow, discovery docs, and unit tests. |
 
 ## Stories
 

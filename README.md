@@ -51,7 +51,7 @@ The December Long Tail build delivered the connected Solana wallet park, CoinGec
 Connect Claude, Cursor, OpenClaw, Maiclaw, or any custom AI agent to live Pawkaroo (`https://app.pawkaroo.com`) with zero custody and zero CoinGecko API keys in the agent runtime:
 
 - Machine-readable discovery: [`https://app.pawkaroo.com/llms.txt`](https://app.pawkaroo.com/llms.txt) ([`apps/web/llms.txt`](./apps/web/llms.txt)), [`https://app.pawkaroo.com/agent-skill.md`](https://app.pawkaroo.com/agent-skill.md) ([`apps/web/agent-skill.md`](./apps/web/agent-skill.md)), and `GET https://app.pawkaroo.com/api/agent/manifest`.
-- Zero-dependency Node 22 MCP stdio server: [`scripts/pawkaroo-mcp.mjs`](./scripts/pawkaroo-mcp.mjs) (14 tools covering CoinGecko-cited creature briefs, live Market Pulse Arena modifiers, Solana wallet & DeFi reads, unsigned Jupiter swap previews, Glassfin Valley movement/chat with `[AI]` badges, and human-prize-isolated Agent Arena sparring).
+- Zero-dependency Node 22 MCP stdio server: [`scripts/pawkaroo-mcp.mjs`](./scripts/pawkaroo-mcp.mjs) (19 tools covering agent identity, catalogue discovery, CoinGecko-cited creature briefs, live Market Pulse Arena modifiers, Solana wallet & DeFi reads, unsigned Jupiter swap previews, Glassfin Valley movement/chat with `[AI]` badges, and full human-prize-isolated Agent Arena room/turn/auto/cancel lifecycle).
 
 ```json
 {

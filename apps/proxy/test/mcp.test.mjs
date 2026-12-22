@@ -29,7 +29,7 @@ function spkiFromRawEd25519(raw32) {
   return createPublicKey({ key: Buffer.concat([prefix, Buffer.from(raw32)]), format: 'der', type: 'spki' });
 }
 
-test('MCP server exposes 14 tools and handles initialize/ping/unknown methods', async () => {
+test('MCP server exposes 19 tools and handles initialize/ping/unknown/batch/invalid requests', async () => {
   const mcp = createPawkarooMcpServer({ baseUrl: 'https://app.pawkaroo.com', fetchImpl: async () => new Response('{}') });
 
   const init = await mcp.handleRpc({ jsonrpc: '2.0', id: 1, method: 'initialize', params: {} });
@@ -40,14 +40,25 @@ test('MCP server exposes 14 tools and handles initialize/ping/unknown methods', 
   assert.deepEqual(pong.result, {});
 
   const listed = await mcp.handleRpc({ jsonrpc: '2.0', id: 3, method: 'tools/list' });
-  assert.equal(listed.result.tools.length, 14);
-  assert.equal(MCP_TOOLS.length, 14);
+  assert.equal(listed.result.tools.length, 19);
+  assert.equal(MCP_TOOLS.length, 19);
+  assert.ok(listed.result.tools.some((t) => t.name === 'pawkaroo_identity'));
+  assert.ok(listed.result.tools.some((t) => t.name === 'pawkaroo_assets'));
   assert.ok(listed.result.tools.some((t) => t.name === 'pawkaroo_creature_facts'));
   assert.ok(listed.result.tools.some((t) => t.name === 'pawkaroo_market_pulse'));
   assert.ok(listed.result.tools.some((t) => t.name === 'pawkaroo_arena_create'));
+  assert.ok(listed.result.tools.some((t) => t.name === 'pawkaroo_arena_room'));
+  assert.ok(listed.result.tools.some((t) => t.name === 'pawkaroo_arena_cancel'));
+  assert.ok(listed.result.tools.some((t) => t.name === 'pawkaroo_arena_auto'));
 
   const unknown = await mcp.handleRpc({ jsonrpc: '2.0', id: 4, method: 'resources/list' });
   assert.equal(unknown.error.code, -32601);
+
+  const invalid = await mcp.handleRpc(null);
+  assert.equal(invalid.error.code, -32600);
+
+  const missingName = await mcp.handleRpc({ jsonrpc: '2.0', id: 5, method: 'tools/call', params: {} });
+  assert.equal(missingName.error.code, -32602);
 });
 
 test('read tools route exact paths without invoking /api/agent/auth', async () => {
@@ -73,11 +84,22 @@ test('read tools route exact paths without invoking /api/agent/auth', async () =
   await mcp.callTool('pawkaroo_park_wallet', { owner: 'So11111111111111111111111111111111111111112', fresh: true });
   assert.equal(calls[2].url, 'https://app.pawkaroo.com/api/park-wallet?owner=So11111111111111111111111111111111111111112&fresh=1');
 
+  await mcp.callTool('pawkaroo_swap_preview', {
+    owner: 'So11111111111111111111111111111111111111112',
+    inputMint: 'So11111111111111111111111111111111111111112',
+    outputMint: 'EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v',
+    amount: '100000000',
+  });
+  assert.equal(calls[3].url, 'https://app.pawkaroo.com/api/wallet/capture/quote');
+  assert.equal(calls[3].method, 'POST');
+
   assert.equal(calls.filter((c) => c.url.includes('/api/agent/auth')).length, 0);
 });
 
-test('write tools sign verifiable Ed25519 auth and cache Bearer session', async () => {
+test('write tools sign verifiable Ed25519 auth, deduplicate concurrent auth, and recover from 401', async () => {
   let clock = 1_766_400_000_000;
+  let force401 = false;
+  let tokSeq = 0;
   const calls = [];
   const identity = loadOrGenerateAgentIdentity({ PAWKAROO_AGENT_NAME: 'TestScout', PAWKAROO_AGENT_TRAINER: 'atlas' });
 
@@ -89,20 +111,27 @@ test('write tools sign verifiable Ed25519 auth and cache Bearer session', async 
       const pubKey = spkiFromRawEd25519(base58Decode(body.owner));
       const valid = cryptoVerify(null, Buffer.from(msg, 'utf8'), pubKey, Buffer.from(base58Decode(body.auth.signature)));
       assert.equal(valid, true, 'Ed25519 auth signature must verify against owner pubkey');
-      return new Response(JSON.stringify({ token: 'pka1.test.sig', expiresAt: clock + 3_600_000 }), { status: 200 });
+      return new Response(JSON.stringify({ token: `pka1.test${++tokSeq}.sig`, expiresAt: clock + 3_600_000 }), { status: 200 });
+    }
+    if (force401) {
+      force401 = false;
+      return new Response(JSON.stringify({ error: 'Valid Bearer agent session token required.' }), { status: 401 });
     }
     return new Response(JSON.stringify({ ok: true }), { status: 200 });
   };
 
   const mcp = createPawkarooMcpServer({ baseUrl: 'https://app.pawkaroo.com', fetchImpl, identity, now: () => clock });
 
-  await mcp.callTool('pawkaroo_valley_move', { x: 4, z: 12, region: 'Sunwash Meadow' });
-  await mcp.callTool('pawkaroo_arena_create', { petId: 'bonk', stance: 'rush', autoAi: true });
+  await Promise.all([
+    mcp.callTool('pawkaroo_valley_move', { x: 4, z: 12, region: 'Sunwash Meadow' }),
+    mcp.callTool('pawkaroo_arena_create', { petId: 'bonk', stance: 'rush', autoAi: true }),
+  ]);
 
-  assert.equal(calls.length, 3);
-  assert.equal(calls[0].url, 'https://app.pawkaroo.com/api/agent/auth');
-  assert.equal(calls[1].headers.authorization, 'Bearer pka1.test.sig');
-  assert.equal(calls[2].headers.authorization, 'Bearer pka1.test.sig');
+  assert.equal(calls.filter((c) => c.url.endsWith('/api/agent/auth')).length, 1);
+
+  force401 = true;
+  await mcp.callTool('pawkaroo_arena_room', { duelId: 'duel-1', token: 'a'.repeat(64) });
+  assert.equal(calls.filter((c) => c.url.endsWith('/api/agent/auth')).length, 2);
 });
 
 test('unknown tool and upstream errors return MCP isError result', async () => {
