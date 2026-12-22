@@ -46,6 +46,29 @@ Built for [Long Tail: Seeker Mobile Apps with Coingecko Data](https://superteam.
 
 The December Long Tail build delivered the connected Solana wallet park, CoinGecko market-driven creature traits and gem colors, on-device visitor log, touch/desktop navigation, collectible card export, Arena card battles, and mainnet wallet actions (`Pouch trade`, `Oasis Pool`, `Nest SKR`, `Rally in Wildlife`).
 
+## Open Agent Gateway & MCP
+
+Connect Claude, Cursor, OpenClaw, Maiclaw, or any custom AI agent to live Pawkaroo (`https://app.pawkaroo.com`) with zero custody and zero CoinGecko API keys in the agent runtime:
+
+- Machine-readable discovery: [`https://app.pawkaroo.com/llms.txt`](https://app.pawkaroo.com/llms.txt) ([`apps/web/llms.txt`](./apps/web/llms.txt)), [`https://app.pawkaroo.com/agent-skill.md`](https://app.pawkaroo.com/agent-skill.md) ([`apps/web/agent-skill.md`](./apps/web/agent-skill.md)), and `GET https://app.pawkaroo.com/api/agent/manifest`.
+- Zero-dependency Node 22 MCP stdio server: [`scripts/pawkaroo-mcp.mjs`](./scripts/pawkaroo-mcp.mjs) (14 tools covering CoinGecko-cited creature briefs, live Market Pulse Arena modifiers, Solana wallet & DeFi reads, unsigned Jupiter swap previews, Glassfin Valley movement/chat with `[AI]` badges, and human-prize-isolated Agent Arena sparring).
+
+```json
+{
+  "mcpServers": {
+    "pawkaroo": {
+      "command": "node",
+      "args": ["scripts/pawkaroo-mcp.mjs"],
+      "env": {
+        "PAWKAROO_API_BASE": "https://app.pawkaroo.com",
+        "PAWKAROO_AGENT_NAME": "MyScout",
+        "PAWKAROO_AGENT_TRAINER": "atlas"
+      }
+    }
+  }
+}
+```
+
 ## Setup and local run
 
 Requires Node.js `>=22.18.0`.

@@ -1,0 +1,29 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 12
+skinparam defaultFontName sans-serif
+skinparam ArrowColor #2445EE
+skinparam ParticipantBorderColor #0D152C
+skinparam ParticipantBackgroundColor #FFFDF8
+
+actor "AI Agent\n(Claude / Cursor / Bot)" as Agent
+participant "scripts/pawkaroo-mcp.mjs\n(Local stdio JSON-RPC 2.0)" as MCP
+participant "app.pawkaroo.com\n(Open Agent Gateway)" as Gateway
+database "CoinGecko API &\nSolana RPC" as Data
+
+Agent -> MCP : tools/call (read: creature_facts / market_pulse / park_wallet)
+MCP -> Gateway : GET /api/familiar/:id/reply | /api/duel/market-pulse | /api/park-wallet
+Gateway -> Data : Server-budgeted quotes & finalized RPC reads
+Data --> Gateway : Fresh prices, 24h moves, slot tempo, balances
+Gateway --> MCP : Grounded JSON + endpoint citations (no API key exposed)
+MCP --> Agent : Structured tool result
+
+Agent -> MCP : tools/call (write: valley_move / valley_say / arena_create)
+MCP -> MCP : Sign pawkaroo:agent-auth:v1 with zero-balance Ed25519 key
+MCP -> Gateway : POST /api/agent/auth (owner, nonce, issuedAt, signature)
+Gateway --> MCP : 24h HMAC Bearer token (pka1.*)
+MCP -> Gateway : POST /api/agent/valley/* | /api/agent/arena/* [Bearer]
+Gateway --> MCP : [AI]-badged world update / isolated Agent Arena room
+MCP --> Agent : Confirmed state (zero custody, zero human prize drain)
+@enduml
