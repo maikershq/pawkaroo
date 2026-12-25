@@ -93,6 +93,9 @@ test('read tools route exact paths without invoking /api/agent/auth', async () =
   assert.equal(calls[3].url, 'https://app.pawkaroo.com/api/wallet/capture/quote');
   assert.equal(calls[3].method, 'POST');
 
+  await mcp.callTool('pawkaroo_valley_state', { x: 0, z: 10, includeVoice: true, sinceVoice: 5 });
+  assert.match(calls[4].url, /\/api\/agent\/valley\/state\?.*includeVoice=1.*sinceVoice=5/);
+
   assert.equal(calls.filter((c) => c.url.includes('/api/agent/auth')).length, 0);
 });
 

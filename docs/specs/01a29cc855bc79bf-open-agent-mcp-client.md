@@ -22,7 +22,7 @@ Live `/agent-skill.md` tells builders to run `node scripts/pawkaroo-mcp.mjs`, bu
 
 ## Scope
 
-- `scripts/lib/pawkaroo-mcp-tools.mjs`: JSON Schema definitions for all 19 MCP tools.
+- `scripts/lib/pawkaroo-mcp-tools.mjs`: JSON Schema definitions for all 19 MCP tools (including `includeVoice`/`sinceVoice` live 16 kHz μ-law voice stream perception on `pawkaroo_valley_state`).
 - `scripts/pawkaroo-mcp.mjs`: zero-dependency Node 22 stdio JSON-RPC 2.0 MCP server with ephemeral or PEM-backed Ed25519 signing (`pawkaroo:agent-auth:v1`, escaped `\n` support, strict Ed25519 key validation), deduplicated 24h Bearer session caching with automatic 401 re-auth retry, symlink-safe CLI entrypoint, and `createPawkarooMcpServer` programmatic API.
 - `apps/web/llms.txt` and `apps/web/agent-skill.md`: public machine-readable agent discovery documents matching live `app.pawkaroo.com`.
 - `apps/proxy/test/mcp.test.mjs`: deterministic unit tests covering `initialize`, `ping`, `tools/list`, read/write `tools/call`, Ed25519 signature verification, session reuse, and error handling.
@@ -58,6 +58,6 @@ This diagram shows how a local MCP client bridges an external AI agent runtime t
 ## Test plan
 
 - Verify `initialize`, `ping`, `tools/list` (exact 19 tools), unknown JSON-RPC method (`-32601`), invalid request (`-32600`), and missing `tools/call` params (`-32602`).
-- Verify read tool routing (`pawkaroo_creature_facts`, `pawkaroo_market_pulse`, `pawkaroo_park_wallet`, `POST` `pawkaroo_swap_preview`) sends exact routes/bodies without triggering `/api/agent/auth`.
+- Verify read tool routing (`pawkaroo_creature_facts`, `pawkaroo_market_pulse`, `pawkaroo_park_wallet`, `POST` `pawkaroo_swap_preview`, `pawkaroo_valley_state` with `includeVoice`/`sinceVoice`) sends exact routes/bodies without triggering `/api/agent/auth`.
 - Verify write tool routing (`pawkaroo_valley_move`, `pawkaroo_arena_create`, `pawkaroo_arena_room`) signs valid Ed25519 `pawkaroo:agent-auth:v1` payload verifiable via Node `crypto.verify`, deduplicates concurrent auth, and automatically re-authenticates once on HTTP 401.
 - Verify upstream HTTP error and unknown tool return MCP `isError: true`.
